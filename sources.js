@@ -28,11 +28,12 @@ function sourceLink(t){
  }).join('')+'<button type="button" onclick="collapseSources(this)">Plegar fuentes ↑</button></details>'
 }
 function openSource(e,t,i){
- if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!matchMedia('(min-width: 900px)').matches||!window.HTMLDialogElement)return true
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!e.direct&&!matchMedia('(min-width: 900px)').matches||!window.HTMLDialogElement)return true
  const links=references(t),dlg=document.createElement('dialog')
  dlg.className='reader'
  dlg.setAttribute('aria-label','Fuentes del tema '+t)
- dlg.innerHTML='<div><select aria-label="Elegir fuente o artículo">'+links.map(([name])=>'<option>'+name+'</option>').join('')+'</select><button autofocus>Cerrar ×</button></div><p>Fuente oficial · <a target="_blank" rel="noopener">abrir en otra pestaña ↗</a></p><article tabindex="0" aria-live="polite" hidden></article><iframe title="Documento oficial" referrerpolicy="no-referrer"></iframe>'
+ dlg.innerHTML='<div><select aria-label="Elegir fuente o artículo">'+links.map(([name])=>'<option>'+name+'</option>').join('')+'</select><button autofocus>Cerrar ×</button></div><p><button class="copyArticle">Copiar enlace al artículo</button> · <a target="_blank" rel="noopener">abrir en otra pestaña ↗</a></p><article tabindex="0" aria-live="polite" hidden></article><iframe title="Documento oficial" referrerpolicy="no-referrer"></iframe>'
+ const returnHash=typeof location==='undefined'?'':location.hash.slice(1)
  const picker=dlg.querySelector('select')
  picker.selectedIndex=i
  let refreshLaw
@@ -41,6 +42,12 @@ function openSource(e,t,i){
  const [name,url]=links[picker.selectedIndex]
  const frame=dlg.querySelector('iframe'),article=dlg.querySelector('article')
  const match=url.match(/id=(BOE-A-\d+-\d+)#([\w-]+)$/)
+ const copy=dlg.querySelector('.copyArticle')
+ if(copy){
+ copy.hidden=!match
+ copy.onclick=()=>copyRef(copy,'boe='+articleKey(url),3)
+ if(match)setRoute('boe='+articleKey(url))
+ }
  frame.hidden=!!match
  article.hidden=!match
  if(match){
@@ -57,7 +64,7 @@ function openSource(e,t,i){
  dlg.querySelector('a').href=url
  }
  dlg.querySelector('button').onclick=()=>dlg.close()
- dlg.onclose=()=>{clearInterval(refreshLaw);dlg.remove()}
+ dlg.onclose=()=>{clearInterval(refreshLaw);dlg.remove();if(typeof location!=='undefined'&&location.hash.startsWith('#boe='))setRoute(returnHash.startsWith('boe=')?'':returnHash)}
  document.body.append(dlg)
  dlg.showModal()
  picker.onchange()
@@ -133,4 +140,9 @@ function renderLaw(name,law,s,now=Date.now()){
  const lines=s.text.trim().split(/\n{2,}/)
  const title=/^(art[íi]culo|art\.|anexo|regla)\s/i.test(lines[0])&&lines[0].length<260?lines.shift():name
  return `<section class="lawPage"><section class="signals">${badge('Vigencia',valid,'Versión del '+dateBOE(s.date))}${badge('Última descarga',age,stamp)}</section><details><summary>Cómo interpretar los indicadores</summary>El verde indica que la copia no presenta alertas detectadas. El ámbar pide revisar la fuente o un cambio previsto. El rojo indica pérdida de vigencia detectada. La descarga pasa a ámbar a las 24 horas y a rojo a las 48. La fecha de versión corresponde al texto del artículo. Comprueba en el BOE cualquier duda sobre su aplicación.</details><h2>${esc(title)}</h2>${lines.map(line=>'<p>'+esc(line).replace(/^(\d+\.|[a-z]\))\s+/i,'<b>$1</b> ')+'</p>').join('')}<footer>AEBOE · Texto consolidado de carácter informativo</footer></section>`
+}
+
+function articleKey(url){
+ const m=url.match(/id=(BOE-A-\d+-\d+)#([\w-]+)$/)
+ return m?m[1]+'.'+m[2]:''
 }

@@ -3,7 +3,13 @@ let db={seen:{},history:[],run:null}
 function warn(){document.querySelector('#warn').textContent='Almacenamiento bloqueado. El progreso solo durará esta sesión.'}
 try{db=JSON.parse(localStorage.getItem(key))||db}catch{warn()}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{warn()}}
-function show(html){app.innerHTML=html;app.focus({preventScroll:true});window.scrollTo(0,0)}
+function show(html){app.innerHTML=html;
+if(typeof location!=='undefined' && document.readyState!=='loading'){
+ const ids=app.querySelectorAll?.('.trace[data-ref]')
+ if(ids?.length===1)setRoute('q='+ids[0].dataset.ref)
+ else if(/^#(q|boe)=/.test(location.hash))setRoute('')
+}
+app.focus({preventScroll:true});window.scrollTo(0,0)}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function pending(){return bank.filter(x=>db.seen[x.id]===false)}
 function home(){clearInterval(timer);
