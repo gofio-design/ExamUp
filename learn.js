@@ -1,0 +1,34 @@
+const subjects={"0": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 18, 19, 20, 21, 22, 23, 24, 26, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 37, 38, 38, 38, 38, 39, 45, 40, 40, 40, 40, 41, 41, 41, 41, 42, 42, 42, 42, 43, 43, 43, 43, 44, 44, 44, 44, 45, 45, 38, 45, 37, 43, 11, 17, 5, 17, 18, 18, 18, 18, 21, 19, 36, 19, 19, 33, 33, 33, 27, 26, 27, 27, 27, 27, 27, 27, 35, 26, 34, 12, 19, 19, 36, 15, 19, 19, 19, 19, 19, 33, 33, 33, 18, 30, 30, 27, 27, 27, 18, 27, 19, 27, 33, 34, 19], "2": [1, 2, 3, 4, 5, 6, 7, 8, 9, 9, 10, 11, 12, 13, 13, 14, 15, 15, 16, 17, 19, 19, 18, 21, 22, 25, 23, 24, 27, 26, 27, 28, 29, 30, 31, 34, 34, 35, 36, 34, 38, 38, 38, 38, 45, 40, 40, 39, 44, 40, 41, 41, 41, 41, 42, 42, 42, 42, 43, 43, 43, 43, 44, 44, 45, 42, 45, 45, 45, 45, 15, 43, 28, 16, 2, 27, 19, 19, 34, 19, 36, 36, 19, 19, 19, 33, 33, 34, 27, 27, 26, 18, 27, 30, 30, 18, 17, 18, 15, 13, 26, 26, 30, 18, 18, 18, 18, 35, 35, 36, 36, 36, 19, 19, 37, 19, 19, 34, 18, 19, 21, 21, 21, 18, 18], "3": [1, 1, 2, 3, 5, 4, 5, 6, 8, 7, 9, 10, 11, 15, 12, 13, 17, 18, 18, 18, 19, 19, 20, 18, 22, 23, 25, 26, 30, 27, 28, 28, 30, 31, 32, 36, 33, 34, 35, 36, 38, 38, 38, 38, 39, 39, 39, 40, 40, 39, 40, 41, 41, 41, 41, 43, 43, 42, 42, 42, 44, 44, 44, 44, 45, 39, 42, 44, 45, 45, 7, 17, 15, 8, 18, 18, 18, 18, 15, 18, 15, 28, 28, 25, 28, 24, 24, 26, 26, 27, 27, 33, 34, 34, 33, 27, 27, 24, 18, 27, 27, 27, 27, 27, 27, 35, 17, 17, 19, 19, 19, 34, 19, 19, 19, 19, 19, 19, 19, 19, 27, 27, 27, 35, 30], "5": [1, 2, 3, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 5, 21, 22, 23, 24, 27, 24, 25, 26, 27, 28, 30, 27, 29, 32, 32, 33, 34, 35, 36, 37, 38, 38, 38, 38, 44, 43, 45, 39, 39, 38, 40, 40, 40, 40, 40, 40, 40, 40, 41, 41, 41, 41, 42, 42, 44, 44, 44, 43, 44, 39, 6, 22, 18, 10, 34, 33, 33, 33, 33, 12, 13, 21, 19, 21, 21, 18, 21, 19, 19, 26, 26, 28, 26, 36, 36, 27, 14, 18, 29, 26, 19, 19, 19, 19, 19, 19, 19, 36, 17, 26, 24, 24, 25, 18, 18, 18, 27, 27, 27, 28, 18, 27, 36, 33, 34], "6": [10, 11, 8, 17, 5, 30, 19, 3, 18, 8, 8, 23, 24, 25, 32, 34, 19, 1, 16, 17, 27, 26, 31, 32, 34, 1, 4, 5, 6, 23, 18, 29, 3, 2, 8, 9, 16, 21, 15, 14, 0, 43, 0, 45, 39, 39, 39, 40, 40, 40, 41, 41, 42, 42, 42, 43, 43, 43, 43, 43, 43, 44, 44, 44, 44, 0, 43, 44, 45, 38, 11, 7, 36, 35, 13, 18, 18, 18, 18, 27, 27, 27, 26, 33, 33, 27, 24, 19, 19, 19, 28, 27, 36, 28, 33, 33, 28, 35, 33, 32, 18, 18, 8, 26, 27, 26, 37, 36, 34, 27, 34, 21, 18, 8, 18, 18, 19, 19, 19, 18, 18, 29, 19, 36, 34], "7": [1, 9, 24, 11, 17, 24, 11, 16, 31, 2, 8, 32, 1, 17, 35, 3, 32, 34, 3, 19, 36, 6, 19, 36, 4, 32, 34, 8, 18, 19, 8, 19, 30, 8, 30, 30, 8, 23, 10, 12, 38, 38, 0, 14, 39, 39, 39, 39, 40, 40, 40, 41, 41, 41, 41, 41, 42, 42, 42, 42, 43, 43, 43, 45, 44, 14, 45, 44, 45, 45, 13, 1, 18, 8, 19, 18, 18, 18, 18, 36, 34, 8, 27, 27, 27, 21, 21, 26, 27, 28, 28, 28, 26, 19, 19, 36, 33, 12, 19, 19, 28, 28, 21, 21, 21, 19, 26, 26, 26, 19, 36, 36, 36, 32, 33, 19, 19, 34, 27, 26, 26, 19, 19, 32, 27], "8": [1, 1, 4, 5, 7, 9, 11, 12, 12, 12, 13, 13, 14, 15, 16, 17, 18, 19, 19, 19, 21, 22, 22, 24, 26, 27, 27, 35, 28, 30, 32, 33, 32, 32, 33, 34, 35, 36, 34, 13, 38, 38, 38, 39, 39, 40, 39, 39, 40, 39, 41, 41, 41, 41, 42, 42, 42, 42, 42, 42, 43, 43, 43, 43, 45, 45, 45, 45, 45, 45, 6, 35, 43, 8, 38, 13, 12, 12, 21, 21, 18, 34, 19, 19, 19, 19, 19, 32, 29, 23, 27, 27, 26, 28, 26, 19, 27, 21, 19, 27, 18, 18, 18, 18, 18, 17, 13, 13, 19, 19, 37, 33, 33, 33, 26, 27, 27, 35, 23, 23, 18, 27, 13, 35, 33], "9": [1, 2, 4, 4, 7, 7, 7, 7, 8, 5, 9, 11, 11, 11, 12, 12, 12, 12, 12, 12, 13, 14, 15, 15, 18, 18, 19, 19, 19, 23, 24, 26, 25, 23, 0, 33, 32, 35, 37, 11, 38, 38, 38, 40, 40, 39, 39, 39, 39, 40, 39, 39, 41, 41, 41, 42, 42, 43, 43, 43, 44, 44, 44, 44, 44, 44, 44, 44, 45, 45, 0, 8, 27, 34, 19, 19, 19, 18, 18, 18, 18, 12, 33, 32, 33, 36, 32, 34, 34, 26, 35, 26, 29, 18, 26, 27, 18, 21, 21, 26, 18, 18, 18, 18, 18, 18, 18, 18, 12, 36, 36, 36, 19, 19, 24, 27, 24, 23, 27, 30, 18, 18, 24, 17, 19]}
+let studyBlock=0,withReserves=false
+function studyRows(){
+ const rows=topics.map((name,i)=>({name,t:i+1,ids:[]}))
+ for(const [j,list] of Object.entries(subjects))list.forEach((t,i)=>{
+ if(t && templates[j][i]!=='X' && (withReserves||i<70||i>=75&&i<95||i>=100&&i<120))rows[t-1].ids.push(catalog.official[j][i][0])
+ })
+ const max=Math.max(...rows.map(r=>r.ids.length))
+ rows.forEach(r=>r.stars=Math.ceil(5*r.ids.length/max))
+ return rows.sort((a,b)=>b.ids.length-a.ids.length||a.t-b.t)
+}
+function rating(r){
+ return `<span class="stars" aria-label="${r.stars} de 5 estrellas">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</span> · ${r.ids.length} preguntas`
+}
+function learnTopic(t=0){
+ const rows=studyRows(),r=rows.find(a=>a.t===t)
+ if(r){
+ const [title,...facts]=units[t-1]
+ show(`<section class="panel learn"><button onclick="learnTopic()">← Temario</button><h2>${t}. ${esc(r.name)}</h2>${rating(r)}
+ <p>${esc(title)} · ${sourceLink(t)}</p><button onclick="start(${100+t})">Practicar tema</button>
+ <h3>Repaso activo</h3><p>Intenta recordar cada concepto y pulsa para comprobarlo. Contrasta los apuntes con la fuente enlazada.</p>
+ ${facts.map(s=>{let i=s.indexOf(':');return '<details><summary>'+esc(s.slice(0,i))+'</summary><p>'+esc(s.slice(i+1))+'</p></details>'}).join('')}
+ <h3>Preguntas oficiales relacionadas</h3><p>Abre cada ID en otra pestaña para consultar el enunciado, el PDF y la respuesta.</p>
+ ${r.ids.map(code=>`<a class="qid" target="_blank" rel="noopener" href="#q=${code}">${code} ↗</a>`).join('')||'Sin preguntas clasificadas'}
+ </section>`);return
+ }
+ show(`<section class="panel learn"><button onclick="home()">← Inicio</button><h2>Leyes y temas</h2>
+ <p>${rows.reduce((n,a)=>n+a.ids.length,0)} preguntas clasificadas · 8 exámenes · 2022, 2023, 2024 y 2026</p>
+ <details><summary>Cómo se calculan las estrellas</summary><p>Una pregunta cuenta para un tema principal. Clasificación editorial provisional. Incluimos ambos supuestos, ordinarios y extraordinarios. Excluimos modelos B para evitar duplicados, anuladas, preguntas sin clasificar, escaneos de 2019 y ejercicios propios.</p>
+ <p>Dividimos el recuento por el máximo de los 45 temas (${rows[0].ids.length}), multiplicamos por cinco y redondeamos hacia arriba. Cero indica que faltan referencias. La frecuencia histórica no predice el próximo examen.</p></details>
+ <p><label>Bloque <select onchange="studyBlock=+this.value;learnTopic()"><option value="0">Todos</option>${names.map((n,i)=>`<option value="${i+1}" ${studyBlock===i+1?'selected':''}>${n}</option>`).join('')}</select></label></p>
+ <label><input type="checkbox" ${withReserves?'checked':''} onchange="withReserves=this.checked;learnTopic()"> Incluir reservas</label>
+ ${rows.filter(a=>!studyBlock||blockEnds.findIndex(b=>b>=a.t)+1===studyBlock).map(a=>`<button class="lesson" onclick="learnTopic(${a.t})"><b>${a.t}. ${esc(a.name)}</b><br>${rating(a)}</button>`).join('')}</section>`)
+}
