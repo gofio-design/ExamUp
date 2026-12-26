@@ -17,7 +17,7 @@ function learnTopic(t=0){
  if(r){
  const [title,...facts]=units[t-1]
  show(`<section class="panel learn"><button onclick="learnTopic()">← Temario</button><h2>${t}. ${esc(r.name)}</h2>${rating(r)}
- <p>${esc(title)} · ${sourceLink(t)}</p><button onclick="start(${100+t})">Practicar tema</button>
+ <p>${esc(title)}</p>${sourceLink(t)}<button onclick="start(${100+t})">Practicar tema</button>
  <h3>Repaso activo</h3><p>Intenta recordar cada concepto y pulsa para comprobarlo. Contrasta los apuntes con la fuente enlazada.</p>
  ${facts.map(s=>{let i=s.indexOf(':');return '<details><summary>'+esc(s.slice(0,i))+'</summary><p>'+esc(s.slice(i+1))+'</p></details>'}).join('')}
  <h3>Preguntas oficiales relacionadas</h3><p>Abre cada ID en otra pestaña para consultar el enunciado, el PDF y la respuesta.</p>

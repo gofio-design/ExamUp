@@ -1,10 +1,6 @@
 // The order of units and exercise IDs is persistent across sessions.
 const originals=bank.filter(x=>!x.scenario)
 const blockEnds=[11,15,22,31,37,45]
-const sources=['1978-31229','1978-31229','1978-31229','1978-31229','1978-31229','','2013-12887','2015-10566','1978-31229','1985-5392','','1996-4997','2015-10565','2015-10565','','1978-31229','2015-10565','2015-10565','2017-12902','2015-10565','2015-10566','2007-6115','2015-11719','2015-11719','2015-11719','2015-11719','2015-11719','2015-11719','2000-12140','2015-11430','2015-11724','1978-31229','2003-21614','2003-21614','2015-11719','2003-21614','2003-20977']
-function sourceLink(t){
-const id=sources[t-1],url=id?'https://www.boe.es/buscar/act.php?id=BOE-A-'+id:({6:'https://www.un.org/sustainabledevelopment/es/objetivos-de-desarrollo-sostenible/',11:'https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies_es',15:'https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=es'})[t]||'https://support.microsoft.com/es-es'
-return '<a target="_blank" rel="noopener" href="'+url+'">Consulta complementaria ↗</a>'}
 units.forEach(([ref,...entries],index)=>{
  const t=index+1,k=blockEnds.findIndex(b=>b>=t),facts=entries.map(a=>a.split(':'))
  const term=i=>facts[i%16][0],desc=i=>facts[i%16][1],pair=(a,b=a)=>term(a)+' → '+desc(b)
