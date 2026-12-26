@@ -52,6 +52,12 @@ async function copyTutor(btn,t){
 function healthPanel(){
  return `<section class="panel health" id="health"><div class="row"><h2>Estado de ExamUp</h2><button onclick="refreshHealth()">Actualizar</button></div><div class="duo"><section><b>Legislación · BOE</b><output id="lawHealth">Consultando…</output><button onclick="boeNews(this)">Ver avisos</button><div aria-live="polite"></div></section><section><b>Incidencias · GitHub</b><output id="issueHealth">Consultando…</output><a href="https://github.com/gofio-design/ExamUp/issues" target="_blank" rel="noopener">Consultar incidencias ↗</a></section></div></section>`
 }
+function lamp(color,label,count=''){
+ return '<span class="lamp '+color+'">'+esc(label)+'<strong>'+esc(count)+'</strong></span>'
+}
+function issueLights(a,b){
+ return lamp(a?'amber':'green',a?'Incidencias abiertas':'Sin incidencias abiertas',a)+lamp('neutral','Cerradas',b)+'<small>Consulta · '+new Date().toLocaleString('es-ES',{dateStyle:'short',timeStyle:'short'})+'</small>'
+}
 function refreshHealth(force=true){
  const box=document.getElementById('health')
  if(!box?.querySelector)return
@@ -65,8 +71,10 @@ function refreshHealth(force=true){
  counts[status[0]]++;ages.push(age[0])
  }
  const age=ages.includes('stop')?'Descarga atrasada':ages.includes('warn')?'Comprobar descarga':'Descarga reciente'
- laws.textContent=age+' · '+dateBOE(data.date)+' · '+list.length+' normas. Apartados sin alertas '+counts.good+' · Revisar '+counts.warn+' · Sin efecto '+counts.stop
- }).catch(()=>laws.textContent='Estado del BOE no disponible')
+ laws.innerHTML=lamp(ages.includes('stop')?'red':ages.includes('warn')?'amber':'green',age)+
+ '<small>'+esc(dateBOE(data.date))+' · '+list.length+' normas</small>'+
+ lamp('green','Sin alertas',counts.good)+lamp('amber','Por revisar',counts.warn)+lamp('red','Sin efecto',counts.stop)
+ }).catch(()=>laws.innerHTML=lamp('neutral','BOE sin verificar'))
  const url='https://api.github.com/search/issues?q=repo%3Agofio-design%2FExamUp%20is%3Aissue%20is%3A'
  Promise.all(['open','closed'].map(async state=>{
  const r=await fetch(url+state+'&per_page=1',{signal:AbortSignal.timeout(9000),credentials:'omit',referrerPolicy:'no-referrer'})
@@ -74,5 +82,5 @@ function refreshHealth(force=true){
  const x=await r.json()
  if(x.incomplete_results||!Number.isInteger(x.total_count))throw Error()
  return x.total_count
- })).then(([a,b])=>issues.textContent=a+' abiertas · '+b+' cerradas · Consulta '+new Date().toLocaleString('es-ES',{dateStyle:'short',timeStyle:'short'})).catch(()=>issues.textContent='No se ha podido consultar GitHub. Abre el listado para comprobarlo.')
+ })).then(([a,b])=>issues.innerHTML=issueLights(a,b)).catch(()=>issues.innerHTML=lamp('neutral','GitHub sin verificar')+'<small>No se ha podido consultar el listado.</small>')
 }

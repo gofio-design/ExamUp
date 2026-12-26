@@ -71,3 +71,12 @@ details.lawLinks button{display:block;margin:12px 0}
 .duo progress{width:100%;accent-color:var(--green);height:12px}
 .personal select{max-width:170px;padding:7px}.personal summary{cursor:pointer}.personal hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 .personal a,.health a,footer a{color:#00663e}.health output{font-size:14px;line-height:1.55}.health [aria-live]{max-height:300px;overflow:auto;overflow-wrap:anywhere}
+.health output{display:grid;gap:7px}
+.health .lamp{display:flex;align-items:center;gap:9px;color:#18362a;font-size:15px;line-height:1.35}
+.health .lamp:before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--lamp);box-shadow:inset 0 0 0 1px #0001}
+.health .lamp.green{--lamp:#008049}.health .lamp.amber{--lamp:#e69700}.health .lamp.red{--lamp:#cd3443}.health .lamp.neutral{--lamp:#798582}
+.health .lamp strong{margin-left:auto;font-size:17px;font-variant-numeric:tabular-nums}
+.health output small{color:#51645b;font-size:13px;margin:0 0 5px}
+.health .duo>section{display:flex;flex-direction:column;gap:12px}
+.health .duo>section>button,.health .duo>section>a{margin-top:auto}
+.health [aria-live]:empty{display:none}
