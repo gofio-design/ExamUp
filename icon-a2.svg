@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ExamUp · Examen con up y dos puntas ascendentes">
+<path d="M8 20H45V57H8Z" fill="white"/><path d="M30 58H10Q6 58 6 54V10Q6 6 10 6H35L46 17V20" fill="white" stroke="#142d24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 7V18H45" fill="#142d24" stroke="#142d24" stroke-width="3" stroke-linejoin="round"/>
+<path d="M17 25H26M17 35H24M17 45H24" fill="none" stroke="#142d24" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(30 25) scale(.408) translate(-186.6 -18.3)" fill="none" stroke="#007443" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"><path d="M190 22V39C190 58 218 58 218 38M218 22V53M232 22V68M212 89L226 78L240 89M212 104L226 93L240 104"/><circle cx="247" cy="37" r="15.3"/></g></svg>
