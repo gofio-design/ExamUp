@@ -1,0 +1,27 @@
+name: Revisar legislación del BOE
+on:
+  schedule:
+    - cron: '27 7 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['sources.js', 'sync.py', '.github/workflows/boe.yml']
+permissions:
+  contents: write
+concurrency: boe
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 sync.py
+      - name: Guardar revisión y avisos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add boe.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar legislación consolidada de ExamUp"
+            git push
+          fi

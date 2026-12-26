@@ -25,6 +25,7 @@ function learnTopic(t=0){
  </section>`);return
  }
  show(`<section class="panel learn"><button onclick="home()">← Inicio</button><h2>Leyes y temas</h2>
+ <details><summary>Novedades del BOE</summary><button onclick="boeNews(this)">Ver avisos</button><div aria-live="polite"></div></details>
  <p>${rows.reduce((n,a)=>n+a.ids.length,0)} preguntas clasificadas · 8 exámenes · 2022, 2023, 2024 y 2026</p>
  <details><summary>Cómo se calculan las estrellas</summary><p>Una pregunta cuenta para un tema principal. Clasificación editorial provisional. Incluimos ambos supuestos, ordinarios y extraordinarios. Excluimos modelos B para evitar duplicados, anuladas, preguntas sin clasificar, escaneos de 2019 y ejercicios propios.</p>
  <p>Dividimos el recuento por el máximo de los 45 temas (${rows[0].ids.length}), multiplicamos por cinco y redondeamos hacia arriba. Cero indica que faltan referencias. La frecuencia histórica no predice el próximo examen.</p></details>
