@@ -42,12 +42,8 @@ function progressPanel(){
  <p class="sub">El perfil Principal conserva el historial anterior. Los perfiles se guardan en este navegador y cualquiera que lo use puede abrirlos.</p>
  ${rows.map(r=>`<button class="opt" onclick="start(${100+r.n})">${r.n}. ${esc(r.title)}<br><small>${r.done} % recorrido · ${r.hit} aciertos de 100 · ${r.hit>=threshold?'✓ Aprobado':r.done?'En curso':'Sin empezar'}</small></button>`).join('')}</details>
  <hr><h3>Estudiar por voz</h3><p>Repaso sugerido · ${next.n}. ${esc(next.title)}</p>
- <button onclick="copyTutor(this,${next.n})">Copiar petición para la IA</button> <a href="voz.html">Ver todos los temas</a>
- <p class="sub">Pega la petición en una IA con voz y acceso web. Solo comparte el tema. La práctica oral no modifica las estadísticas.</p></section>`
-}
-async function copyTutor(btn,t){
- const msg='Abre https://examup.eu/voz/tema-'+t+'.txt y enséñame este tema de Administrativo C1 por voz durante diez minutos. Una pregunta cada vez. Espera mi respuesta antes de corregir. Al final resume los fallos con sus ID. Si no puedes leer el archivo, avísame.'
- try{await navigator.clipboard.writeText(msg);btn.textContent='Petición copiada'}catch{prompt('Copia la petición',msg)}
+ <button onclick="copyTutor(this,${next.n})">Copiar clase para ChatGPT</button> <a href="voz.html?v=clases">Ver todos los temas</a>
+ <p class="sub">Pega el texto en ChatGPT, activa la voz en ese chat y di «Empezamos». Incluye 10 ejercicios con sus claves. No requiere abrir enlaces. La práctica oral no modifica las estadísticas.</p></section>`
 }
 function healthPanel(){
  return `<section class="panel health" id="health"><div class="row"><h2>Estado de ExamUp</h2><button onclick="refreshHealth()">Actualizar</button></div><div class="duo"><section><b>Legislación · BOE</b><output id="lawHealth">Consultando…</output><button onclick="boeNews(this)">Ver avisos</button><div aria-live="polite"></div></section><section><b>Incidencias · GitHub</b><output id="issueHealth">Consultando…</output><a href="https://github.com/gofio-design/ExamUp/issues" target="_blank" rel="noopener">Consultar incidencias ↗</a></section></div></section>`
