@@ -35,7 +35,9 @@ function openSource(e,t,i){
  dlg.innerHTML='<div><select aria-label="Elegir fuente o artículo">'+links.map(([name])=>'<option>'+name+'</option>').join('')+'</select><button autofocus>Cerrar ×</button></div><p>Fuente oficial · <a target="_blank" rel="noopener">abrir en otra pestaña ↗</a></p><article tabindex="0" aria-live="polite" hidden></article><iframe title="Documento oficial" referrerpolicy="no-referrer"></iframe>'
  const picker=dlg.querySelector('select')
  picker.selectedIndex=i
+ let refreshLaw
  picker.onchange=()=>{
+ clearInterval(refreshLaw)
  const [name,url]=links[picker.selectedIndex]
  const frame=dlg.querySelector('iframe'),article=dlg.querySelector('article')
  const match=url.match(/id=(BOE-A-\d+-\d+)#([\w-]+)$/)
@@ -48,17 +50,14 @@ function openSource(e,t,i){
    loadBOE().then(data=>{
      if(links[picker.selectedIndex][1]!==url)return
      const law=data.laws[match[1]],section=law.body[match[2]]
-     let warnings=[]
-     if(Object.keys(law.state).length)warnings.push('Revisar estado de la norma · '+Object.entries(law.state).map(([k,v])=>k+' '+v).join(', '))
-     if(section.end)warnings.push('Fecha de caducidad del bloque · '+dateBOE(section.end))
-     if(section.future.length)warnings.push('Revisión futura · '+section.future.map(dateBOE).join(', '))
-     article.textContent=[name,'AEBOE · Texto consolidado informativo · Consulta '+dateBOE(data.date)+' · Versión '+dateBOE(section.date),...warnings,section.text].join('\n\n')
+     article.innerHTML=renderLaw(name,law,section)
+     if(dlg.isConnected)refreshLaw=setInterval(()=>{const temp=document.createElement("section");temp.innerHTML=renderLaw(name,law,section);article.querySelector(".signals")?.replaceWith(temp.querySelector(".signals"))},60000)
    }).catch(()=>{if(links[picker.selectedIndex][1]===url)article.textContent='Copia no disponible. Consulta el enlace oficial superior.'})
  }else frame.src=url
  dlg.querySelector('a').href=url
  }
  dlg.querySelector('button').onclick=()=>dlg.close()
- dlg.onclose=()=>dlg.remove()
+ dlg.onclose=()=>{clearInterval(refreshLaw);dlg.remove()}
  document.body.append(dlg)
  dlg.showModal()
  picker.onchange()
@@ -103,4 +102,35 @@ async function boeNews(button){
  p.append(a,' · '+msg);out.append(p)
  }
  }catch{out.textContent='No se ha podido cargar el registro.'}
+}
+function lawSignals(law,s,now=Date.now()){
+ const day=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'}).format(now).replaceAll('-','')
+ const elapsed=(now-law.downloaded*1000)/60000
+ const age=!Number.isFinite(elapsed)||elapsed<0?['warn','Hora sin verificar']:
+ [elapsed<1440?'good':elapsed<2880?'warn':'stop',elapsed<1?'Hace menos de 1 min':elapsed<60?'Hace '+Math.floor(elapsed)+' min':elapsed<1440?'Hace '+Math.floor(elapsed/60)+' h':'Hace '+Math.floor(elapsed/1440)+' día'+(elapsed<2880?'':'s')]
+ const m=law.state||{}
+ const result=(level,msg)=>[[level,msg],age]
+ for(const [key,label] of [['derogacion','Norma derogada'],['anulacion','Norma anulada']]){
+ const date=m['fecha_'+key]
+ if(date>day)return result('warn','Cambio el '+dateBOE(date))
+ if(date||m['estatus_'+key]==='S')return result('stop',label)
+ }
+ if(m.vigencia_agotada==='S'||s.end&&s.end<=day)return result('stop','Vigencia finalizada')
+ if(s.date>day)return result('warn','Entra en vigor el '+dateBOE(s.date))
+ if(/^(?:[^\n]*\n+)?\s*\(?(?:derogad[oa]|anulad[oa]|suprimid[oa])\.?\)?\s*$/i.test(s.text))return result('stop','Precepto sin efecto')
+ if(s.future?.length||s.end){
+ const change=[...s.future||[],s.end].filter(Boolean).sort()[0]
+ return result('warn',change<=day?'Versión por actualizar':'Cambio el '+dateBOE(change))
+ }
+ if(/\b(derogad[oa]|anulad[oa]|suprimid[oa])\b/i.test(s.text)||!s.date||Object.keys(m).length)return result('warn','Revisar el alcance')
+ if(age[0]!=='good')return result('warn','Pendiente de verificar')
+ return result('good','Sin alertas en el BOE')
+}
+function renderLaw(name,law,s,now=Date.now()){
+ const [valid,age]=lawSignals(law,s,now)
+ const stamp=law.downloaded?new Date(law.downloaded*1000).toLocaleString('es-ES',{dateStyle:'short',timeStyle:'short',timeZone:'Atlantic/Canary'})+' · Canarias':'Sin hora registrada'
+ const badge=(title,[level,value],detail)=>`<section class="signal ${level}"><small>${title}</small><strong>${esc(value)}</strong><span>${esc(detail)}</span></section>`
+ const lines=s.text.trim().split(/\n{2,}/)
+ const title=/^(art[íi]culo|art\.|anexo|regla)\s/i.test(lines[0])&&lines[0].length<260?lines.shift():name
+ return `<section class="lawPage"><section class="signals">${badge('Vigencia',valid,'Versión del '+dateBOE(s.date))}${badge('Última descarga',age,stamp)}</section><details><summary>Cómo interpretar los indicadores</summary>El verde indica que la copia no presenta alertas detectadas. El ámbar pide revisar la fuente o un cambio previsto. El rojo indica pérdida de vigencia detectada. La descarga pasa a ámbar a las 24 horas y a rojo a las 48. La fecha de versión corresponde al texto del artículo. Comprueba en el BOE cualquier duda sobre su aplicación.</details><h2>${esc(title)}</h2>${lines.map(line=>'<p>'+esc(line).replace(/^(\d+\.|[a-z]\))\s+/i,'<b>$1</b> ')+'</p>').join('')}<footer>AEBOE · Texto consolidado de carácter informativo</footer></section>`
 }

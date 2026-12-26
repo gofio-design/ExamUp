@@ -46,3 +46,16 @@ details.lawLinks>summary{cursor:pointer;font-weight:650;color:var(--green);paddi
 details.lawLinks button{display:block;margin:12px 0}
 .reader article{min-height:0;overflow:auto;white-space:pre-wrap;line-height:1.65;padding:16px max(16px,5%);background:#fafbf9;overflow-wrap:anywhere}
 .reader article[hidden],.reader iframe[hidden]{display:none}
+.reader article{white-space:normal;background:#f6f8f6;padding:20px;border-radius:12px}
+.reader .lawPage{max-width:76ch;margin:auto;color:#20352f}
+.reader .signals{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.reader .signal{background:white;border:1px solid #dce5df;border-radius:12px;padding:13px 18px;display:grid;gap:2px}
+.signal small{letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:#51645b}
+.signal strong{font-size:17px;color:var(--tone)}
+.signal strong:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;margin-right:8px}
+.signal.good{--tone:#007346}.signal.warn{--tone:#925400}.signal.stop{--tone:#b32a2a}
+.signal span,.lawPage details,.lawPage footer{color:#51645b;font-size:14px}
+.lawPage details{margin:10px 0 24px}.lawPage summary{cursor:pointer}
+.reader .lawPage h2{font-size:24px;line-height:1.3}
+.reader .lawPage p{font-size:17px;line-height:1.75;margin:1em 0;white-space:pre-wrap}
+.lawPage p b{color:#00683e;margin-right:5px}

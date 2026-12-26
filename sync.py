@@ -29,6 +29,7 @@ events=[]
 def notify(id,msg): events.append([stamp,id,msg])
 for id,blocks in targets.items():
     doc=get(id,'/id/'+id)
+    downloaded=int((Path(cache)/id).stat().st_mtime if cache else dt.datetime.now(dt.timezone.utc).timestamp())
     meta=doc.find('metadatos')
     if meta.findtext('identificador')!=id: raise ValueError(id)
     prev=old.get('laws',{}).get(id)
@@ -61,7 +62,7 @@ for id,blocks in targets.items():
         if state!=prev['state']:notify(id,'Cambio de estado · '+str(state))
         for link in set(links)-set(prev['links']):notify(id,link)
         if updated!=prev['updated']:notify(id,'Nueva actualización del BOE · '+meta.findtext('titulo'))
-    laws[id]=dict(state=state,links=links,updated=updated,body=body)
+    laws[id]=dict(downloaded=downloaded,state=state,links=links,updated=updated,body=body)
 start=min(old.get('date',stamp),(today-dt.timedelta(days=14)).strftime('%Y%m%d'))
 feed=get('feed','?from='+start+'&limit=-1')
 seen=set(old.get('seen',[]))
