@@ -1,0 +1,870 @@
+Tema 41 · Word 365
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Word 365 · edición y estructura
+
+Estilos de título:definen jerarquía reconocible para generar índices de contenido
+
+Tabla de contenido:lista organizada de apartados con referencias a páginas
+
+Salto de página:comienza texto en la página siguiente sin crear una sección
+
+Salto de sección continuo:crea una sección nueva en la misma página
+
+Encabezado de página:área repetible en el margen superior
+
+Pie de página:área repetible en el margen inferior
+
+Nota al pie:aclaración vinculada al texto situada normalmente al final de la página
+
+Nota al final:aclaración numerada situada al final del documento o de la sección
+
+Sangría francesa:desplaza las líneas posteriores respecto de la primera
+
+Interlineado:distancia vertical entre líneas de un párrafo
+
+Espaciado posterior:separación adicional tras finalizar un párrafo
+
+Control de cambios:registra inserciones y eliminaciones para aceptar o rechazar
+
+Comentario:anotación de revisión sin modificar directamente el texto principal
+
+Combinar correspondencia:produce documentos individualizados desde una lista de destinatarios
+
+Plantilla DOTX:modelo reutilizable de Word sin macros
+
+Panel de navegación:permite saltar entre títulos y buscar texto en el documento
+
+Práctica oral
+
+C1-T41-001 · ¿Qué opción corresponde a esta descripción?
+definen jerarquía reconocible para generar índices de contenido
+A) Salto de página
+B) Estilos de título
+C) Nota al pie
+D) Control de cambios
+Clave para después del intento · B · Estilos de título → definen jerarquía reconocible para generar índices de contenido
+
+C1-T41-002 · Word 365 · ¿Qué corresponde a «Estilos de título»?
+A) definen jerarquía reconocible para generar índices de contenido
+B) aclaración vinculada al texto situada normalmente al final de la página
+C) registra inserciones y eliminaciones para aceptar o rechazar
+D) modelo reutilizable de Word sin macros
+Clave para después del intento · A · Estilos de título → definen jerarquía reconocible para generar índices de contenido
+
+C1-T41-003 · Identifica en este orden los dos elementos.
+1. definen jerarquía reconocible para generar índices de contenido
+2. aclaración vinculada al texto situada normalmente al final de la página
+A) Nota al pie · Estilos de título
+B) Estilos de título · Plantilla DOTX
+C) Control de cambios · Nota al pie
+D) Estilos de título · Nota al pie
+Clave para después del intento · D · Estilos de título → definen jerarquía reconocible para generar índices de contenido · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+
+C1-T41-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• definen jerarquía reconocible para generar índices de contenido
+• registra inserciones y eliminaciones para aceptar o rechazar
+A) Salto de página · Control de cambios
+B) Estilos de título · Nota al pie
+C) Estilos de título · Control de cambios
+D) Nota al pie · Salto de página
+Clave para después del intento · C · Estilos de título → definen jerarquía reconocible para generar índices de contenido · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+
+C1-T41-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Control de cambios · Estilos de título · Nota al pie · Salto de página
+A) Salto de página → comienza texto en la página siguiente sin crear una sección
+B) Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+C) Estilos de título → modelo reutilizable de Word sin macros
+D) Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+Clave para después del intento · C · Estilos de título → definen jerarquía reconocible para generar índices de contenido · Plantilla DOTX → modelo reutilizable de Word sin macros
+
+C1-T41-006 · Selecciona la única correspondencia correcta.
+Control de cambios · Estilos de título · Nota al pie · Plantilla DOTX
+A) Nota al pie → registra inserciones y eliminaciones para aceptar o rechazar
+B) Estilos de título → definen jerarquía reconocible para generar índices de contenido
+C) Control de cambios → modelo reutilizable de Word sin macros
+D) Plantilla DOTX → aclaración vinculada al texto situada normalmente al final de la página
+Clave para después del intento · B · Estilos de título → definen jerarquía reconocible para generar índices de contenido · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar · Plantilla DOTX → modelo reutilizable de Word sin macros
+
+C1-T41-007 · ¿Qué opción corresponde a esta descripción?
+lista organizada de apartados con referencias a páginas
+A) Tabla de contenido
+B) Salto de sección continuo
+C) Nota al final
+D) Comentario
+Clave para después del intento · A · Tabla de contenido → lista organizada de apartados con referencias a páginas
+
+C1-T41-008 · Word 365 · ¿Qué corresponde a «Tabla de contenido»?
+A) aclaración numerada situada al final del documento o de la sección
+B) anotación de revisión sin modificar directamente el texto principal
+C) permite saltar entre títulos y buscar texto en el documento
+D) lista organizada de apartados con referencias a páginas
+Clave para después del intento · D · Tabla de contenido → lista organizada de apartados con referencias a páginas
+
+C1-T41-009 · Identifica en este orden los dos elementos.
+1. lista organizada de apartados con referencias a páginas
+2. aclaración numerada situada al final del documento o de la sección
+A) Nota al final · Tabla de contenido
+B) Tabla de contenido · Panel de navegación
+C) Comentario · Nota al final
+D) Tabla de contenido · Nota al final
+Clave para después del intento · D · Tabla de contenido → lista organizada de apartados con referencias a páginas · Nota al final → aclaración numerada situada al final del documento o de la sección
+
+C1-T41-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• lista organizada de apartados con referencias a páginas
+• anotación de revisión sin modificar directamente el texto principal
+A) Salto de sección continuo · Comentario
+B) Tabla de contenido · Nota al final
+C) Tabla de contenido · Comentario
+D) Nota al final · Salto de sección continuo
+Clave para después del intento · C · Tabla de contenido → lista organizada de apartados con referencias a páginas · Comentario → anotación de revisión sin modificar directamente el texto principal
+
+C1-T41-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Comentario · Nota al final · Salto de sección continuo · Tabla de contenido
+A) Salto de sección continuo → crea una sección nueva en la misma página
+B) Tabla de contenido → permite saltar entre títulos y buscar texto en el documento
+C) Nota al final → aclaración numerada situada al final del documento o de la sección
+D) Comentario → anotación de revisión sin modificar directamente el texto principal
+Clave para después del intento · B · Tabla de contenido → lista organizada de apartados con referencias a páginas · Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+
+C1-T41-012 · Selecciona la única correspondencia correcta.
+Comentario · Nota al final · Panel de navegación · Tabla de contenido
+A) Tabla de contenido → lista organizada de apartados con referencias a páginas
+B) Nota al final → anotación de revisión sin modificar directamente el texto principal
+C) Comentario → permite saltar entre títulos y buscar texto en el documento
+D) Panel de navegación → aclaración numerada situada al final del documento o de la sección
+Clave para después del intento · A · Tabla de contenido → lista organizada de apartados con referencias a páginas · Nota al final → aclaración numerada situada al final del documento o de la sección · Comentario → anotación de revisión sin modificar directamente el texto principal · Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+
+C1-T41-013 · ¿Qué opción corresponde a esta descripción?
+comienza texto en la página siguiente sin crear una sección
+A) Salto de página
+B) Encabezado de página
+C) Sangría francesa
+D) Combinar correspondencia
+Clave para después del intento · A · Salto de página → comienza texto en la página siguiente sin crear una sección
+
+C1-T41-014 · Word 365 · ¿Qué corresponde a «Salto de página»?
+A) desplaza las líneas posteriores respecto de la primera
+B) produce documentos individualizados desde una lista de destinatarios
+C) definen jerarquía reconocible para generar índices de contenido
+D) comienza texto en la página siguiente sin crear una sección
+Clave para después del intento · D · Salto de página → comienza texto en la página siguiente sin crear una sección
+
+C1-T41-015 · Identifica en este orden los dos elementos.
+1. comienza texto en la página siguiente sin crear una sección
+2. desplaza las líneas posteriores respecto de la primera
+A) Sangría francesa · Salto de página
+B) Salto de página · Estilos de título
+C) Salto de página · Sangría francesa
+D) Combinar correspondencia · Sangría francesa
+Clave para después del intento · C · Salto de página → comienza texto en la página siguiente sin crear una sección · Sangría francesa → desplaza las líneas posteriores respecto de la primera
+
+C1-T41-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• comienza texto en la página siguiente sin crear una sección
+• produce documentos individualizados desde una lista de destinatarios
+A) Encabezado de página · Combinar correspondencia
+B) Salto de página · Combinar correspondencia
+C) Salto de página · Sangría francesa
+D) Sangría francesa · Encabezado de página
+Clave para después del intento · B · Salto de página → comienza texto en la página siguiente sin crear una sección · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+
+C1-T41-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Combinar correspondencia · Encabezado de página · Salto de página · Sangría francesa
+A) Encabezado de página → área repetible en el margen superior
+B) Salto de página → definen jerarquía reconocible para generar índices de contenido
+C) Sangría francesa → desplaza las líneas posteriores respecto de la primera
+D) Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+Clave para después del intento · B · Salto de página → comienza texto en la página siguiente sin crear una sección · Estilos de título → definen jerarquía reconocible para generar índices de contenido
+
+C1-T41-018 · Selecciona la única correspondencia correcta.
+Combinar correspondencia · Estilos de título · Salto de página · Sangría francesa
+A) Salto de página → comienza texto en la página siguiente sin crear una sección
+B) Sangría francesa → produce documentos individualizados desde una lista de destinatarios
+C) Combinar correspondencia → definen jerarquía reconocible para generar índices de contenido
+D) Estilos de título → desplaza las líneas posteriores respecto de la primera
+Clave para después del intento · A · Salto de página → comienza texto en la página siguiente sin crear una sección · Sangría francesa → desplaza las líneas posteriores respecto de la primera · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios · Estilos de título → definen jerarquía reconocible para generar índices de contenido
+
+C1-T41-019 · ¿Qué opción corresponde a esta descripción?
+crea una sección nueva en la misma página
+A) Pie de página
+B) Interlineado
+C) Plantilla DOTX
+D) Salto de sección continuo
+Clave para después del intento · D · Salto de sección continuo → crea una sección nueva en la misma página
+
+C1-T41-020 · Word 365 · ¿Qué corresponde a «Salto de sección continuo»?
+A) distancia vertical entre líneas de un párrafo
+B) modelo reutilizable de Word sin macros
+C) crea una sección nueva en la misma página
+D) lista organizada de apartados con referencias a páginas
+Clave para después del intento · C · Salto de sección continuo → crea una sección nueva en la misma página
+
+C1-T41-021 · Identifica en este orden los dos elementos.
+1. crea una sección nueva en la misma página
+2. distancia vertical entre líneas de un párrafo
+A) Interlineado · Salto de sección continuo
+B) Salto de sección continuo · Tabla de contenido
+C) Salto de sección continuo · Interlineado
+D) Plantilla DOTX · Interlineado
+Clave para después del intento · C · Salto de sección continuo → crea una sección nueva en la misma página · Interlineado → distancia vertical entre líneas de un párrafo
+
+C1-T41-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• crea una sección nueva en la misma página
+• modelo reutilizable de Word sin macros
+A) Pie de página · Plantilla DOTX
+B) Salto de sección continuo · Plantilla DOTX
+C) Salto de sección continuo · Interlineado
+D) Interlineado · Pie de página
+Clave para después del intento · B · Salto de sección continuo → crea una sección nueva en la misma página · Plantilla DOTX → modelo reutilizable de Word sin macros
+
+C1-T41-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Interlineado · Pie de página · Plantilla DOTX · Salto de sección continuo
+A) Salto de sección continuo → lista organizada de apartados con referencias a páginas
+B) Pie de página → área repetible en el margen inferior
+C) Interlineado → distancia vertical entre líneas de un párrafo
+D) Plantilla DOTX → modelo reutilizable de Word sin macros
+Clave para después del intento · A · Salto de sección continuo → crea una sección nueva en la misma página · Tabla de contenido → lista organizada de apartados con referencias a páginas
+
+C1-T41-024 · Selecciona la única correspondencia correcta.
+Interlineado · Plantilla DOTX · Salto de sección continuo · Tabla de contenido
+A) Interlineado → modelo reutilizable de Word sin macros
+B) Plantilla DOTX → lista organizada de apartados con referencias a páginas
+C) Tabla de contenido → distancia vertical entre líneas de un párrafo
+D) Salto de sección continuo → crea una sección nueva en la misma página
+Clave para después del intento · D · Salto de sección continuo → crea una sección nueva en la misma página · Interlineado → distancia vertical entre líneas de un párrafo · Plantilla DOTX → modelo reutilizable de Word sin macros · Tabla de contenido → lista organizada de apartados con referencias a páginas
+
+C1-T41-025 · ¿Qué opción corresponde a esta descripción?
+área repetible en el margen superior
+A) Nota al pie
+B) Espaciado posterior
+C) Panel de navegación
+D) Encabezado de página
+Clave para después del intento · D · Encabezado de página → área repetible en el margen superior
+
+C1-T41-026 · Word 365 · ¿Qué corresponde a «Encabezado de página»?
+A) separación adicional tras finalizar un párrafo
+B) permite saltar entre títulos y buscar texto en el documento
+C) área repetible en el margen superior
+D) comienza texto en la página siguiente sin crear una sección
+Clave para después del intento · C · Encabezado de página → área repetible en el margen superior
+
+C1-T41-027 · Identifica en este orden los dos elementos.
+1. área repetible en el margen superior
+2. separación adicional tras finalizar un párrafo
+A) Espaciado posterior · Encabezado de página
+B) Encabezado de página · Espaciado posterior
+C) Encabezado de página · Salto de página
+D) Panel de navegación · Espaciado posterior
+Clave para después del intento · B · Encabezado de página → área repetible en el margen superior · Espaciado posterior → separación adicional tras finalizar un párrafo
+
+C1-T41-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• área repetible en el margen superior
+• permite saltar entre títulos y buscar texto en el documento
+A) Encabezado de página · Panel de navegación
+B) Nota al pie · Panel de navegación
+C) Encabezado de página · Espaciado posterior
+D) Espaciado posterior · Nota al pie
+Clave para después del intento · A · Encabezado de página → área repetible en el margen superior · Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+
+C1-T41-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Encabezado de página · Espaciado posterior · Nota al pie · Panel de navegación
+A) Encabezado de página → comienza texto en la página siguiente sin crear una sección
+B) Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+C) Espaciado posterior → separación adicional tras finalizar un párrafo
+D) Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+Clave para después del intento · A · Encabezado de página → área repetible en el margen superior · Salto de página → comienza texto en la página siguiente sin crear una sección
+
+C1-T41-030 · Selecciona la única correspondencia correcta.
+Encabezado de página · Espaciado posterior · Panel de navegación · Salto de página
+A) Espaciado posterior → permite saltar entre títulos y buscar texto en el documento
+B) Panel de navegación → comienza texto en la página siguiente sin crear una sección
+C) Salto de página → separación adicional tras finalizar un párrafo
+D) Encabezado de página → área repetible en el margen superior
+Clave para después del intento · D · Encabezado de página → área repetible en el margen superior · Espaciado posterior → separación adicional tras finalizar un párrafo · Panel de navegación → permite saltar entre títulos y buscar texto en el documento · Salto de página → comienza texto en la página siguiente sin crear una sección
+
+C1-T41-031 · ¿Qué opción corresponde a esta descripción?
+área repetible en el margen inferior
+A) Nota al final
+B) Control de cambios
+C) Pie de página
+D) Estilos de título
+Clave para después del intento · C · Pie de página → área repetible en el margen inferior
+
+C1-T41-032 · Word 365 · ¿Qué corresponde a «Pie de página»?
+A) registra inserciones y eliminaciones para aceptar o rechazar
+B) área repetible en el margen inferior
+C) definen jerarquía reconocible para generar índices de contenido
+D) crea una sección nueva en la misma página
+Clave para después del intento · B · Pie de página → área repetible en el margen inferior
+
+C1-T41-033 · Identifica en este orden los dos elementos.
+1. área repetible en el margen inferior
+2. registra inserciones y eliminaciones para aceptar o rechazar
+A) Control de cambios · Pie de página
+B) Pie de página · Control de cambios
+C) Pie de página · Salto de sección continuo
+D) Estilos de título · Control de cambios
+Clave para después del intento · B · Pie de página → área repetible en el margen inferior · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+
+C1-T41-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• área repetible en el margen inferior
+• definen jerarquía reconocible para generar índices de contenido
+A) Pie de página · Estilos de título
+B) Nota al final · Estilos de título
+C) Pie de página · Control de cambios
+D) Control de cambios · Nota al final
+Clave para después del intento · A · Pie de página → área repetible en el margen inferior · Estilos de título → definen jerarquía reconocible para generar índices de contenido
+
+C1-T41-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Control de cambios · Estilos de título · Nota al final · Pie de página
+A) Nota al final → aclaración numerada situada al final del documento o de la sección
+B) Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+C) Estilos de título → definen jerarquía reconocible para generar índices de contenido
+D) Pie de página → crea una sección nueva en la misma página
+Clave para después del intento · D · Pie de página → área repetible en el margen inferior · Salto de sección continuo → crea una sección nueva en la misma página
+
+C1-T41-036 · Selecciona la única correspondencia correcta.
+Control de cambios · Estilos de título · Pie de página · Salto de sección continuo
+A) Control de cambios → definen jerarquía reconocible para generar índices de contenido
+B) Estilos de título → crea una sección nueva en la misma página
+C) Pie de página → área repetible en el margen inferior
+D) Salto de sección continuo → registra inserciones y eliminaciones para aceptar o rechazar
+Clave para después del intento · C · Pie de página → área repetible en el margen inferior · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar · Estilos de título → definen jerarquía reconocible para generar índices de contenido · Salto de sección continuo → crea una sección nueva en la misma página
+
+C1-T41-037 · ¿Qué opción corresponde a esta descripción?
+aclaración vinculada al texto situada normalmente al final de la página
+A) Sangría francesa
+B) Comentario
+C) Nota al pie
+D) Tabla de contenido
+Clave para después del intento · C · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+
+C1-T41-038 · Word 365 · ¿Qué corresponde a «Nota al pie»?
+A) anotación de revisión sin modificar directamente el texto principal
+B) aclaración vinculada al texto situada normalmente al final de la página
+C) lista organizada de apartados con referencias a páginas
+D) área repetible en el margen superior
+Clave para después del intento · B · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+
+C1-T41-039 · Identifica en este orden los dos elementos.
+1. aclaración vinculada al texto situada normalmente al final de la página
+2. anotación de revisión sin modificar directamente el texto principal
+A) Nota al pie · Comentario
+B) Comentario · Nota al pie
+C) Nota al pie · Encabezado de página
+D) Tabla de contenido · Comentario
+Clave para después del intento · A · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página · Comentario → anotación de revisión sin modificar directamente el texto principal
+
+C1-T41-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• aclaración vinculada al texto situada normalmente al final de la página
+• lista organizada de apartados con referencias a páginas
+A) Sangría francesa · Tabla de contenido
+B) Nota al pie · Comentario
+C) Comentario · Sangría francesa
+D) Nota al pie · Tabla de contenido
+Clave para después del intento · D · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página · Tabla de contenido → lista organizada de apartados con referencias a páginas
+
+C1-T41-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Comentario · Nota al pie · Sangría francesa · Tabla de contenido
+A) Sangría francesa → desplaza las líneas posteriores respecto de la primera
+B) Comentario → anotación de revisión sin modificar directamente el texto principal
+C) Tabla de contenido → lista organizada de apartados con referencias a páginas
+D) Nota al pie → área repetible en el margen superior
+Clave para después del intento · D · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página · Encabezado de página → área repetible en el margen superior
+
+C1-T41-042 · Selecciona la única correspondencia correcta.
+Comentario · Encabezado de página · Nota al pie · Tabla de contenido
+A) Comentario → lista organizada de apartados con referencias a páginas
+B) Tabla de contenido → área repetible en el margen superior
+C) Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+D) Encabezado de página → anotación de revisión sin modificar directamente el texto principal
+Clave para después del intento · C · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página · Comentario → anotación de revisión sin modificar directamente el texto principal · Tabla de contenido → lista organizada de apartados con referencias a páginas · Encabezado de página → área repetible en el margen superior
+
+C1-T41-043 · ¿Qué opción corresponde a esta descripción?
+aclaración numerada situada al final del documento o de la sección
+A) Interlineado
+B) Nota al final
+C) Combinar correspondencia
+D) Salto de página
+Clave para después del intento · B · Nota al final → aclaración numerada situada al final del documento o de la sección
+
+C1-T41-044 · Word 365 · ¿Qué corresponde a «Nota al final»?
+A) aclaración numerada situada al final del documento o de la sección
+B) produce documentos individualizados desde una lista de destinatarios
+C) comienza texto en la página siguiente sin crear una sección
+D) área repetible en el margen inferior
+Clave para después del intento · A · Nota al final → aclaración numerada situada al final del documento o de la sección
+
+C1-T41-045 · Identifica en este orden los dos elementos.
+1. aclaración numerada situada al final del documento o de la sección
+2. produce documentos individualizados desde una lista de destinatarios
+A) Nota al final · Combinar correspondencia
+B) Combinar correspondencia · Nota al final
+C) Nota al final · Pie de página
+D) Salto de página · Combinar correspondencia
+Clave para después del intento · A · Nota al final → aclaración numerada situada al final del documento o de la sección · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+
+C1-T41-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• aclaración numerada situada al final del documento o de la sección
+• comienza texto en la página siguiente sin crear una sección
+A) Interlineado · Salto de página
+B) Nota al final · Combinar correspondencia
+C) Combinar correspondencia · Interlineado
+D) Nota al final · Salto de página
+Clave para después del intento · D · Nota al final → aclaración numerada situada al final del documento o de la sección · Salto de página → comienza texto en la página siguiente sin crear una sección
+
+C1-T41-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Combinar correspondencia · Interlineado · Nota al final · Salto de página
+A) Interlineado → distancia vertical entre líneas de un párrafo
+B) Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+C) Nota al final → área repetible en el margen inferior
+D) Salto de página → comienza texto en la página siguiente sin crear una sección
+Clave para después del intento · C · Nota al final → aclaración numerada situada al final del documento o de la sección · Pie de página → área repetible en el margen inferior
+
+C1-T41-048 · Selecciona la única correspondencia correcta.
+Combinar correspondencia · Nota al final · Pie de página · Salto de página
+A) Combinar correspondencia → comienza texto en la página siguiente sin crear una sección
+B) Nota al final → aclaración numerada situada al final del documento o de la sección
+C) Salto de página → área repetible en el margen inferior
+D) Pie de página → produce documentos individualizados desde una lista de destinatarios
+Clave para después del intento · B · Nota al final → aclaración numerada situada al final del documento o de la sección · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios · Salto de página → comienza texto en la página siguiente sin crear una sección · Pie de página → área repetible en el margen inferior
+
+C1-T41-049 · ¿Qué opción corresponde a esta descripción?
+desplaza las líneas posteriores respecto de la primera
+A) Espaciado posterior
+B) Sangría francesa
+C) Plantilla DOTX
+D) Salto de sección continuo
+Clave para después del intento · B · Sangría francesa → desplaza las líneas posteriores respecto de la primera
+
+C1-T41-050 · Word 365 · ¿Qué corresponde a «Sangría francesa»?
+A) desplaza las líneas posteriores respecto de la primera
+B) modelo reutilizable de Word sin macros
+C) crea una sección nueva en la misma página
+D) aclaración vinculada al texto situada normalmente al final de la página
+Clave para después del intento · A · Sangría francesa → desplaza las líneas posteriores respecto de la primera
+
+C1-T41-051 · Identifica en este orden los dos elementos.
+1. desplaza las líneas posteriores respecto de la primera
+2. modelo reutilizable de Word sin macros
+A) Plantilla DOTX · Sangría francesa
+B) Sangría francesa · Nota al pie
+C) Salto de sección continuo · Plantilla DOTX
+D) Sangría francesa · Plantilla DOTX
+Clave para después del intento · D · Sangría francesa → desplaza las líneas posteriores respecto de la primera · Plantilla DOTX → modelo reutilizable de Word sin macros
+
+C1-T41-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• desplaza las líneas posteriores respecto de la primera
+• crea una sección nueva en la misma página
+A) Espaciado posterior · Salto de sección continuo
+B) Sangría francesa · Plantilla DOTX
+C) Sangría francesa · Salto de sección continuo
+D) Plantilla DOTX · Espaciado posterior
+Clave para después del intento · C · Sangría francesa → desplaza las líneas posteriores respecto de la primera · Salto de sección continuo → crea una sección nueva en la misma página
+
+C1-T41-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Espaciado posterior · Plantilla DOTX · Salto de sección continuo · Sangría francesa
+A) Espaciado posterior → separación adicional tras finalizar un párrafo
+B) Plantilla DOTX → modelo reutilizable de Word sin macros
+C) Sangría francesa → aclaración vinculada al texto situada normalmente al final de la página
+D) Salto de sección continuo → crea una sección nueva en la misma página
+Clave para después del intento · C · Sangría francesa → desplaza las líneas posteriores respecto de la primera · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+
+C1-T41-054 · Selecciona la única correspondencia correcta.
+Nota al pie · Plantilla DOTX · Salto de sección continuo · Sangría francesa
+A) Plantilla DOTX → crea una sección nueva en la misma página
+B) Sangría francesa → desplaza las líneas posteriores respecto de la primera
+C) Salto de sección continuo → aclaración vinculada al texto situada normalmente al final de la página
+D) Nota al pie → modelo reutilizable de Word sin macros
+Clave para después del intento · B · Sangría francesa → desplaza las líneas posteriores respecto de la primera · Plantilla DOTX → modelo reutilizable de Word sin macros · Salto de sección continuo → crea una sección nueva en la misma página · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+
+C1-T41-055 · ¿Qué opción corresponde a esta descripción?
+distancia vertical entre líneas de un párrafo
+A) Interlineado
+B) Control de cambios
+C) Panel de navegación
+D) Encabezado de página
+Clave para después del intento · A · Interlineado → distancia vertical entre líneas de un párrafo
+
+C1-T41-056 · Word 365 · ¿Qué corresponde a «Interlineado»?
+A) permite saltar entre títulos y buscar texto en el documento
+B) área repetible en el margen superior
+C) aclaración numerada situada al final del documento o de la sección
+D) distancia vertical entre líneas de un párrafo
+Clave para después del intento · D · Interlineado → distancia vertical entre líneas de un párrafo
+
+C1-T41-057 · Identifica en este orden los dos elementos.
+1. distancia vertical entre líneas de un párrafo
+2. permite saltar entre títulos y buscar texto en el documento
+A) Panel de navegación · Interlineado
+B) Interlineado · Nota al final
+C) Encabezado de página · Panel de navegación
+D) Interlineado · Panel de navegación
+Clave para después del intento · D · Interlineado → distancia vertical entre líneas de un párrafo · Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+
+C1-T41-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• distancia vertical entre líneas de un párrafo
+• área repetible en el margen superior
+A) Control de cambios · Encabezado de página
+B) Interlineado · Panel de navegación
+C) Interlineado · Encabezado de página
+D) Panel de navegación · Control de cambios
+Clave para después del intento · C · Interlineado → distancia vertical entre líneas de un párrafo · Encabezado de página → área repetible en el margen superior
+
+C1-T41-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Control de cambios · Encabezado de página · Interlineado · Panel de navegación
+A) Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+B) Interlineado → aclaración numerada situada al final del documento o de la sección
+C) Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+D) Encabezado de página → área repetible en el margen superior
+Clave para después del intento · B · Interlineado → distancia vertical entre líneas de un párrafo · Nota al final → aclaración numerada situada al final del documento o de la sección
+
+C1-T41-060 · Selecciona la única correspondencia correcta.
+Encabezado de página · Interlineado · Nota al final · Panel de navegación
+A) Interlineado → distancia vertical entre líneas de un párrafo
+B) Panel de navegación → área repetible en el margen superior
+C) Encabezado de página → aclaración numerada situada al final del documento o de la sección
+D) Nota al final → permite saltar entre títulos y buscar texto en el documento
+Clave para después del intento · A · Interlineado → distancia vertical entre líneas de un párrafo · Panel de navegación → permite saltar entre títulos y buscar texto en el documento · Encabezado de página → área repetible en el margen superior · Nota al final → aclaración numerada situada al final del documento o de la sección
+
+C1-T41-061 · ¿Qué opción corresponde a esta descripción?
+separación adicional tras finalizar un párrafo
+A) Espaciado posterior
+B) Comentario
+C) Estilos de título
+D) Pie de página
+Clave para después del intento · A · Espaciado posterior → separación adicional tras finalizar un párrafo
+
+C1-T41-062 · Word 365 · ¿Qué corresponde a «Espaciado posterior»?
+A) definen jerarquía reconocible para generar índices de contenido
+B) área repetible en el margen inferior
+C) desplaza las líneas posteriores respecto de la primera
+D) separación adicional tras finalizar un párrafo
+Clave para después del intento · D · Espaciado posterior → separación adicional tras finalizar un párrafo
+
+C1-T41-063 · Identifica en este orden los dos elementos.
+1. separación adicional tras finalizar un párrafo
+2. definen jerarquía reconocible para generar índices de contenido
+A) Estilos de título · Espaciado posterior
+B) Espaciado posterior · Sangría francesa
+C) Espaciado posterior · Estilos de título
+D) Pie de página · Estilos de título
+Clave para después del intento · C · Espaciado posterior → separación adicional tras finalizar un párrafo · Estilos de título → definen jerarquía reconocible para generar índices de contenido
+
+C1-T41-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• separación adicional tras finalizar un párrafo
+• área repetible en el margen inferior
+A) Comentario · Pie de página
+B) Espaciado posterior · Pie de página
+C) Espaciado posterior · Estilos de título
+D) Estilos de título · Comentario
+Clave para después del intento · B · Espaciado posterior → separación adicional tras finalizar un párrafo · Pie de página → área repetible en el margen inferior
+
+C1-T41-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Comentario · Espaciado posterior · Estilos de título · Pie de página
+A) Comentario → anotación de revisión sin modificar directamente el texto principal
+B) Espaciado posterior → desplaza las líneas posteriores respecto de la primera
+C) Estilos de título → definen jerarquía reconocible para generar índices de contenido
+D) Pie de página → área repetible en el margen inferior
+Clave para después del intento · B · Espaciado posterior → separación adicional tras finalizar un párrafo · Sangría francesa → desplaza las líneas posteriores respecto de la primera
+
+C1-T41-066 · Selecciona la única correspondencia correcta.
+Espaciado posterior · Estilos de título · Pie de página · Sangría francesa
+A) Espaciado posterior → separación adicional tras finalizar un párrafo
+B) Estilos de título → área repetible en el margen inferior
+C) Pie de página → desplaza las líneas posteriores respecto de la primera
+D) Sangría francesa → definen jerarquía reconocible para generar índices de contenido
+Clave para después del intento · A · Espaciado posterior → separación adicional tras finalizar un párrafo · Estilos de título → definen jerarquía reconocible para generar índices de contenido · Pie de página → área repetible en el margen inferior · Sangría francesa → desplaza las líneas posteriores respecto de la primera
+
+C1-T41-067 · ¿Qué opción corresponde a esta descripción?
+registra inserciones y eliminaciones para aceptar o rechazar
+A) Combinar correspondencia
+B) Tabla de contenido
+C) Nota al pie
+D) Control de cambios
+Clave para después del intento · D · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+
+C1-T41-068 · Word 365 · ¿Qué corresponde a «Control de cambios»?
+A) lista organizada de apartados con referencias a páginas
+B) aclaración vinculada al texto situada normalmente al final de la página
+C) registra inserciones y eliminaciones para aceptar o rechazar
+D) distancia vertical entre líneas de un párrafo
+Clave para después del intento · C · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+
+C1-T41-069 · Identifica en este orden los dos elementos.
+1. registra inserciones y eliminaciones para aceptar o rechazar
+2. lista organizada de apartados con referencias a páginas
+A) Tabla de contenido · Control de cambios
+B) Control de cambios · Interlineado
+C) Control de cambios · Tabla de contenido
+D) Nota al pie · Tabla de contenido
+Clave para después del intento · C · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar · Tabla de contenido → lista organizada de apartados con referencias a páginas
+
+C1-T41-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• registra inserciones y eliminaciones para aceptar o rechazar
+• aclaración vinculada al texto situada normalmente al final de la página
+A) Combinar correspondencia · Nota al pie
+B) Control de cambios · Nota al pie
+C) Control de cambios · Tabla de contenido
+D) Tabla de contenido · Combinar correspondencia
+Clave para después del intento · B · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+
+C1-T41-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Combinar correspondencia · Control de cambios · Nota al pie · Tabla de contenido
+A) Control de cambios → distancia vertical entre líneas de un párrafo
+B) Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+C) Tabla de contenido → lista organizada de apartados con referencias a páginas
+D) Nota al pie → aclaración vinculada al texto situada normalmente al final de la página
+Clave para después del intento · A · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar · Interlineado → distancia vertical entre líneas de un párrafo
+
+C1-T41-072 · Selecciona la única correspondencia correcta.
+Control de cambios · Interlineado · Nota al pie · Tabla de contenido
+A) Tabla de contenido → aclaración vinculada al texto situada normalmente al final de la página
+B) Nota al pie → distancia vertical entre líneas de un párrafo
+C) Interlineado → lista organizada de apartados con referencias a páginas
+D) Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+Clave para después del intento · D · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar · Tabla de contenido → lista organizada de apartados con referencias a páginas · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página · Interlineado → distancia vertical entre líneas de un párrafo
+
+C1-T41-073 · ¿Qué opción corresponde a esta descripción?
+anotación de revisión sin modificar directamente el texto principal
+A) Plantilla DOTX
+B) Salto de página
+C) Nota al final
+D) Comentario
+Clave para después del intento · D · Comentario → anotación de revisión sin modificar directamente el texto principal
+
+C1-T41-074 · Word 365 · ¿Qué corresponde a «Comentario»?
+A) comienza texto en la página siguiente sin crear una sección
+B) aclaración numerada situada al final del documento o de la sección
+C) anotación de revisión sin modificar directamente el texto principal
+D) separación adicional tras finalizar un párrafo
+Clave para después del intento · C · Comentario → anotación de revisión sin modificar directamente el texto principal
+
+C1-T41-075 · Identifica en este orden los dos elementos.
+1. anotación de revisión sin modificar directamente el texto principal
+2. comienza texto en la página siguiente sin crear una sección
+A) Salto de página · Comentario
+B) Comentario · Salto de página
+C) Comentario · Espaciado posterior
+D) Nota al final · Salto de página
+Clave para después del intento · B · Comentario → anotación de revisión sin modificar directamente el texto principal · Salto de página → comienza texto en la página siguiente sin crear una sección
+
+C1-T41-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• anotación de revisión sin modificar directamente el texto principal
+• aclaración numerada situada al final del documento o de la sección
+A) Comentario · Nota al final
+B) Plantilla DOTX · Nota al final
+C) Comentario · Salto de página
+D) Salto de página · Plantilla DOTX
+Clave para después del intento · A · Comentario → anotación de revisión sin modificar directamente el texto principal · Nota al final → aclaración numerada situada al final del documento o de la sección
+
+C1-T41-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Comentario · Nota al final · Plantilla DOTX · Salto de página
+A) Comentario → separación adicional tras finalizar un párrafo
+B) Plantilla DOTX → modelo reutilizable de Word sin macros
+C) Salto de página → comienza texto en la página siguiente sin crear una sección
+D) Nota al final → aclaración numerada situada al final del documento o de la sección
+Clave para después del intento · A · Comentario → anotación de revisión sin modificar directamente el texto principal · Espaciado posterior → separación adicional tras finalizar un párrafo
+
+C1-T41-078 · Selecciona la única correspondencia correcta.
+Comentario · Espaciado posterior · Nota al final · Salto de página
+A) Salto de página → aclaración numerada situada al final del documento o de la sección
+B) Nota al final → separación adicional tras finalizar un párrafo
+C) Espaciado posterior → comienza texto en la página siguiente sin crear una sección
+D) Comentario → anotación de revisión sin modificar directamente el texto principal
+Clave para después del intento · D · Comentario → anotación de revisión sin modificar directamente el texto principal · Salto de página → comienza texto en la página siguiente sin crear una sección · Nota al final → aclaración numerada situada al final del documento o de la sección · Espaciado posterior → separación adicional tras finalizar un párrafo
+
+C1-T41-079 · ¿Qué opción corresponde a esta descripción?
+produce documentos individualizados desde una lista de destinatarios
+A) Panel de navegación
+B) Salto de sección continuo
+C) Combinar correspondencia
+D) Sangría francesa
+Clave para después del intento · C · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+
+C1-T41-080 · Word 365 · ¿Qué corresponde a «Combinar correspondencia»?
+A) crea una sección nueva en la misma página
+B) produce documentos individualizados desde una lista de destinatarios
+C) desplaza las líneas posteriores respecto de la primera
+D) registra inserciones y eliminaciones para aceptar o rechazar
+Clave para después del intento · B · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+
+C1-T41-081 · Identifica en este orden los dos elementos.
+1. produce documentos individualizados desde una lista de destinatarios
+2. crea una sección nueva en la misma página
+A) Salto de sección continuo · Combinar correspondencia
+B) Combinar correspondencia · Salto de sección continuo
+C) Combinar correspondencia · Control de cambios
+D) Sangría francesa · Salto de sección continuo
+Clave para después del intento · B · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios · Salto de sección continuo → crea una sección nueva en la misma página
+
+C1-T41-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• produce documentos individualizados desde una lista de destinatarios
+• desplaza las líneas posteriores respecto de la primera
+A) Combinar correspondencia · Sangría francesa
+B) Panel de navegación · Sangría francesa
+C) Combinar correspondencia · Salto de sección continuo
+D) Salto de sección continuo · Panel de navegación
+Clave para después del intento · A · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios · Sangría francesa → desplaza las líneas posteriores respecto de la primera
+
+C1-T41-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Combinar correspondencia · Panel de navegación · Salto de sección continuo · Sangría francesa
+A) Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+B) Salto de sección continuo → crea una sección nueva en la misma página
+C) Sangría francesa → desplaza las líneas posteriores respecto de la primera
+D) Combinar correspondencia → registra inserciones y eliminaciones para aceptar o rechazar
+Clave para después del intento · D · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+
+C1-T41-084 · Selecciona la única correspondencia correcta.
+Combinar correspondencia · Control de cambios · Salto de sección continuo · Sangría francesa
+A) Salto de sección continuo → desplaza las líneas posteriores respecto de la primera
+B) Sangría francesa → registra inserciones y eliminaciones para aceptar o rechazar
+C) Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+D) Control de cambios → crea una sección nueva en la misma página
+Clave para después del intento · C · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios · Salto de sección continuo → crea una sección nueva en la misma página · Sangría francesa → desplaza las líneas posteriores respecto de la primera · Control de cambios → registra inserciones y eliminaciones para aceptar o rechazar
+
+C1-T41-085 · ¿Qué opción corresponde a esta descripción?
+modelo reutilizable de Word sin macros
+A) Estilos de título
+B) Encabezado de página
+C) Plantilla DOTX
+D) Interlineado
+Clave para después del intento · C · Plantilla DOTX → modelo reutilizable de Word sin macros
+
+C1-T41-086 · Word 365 · ¿Qué corresponde a «Plantilla DOTX»?
+A) área repetible en el margen superior
+B) modelo reutilizable de Word sin macros
+C) distancia vertical entre líneas de un párrafo
+D) anotación de revisión sin modificar directamente el texto principal
+Clave para después del intento · B · Plantilla DOTX → modelo reutilizable de Word sin macros
+
+C1-T41-087 · Identifica en este orden los dos elementos.
+1. modelo reutilizable de Word sin macros
+2. área repetible en el margen superior
+A) Plantilla DOTX · Encabezado de página
+B) Encabezado de página · Plantilla DOTX
+C) Plantilla DOTX · Comentario
+D) Interlineado · Encabezado de página
+Clave para después del intento · A · Plantilla DOTX → modelo reutilizable de Word sin macros · Encabezado de página → área repetible en el margen superior
+
+C1-T41-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• modelo reutilizable de Word sin macros
+• distancia vertical entre líneas de un párrafo
+A) Estilos de título · Interlineado
+B) Plantilla DOTX · Encabezado de página
+C) Encabezado de página · Estilos de título
+D) Plantilla DOTX · Interlineado
+Clave para después del intento · D · Plantilla DOTX → modelo reutilizable de Word sin macros · Interlineado → distancia vertical entre líneas de un párrafo
+
+C1-T41-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Encabezado de página · Estilos de título · Interlineado · Plantilla DOTX
+A) Estilos de título → definen jerarquía reconocible para generar índices de contenido
+B) Encabezado de página → área repetible en el margen superior
+C) Interlineado → distancia vertical entre líneas de un párrafo
+D) Plantilla DOTX → anotación de revisión sin modificar directamente el texto principal
+Clave para después del intento · D · Plantilla DOTX → modelo reutilizable de Word sin macros · Comentario → anotación de revisión sin modificar directamente el texto principal
+
+C1-T41-090 · Selecciona la única correspondencia correcta.
+Comentario · Encabezado de página · Interlineado · Plantilla DOTX
+A) Encabezado de página → distancia vertical entre líneas de un párrafo
+B) Interlineado → anotación de revisión sin modificar directamente el texto principal
+C) Plantilla DOTX → modelo reutilizable de Word sin macros
+D) Comentario → área repetible en el margen superior
+Clave para después del intento · C · Plantilla DOTX → modelo reutilizable de Word sin macros · Encabezado de página → área repetible en el margen superior · Interlineado → distancia vertical entre líneas de un párrafo · Comentario → anotación de revisión sin modificar directamente el texto principal
+
+C1-T41-091 · ¿Qué opción corresponde a esta descripción?
+permite saltar entre títulos y buscar texto en el documento
+A) Tabla de contenido
+B) Panel de navegación
+C) Pie de página
+D) Espaciado posterior
+Clave para después del intento · B · Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+
+C1-T41-092 · Word 365 · ¿Qué corresponde a «Panel de navegación»?
+A) permite saltar entre títulos y buscar texto en el documento
+B) área repetible en el margen inferior
+C) separación adicional tras finalizar un párrafo
+D) produce documentos individualizados desde una lista de destinatarios
+Clave para después del intento · A · Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+
+C1-T41-093 · Identifica en este orden los dos elementos.
+1. permite saltar entre títulos y buscar texto en el documento
+2. área repetible en el margen inferior
+A) Panel de navegación · Pie de página
+B) Pie de página · Panel de navegación
+C) Panel de navegación · Combinar correspondencia
+D) Espaciado posterior · Pie de página
+Clave para después del intento · A · Panel de navegación → permite saltar entre títulos y buscar texto en el documento · Pie de página → área repetible en el margen inferior
+
+C1-T41-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• permite saltar entre títulos y buscar texto en el documento
+• separación adicional tras finalizar un párrafo
+A) Tabla de contenido · Espaciado posterior
+B) Panel de navegación · Pie de página
+C) Pie de página · Tabla de contenido
+D) Panel de navegación · Espaciado posterior
+Clave para después del intento · D · Panel de navegación → permite saltar entre títulos y buscar texto en el documento · Espaciado posterior → separación adicional tras finalizar un párrafo
+
+C1-T41-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Espaciado posterior · Panel de navegación · Pie de página · Tabla de contenido
+A) Tabla de contenido → lista organizada de apartados con referencias a páginas
+B) Pie de página → área repetible en el margen inferior
+C) Panel de navegación → produce documentos individualizados desde una lista de destinatarios
+D) Espaciado posterior → separación adicional tras finalizar un párrafo
+Clave para después del intento · C · Panel de navegación → permite saltar entre títulos y buscar texto en el documento · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+
+C1-T41-096 · Selecciona la única correspondencia correcta.
+Combinar correspondencia · Espaciado posterior · Panel de navegación · Pie de página
+A) Pie de página → separación adicional tras finalizar un párrafo
+B) Panel de navegación → permite saltar entre títulos y buscar texto en el documento
+C) Espaciado posterior → produce documentos individualizados desde una lista de destinatarios
+D) Combinar correspondencia → área repetible en el margen inferior
+Clave para después del intento · B · Panel de navegación → permite saltar entre títulos y buscar texto en el documento · Pie de página → área repetible en el margen inferior · Espaciado posterior → separación adicional tras finalizar un párrafo · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios
+
+C1-T41-097 · Ordena los conceptos según estas tres pistas.
+1. área repetible en el margen superior
+2. anotación de revisión sin modificar directamente el texto principal
+3. definen jerarquía reconocible para generar índices de contenido
+A) Estilos de título · Comentario · Encabezado de página
+B) Encabezado de página · Comentario · Estilos de título
+C) Encabezado de página · Estilos de título · Comentario
+D) Encabezado de página · Sangría francesa · Estilos de título
+Clave para después del intento · B · Encabezado de página → área repetible en el margen superior · Comentario → anotación de revisión sin modificar directamente el texto principal · Estilos de título → definen jerarquía reconocible para generar índices de contenido
+
+C1-T41-098 · Ordena los conceptos según estas tres pistas.
+1. área repetible en el margen inferior
+2. produce documentos individualizados desde una lista de destinatarios
+3. lista organizada de apartados con referencias a páginas
+A) Pie de página · Combinar correspondencia · Tabla de contenido
+B) Tabla de contenido · Combinar correspondencia · Pie de página
+C) Pie de página · Tabla de contenido · Combinar correspondencia
+D) Pie de página · Interlineado · Tabla de contenido
+Clave para después del intento · A · Pie de página → área repetible en el margen inferior · Combinar correspondencia → produce documentos individualizados desde una lista de destinatarios · Tabla de contenido → lista organizada de apartados con referencias a páginas
+
+C1-T41-099 · Ordena los conceptos según estas tres pistas.
+1. aclaración vinculada al texto situada normalmente al final de la página
+2. modelo reutilizable de Word sin macros
+3. comienza texto en la página siguiente sin crear una sección
+A) Salto de página · Plantilla DOTX · Nota al pie
+B) Nota al pie · Salto de página · Plantilla DOTX
+C) Nota al pie · Espaciado posterior · Salto de página
+D) Nota al pie · Plantilla DOTX · Salto de página
+Clave para después del intento · D · Nota al pie → aclaración vinculada al texto situada normalmente al final de la página · Plantilla DOTX → modelo reutilizable de Word sin macros · Salto de página → comienza texto en la página siguiente sin crear una sección
+
+C1-T41-100 · Ordena los conceptos según estas tres pistas.
+1. aclaración numerada situada al final del documento o de la sección
+2. permite saltar entre títulos y buscar texto en el documento
+3. crea una sección nueva en la misma página
+A) Salto de sección continuo · Panel de navegación · Nota al final
+B) Nota al final · Salto de sección continuo · Panel de navegación
+C) Nota al final · Panel de navegación · Salto de sección continuo
+D) Nota al final · Control de cambios · Salto de sección continuo
+Clave para después del intento · C · Nota al final → aclaración numerada situada al final del documento o de la sección · Panel de navegación → permite saltar entre títulos y buscar texto en el documento · Salto de sección continuo → crea una sección nueva en la misma página
+
+Fuentes del tema
+
+Microsoft · word https://support.microsoft.com/es-es/word

@@ -1,0 +1,874 @@
+Tema 44 · Outlook 365
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Microsoft 365 · Outlook, Teams y OneDrive
+
+Para:destinatarios principales visibles de un mensaje
+
+CC:copia visible a destinatarios secundarios
+
+CCO:copia con destinatarios ocultos al resto
+
+Responder:enviar por defecto contestación solo al remitente ordinario
+
+Responder a todos:contestar al remitente y a los demás destinatarios visibles pertinentes
+
+Reenviar:transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+
+Borradores:mensajes guardados que aún no se han enviado
+
+Bandeja de salida:mensajes pendientes de transmisión tras pulsar enviar
+
+Elementos enviados:copias guardadas de mensajes ya remitidos
+
+Regla de correo:automatiza acciones al cumplirse condiciones del mensaje
+
+Firma de correo:bloque personalizable al final de un mensaje
+
+Respuestas automáticas:aviso de ausencia que se envía al recibir correo
+
+Calendario de Outlook:gestión de citas y convocatorias de reunión
+
+Canal de Teams:espacio temático dentro de un equipo
+
+OneDrive:servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+
+Coautoría:edición simultánea por varias personas de un archivo compartido compatible
+
+Práctica oral
+
+C1-T44-001 · ¿Qué opción corresponde a esta descripción?
+destinatarios principales visibles de un mensaje
+A) Para
+B) CCO
+C) Bandeja de salida
+D) Respuestas automáticas
+Clave para después del intento · A · Para → destinatarios principales visibles de un mensaje
+
+C1-T44-002 · Outlook 365 · ¿Qué corresponde a «Para»?
+A) mensajes pendientes de transmisión tras pulsar enviar
+B) aviso de ausencia que se envía al recibir correo
+C) servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+D) destinatarios principales visibles de un mensaje
+Clave para después del intento · D · Para → destinatarios principales visibles de un mensaje
+
+C1-T44-003 · Identifica en este orden los dos elementos.
+1. destinatarios principales visibles de un mensaje
+2. mensajes pendientes de transmisión tras pulsar enviar
+A) Bandeja de salida · Para
+B) Para · OneDrive
+C) Para · Bandeja de salida
+D) Respuestas automáticas · Bandeja de salida
+Clave para después del intento · C · Para → destinatarios principales visibles de un mensaje · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+
+C1-T44-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• destinatarios principales visibles de un mensaje
+• aviso de ausencia que se envía al recibir correo
+A) CCO · Respuestas automáticas
+B) Para · Respuestas automáticas
+C) Para · Bandeja de salida
+D) Bandeja de salida · CCO
+Clave para después del intento · B · Para → destinatarios principales visibles de un mensaje · Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+
+C1-T44-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bandeja de salida · CCO · Para · Respuestas automáticas
+A) CCO → copia con destinatarios ocultos al resto
+B) Para → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+C) Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+D) Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+Clave para después del intento · B · Para → destinatarios principales visibles de un mensaje · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+
+C1-T44-006 · Selecciona la única correspondencia correcta.
+Bandeja de salida · OneDrive · Para · Respuestas automáticas
+A) Para → destinatarios principales visibles de un mensaje
+B) Bandeja de salida → aviso de ausencia que se envía al recibir correo
+C) Respuestas automáticas → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+D) OneDrive → mensajes pendientes de transmisión tras pulsar enviar
+Clave para después del intento · A · Para → destinatarios principales visibles de un mensaje · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar · Respuestas automáticas → aviso de ausencia que se envía al recibir correo · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+
+C1-T44-007 · ¿Qué opción corresponde a esta descripción?
+copia visible a destinatarios secundarios
+A) Responder
+B) Elementos enviados
+C) Calendario de Outlook
+D) CC
+Clave para después del intento · D · CC → copia visible a destinatarios secundarios
+
+C1-T44-008 · Outlook 365 · ¿Qué corresponde a «CC»?
+A) copias guardadas de mensajes ya remitidos
+B) gestión de citas y convocatorias de reunión
+C) copia visible a destinatarios secundarios
+D) edición simultánea por varias personas de un archivo compartido compatible
+Clave para después del intento · C · CC → copia visible a destinatarios secundarios
+
+C1-T44-009 · Identifica en este orden los dos elementos.
+1. copia visible a destinatarios secundarios
+2. copias guardadas de mensajes ya remitidos
+A) Elementos enviados · CC
+B) CC · Coautoría
+C) CC · Elementos enviados
+D) Calendario de Outlook · Elementos enviados
+Clave para después del intento · C · CC → copia visible a destinatarios secundarios · Elementos enviados → copias guardadas de mensajes ya remitidos
+
+C1-T44-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• copia visible a destinatarios secundarios
+• gestión de citas y convocatorias de reunión
+A) Responder · Calendario de Outlook
+B) CC · Calendario de Outlook
+C) CC · Elementos enviados
+D) Elementos enviados · Responder
+Clave para después del intento · B · CC → copia visible a destinatarios secundarios · Calendario de Outlook → gestión de citas y convocatorias de reunión
+
+C1-T44-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CC · Calendario de Outlook · Elementos enviados · Responder
+A) CC → edición simultánea por varias personas de un archivo compartido compatible
+B) Responder → enviar por defecto contestación solo al remitente ordinario
+C) Elementos enviados → copias guardadas de mensajes ya remitidos
+D) Calendario de Outlook → gestión de citas y convocatorias de reunión
+Clave para después del intento · A · CC → copia visible a destinatarios secundarios · Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+
+C1-T44-012 · Selecciona la única correspondencia correcta.
+CC · Calendario de Outlook · Coautoría · Elementos enviados
+A) Elementos enviados → gestión de citas y convocatorias de reunión
+B) Calendario de Outlook → edición simultánea por varias personas de un archivo compartido compatible
+C) Coautoría → copias guardadas de mensajes ya remitidos
+D) CC → copia visible a destinatarios secundarios
+Clave para después del intento · D · CC → copia visible a destinatarios secundarios · Elementos enviados → copias guardadas de mensajes ya remitidos · Calendario de Outlook → gestión de citas y convocatorias de reunión · Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+
+C1-T44-013 · ¿Qué opción corresponde a esta descripción?
+copia con destinatarios ocultos al resto
+A) Responder a todos
+B) Regla de correo
+C) Canal de Teams
+D) CCO
+Clave para después del intento · D · CCO → copia con destinatarios ocultos al resto
+
+C1-T44-014 · Outlook 365 · ¿Qué corresponde a «CCO»?
+A) automatiza acciones al cumplirse condiciones del mensaje
+B) espacio temático dentro de un equipo
+C) copia con destinatarios ocultos al resto
+D) destinatarios principales visibles de un mensaje
+Clave para después del intento · C · CCO → copia con destinatarios ocultos al resto
+
+C1-T44-015 · Identifica en este orden los dos elementos.
+1. copia con destinatarios ocultos al resto
+2. automatiza acciones al cumplirse condiciones del mensaje
+A) Regla de correo · CCO
+B) CCO · Regla de correo
+C) CCO · Para
+D) Canal de Teams · Regla de correo
+Clave para después del intento · B · CCO → copia con destinatarios ocultos al resto · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+
+C1-T44-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• copia con destinatarios ocultos al resto
+• espacio temático dentro de un equipo
+A) CCO · Canal de Teams
+B) Responder a todos · Canal de Teams
+C) CCO · Regla de correo
+D) Regla de correo · Responder a todos
+Clave para después del intento · A · CCO → copia con destinatarios ocultos al resto · Canal de Teams → espacio temático dentro de un equipo
+
+C1-T44-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CCO · Canal de Teams · Regla de correo · Responder a todos
+A) CCO → destinatarios principales visibles de un mensaje
+B) Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+C) Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+D) Canal de Teams → espacio temático dentro de un equipo
+Clave para después del intento · A · CCO → copia con destinatarios ocultos al resto · Para → destinatarios principales visibles de un mensaje
+
+C1-T44-018 · Selecciona la única correspondencia correcta.
+CCO · Canal de Teams · Para · Regla de correo
+A) Regla de correo → espacio temático dentro de un equipo
+B) Canal de Teams → destinatarios principales visibles de un mensaje
+C) Para → automatiza acciones al cumplirse condiciones del mensaje
+D) CCO → copia con destinatarios ocultos al resto
+Clave para después del intento · D · CCO → copia con destinatarios ocultos al resto · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje · Canal de Teams → espacio temático dentro de un equipo · Para → destinatarios principales visibles de un mensaje
+
+C1-T44-019 · ¿Qué opción corresponde a esta descripción?
+enviar por defecto contestación solo al remitente ordinario
+A) Reenviar
+B) Firma de correo
+C) Responder
+D) OneDrive
+Clave para después del intento · C · Responder → enviar por defecto contestación solo al remitente ordinario
+
+C1-T44-020 · Outlook 365 · ¿Qué corresponde a «Responder»?
+A) bloque personalizable al final de un mensaje
+B) enviar por defecto contestación solo al remitente ordinario
+C) servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+D) copia visible a destinatarios secundarios
+Clave para después del intento · B · Responder → enviar por defecto contestación solo al remitente ordinario
+
+C1-T44-021 · Identifica en este orden los dos elementos.
+1. enviar por defecto contestación solo al remitente ordinario
+2. bloque personalizable al final de un mensaje
+A) Firma de correo · Responder
+B) Responder · Firma de correo
+C) Responder · CC
+D) OneDrive · Firma de correo
+Clave para después del intento · B · Responder → enviar por defecto contestación solo al remitente ordinario · Firma de correo → bloque personalizable al final de un mensaje
+
+C1-T44-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• enviar por defecto contestación solo al remitente ordinario
+• servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+A) Responder · OneDrive
+B) Reenviar · OneDrive
+C) Responder · Firma de correo
+D) Firma de correo · Reenviar
+Clave para después del intento · A · Responder → enviar por defecto contestación solo al remitente ordinario · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+
+C1-T44-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Firma de correo · OneDrive · Reenviar · Responder
+A) Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+B) Firma de correo → bloque personalizable al final de un mensaje
+C) OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+D) Responder → copia visible a destinatarios secundarios
+Clave para después del intento · D · Responder → enviar por defecto contestación solo al remitente ordinario · CC → copia visible a destinatarios secundarios
+
+C1-T44-024 · Selecciona la única correspondencia correcta.
+CC · Firma de correo · OneDrive · Responder
+A) Firma de correo → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+B) OneDrive → copia visible a destinatarios secundarios
+C) Responder → enviar por defecto contestación solo al remitente ordinario
+D) CC → bloque personalizable al final de un mensaje
+Clave para después del intento · C · Responder → enviar por defecto contestación solo al remitente ordinario · Firma de correo → bloque personalizable al final de un mensaje · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft · CC → copia visible a destinatarios secundarios
+
+C1-T44-025 · ¿Qué opción corresponde a esta descripción?
+contestar al remitente y a los demás destinatarios visibles pertinentes
+A) Borradores
+B) Respuestas automáticas
+C) Responder a todos
+D) Coautoría
+Clave para después del intento · C · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+
+C1-T44-026 · Outlook 365 · ¿Qué corresponde a «Responder a todos»?
+A) aviso de ausencia que se envía al recibir correo
+B) contestar al remitente y a los demás destinatarios visibles pertinentes
+C) edición simultánea por varias personas de un archivo compartido compatible
+D) copia con destinatarios ocultos al resto
+Clave para después del intento · B · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+
+C1-T44-027 · Identifica en este orden los dos elementos.
+1. contestar al remitente y a los demás destinatarios visibles pertinentes
+2. aviso de ausencia que se envía al recibir correo
+A) Responder a todos · Respuestas automáticas
+B) Respuestas automáticas · Responder a todos
+C) Responder a todos · CCO
+D) Coautoría · Respuestas automáticas
+Clave para después del intento · A · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes · Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+
+C1-T44-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• contestar al remitente y a los demás destinatarios visibles pertinentes
+• edición simultánea por varias personas de un archivo compartido compatible
+A) Borradores · Coautoría
+B) Responder a todos · Respuestas automáticas
+C) Respuestas automáticas · Borradores
+D) Responder a todos · Coautoría
+Clave para después del intento · D · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes · Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+
+C1-T44-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Borradores · Coautoría · Responder a todos · Respuestas automáticas
+A) Borradores → mensajes guardados que aún no se han enviado
+B) Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+C) Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+D) Responder a todos → copia con destinatarios ocultos al resto
+Clave para después del intento · D · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes · CCO → copia con destinatarios ocultos al resto
+
+C1-T44-030 · Selecciona la única correspondencia correcta.
+CCO · Coautoría · Responder a todos · Respuestas automáticas
+A) Respuestas automáticas → edición simultánea por varias personas de un archivo compartido compatible
+B) Coautoría → copia con destinatarios ocultos al resto
+C) Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+D) CCO → aviso de ausencia que se envía al recibir correo
+Clave para después del intento · C · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes · Respuestas automáticas → aviso de ausencia que se envía al recibir correo · Coautoría → edición simultánea por varias personas de un archivo compartido compatible · CCO → copia con destinatarios ocultos al resto
+
+C1-T44-031 · ¿Qué opción corresponde a esta descripción?
+transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+A) Bandeja de salida
+B) Reenviar
+C) Calendario de Outlook
+D) Para
+Clave para después del intento · B · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+
+C1-T44-032 · Outlook 365 · ¿Qué corresponde a «Reenviar»?
+A) transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+B) gestión de citas y convocatorias de reunión
+C) destinatarios principales visibles de un mensaje
+D) enviar por defecto contestación solo al remitente ordinario
+Clave para después del intento · A · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+
+C1-T44-033 · Identifica en este orden los dos elementos.
+1. transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+2. gestión de citas y convocatorias de reunión
+A) Reenviar · Calendario de Outlook
+B) Calendario de Outlook · Reenviar
+C) Reenviar · Responder
+D) Para · Calendario de Outlook
+Clave para después del intento · A · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios · Calendario de Outlook → gestión de citas y convocatorias de reunión
+
+C1-T44-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+• destinatarios principales visibles de un mensaje
+A) Bandeja de salida · Para
+B) Reenviar · Calendario de Outlook
+C) Calendario de Outlook · Bandeja de salida
+D) Reenviar · Para
+Clave para después del intento · D · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios · Para → destinatarios principales visibles de un mensaje
+
+C1-T44-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bandeja de salida · Calendario de Outlook · Para · Reenviar
+A) Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+B) Calendario de Outlook → gestión de citas y convocatorias de reunión
+C) Reenviar → enviar por defecto contestación solo al remitente ordinario
+D) Para → destinatarios principales visibles de un mensaje
+Clave para después del intento · C · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios · Responder → enviar por defecto contestación solo al remitente ordinario
+
+C1-T44-036 · Selecciona la única correspondencia correcta.
+Calendario de Outlook · Para · Reenviar · Responder
+A) Calendario de Outlook → destinatarios principales visibles de un mensaje
+B) Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+C) Para → enviar por defecto contestación solo al remitente ordinario
+D) Responder → gestión de citas y convocatorias de reunión
+Clave para después del intento · B · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios · Calendario de Outlook → gestión de citas y convocatorias de reunión · Para → destinatarios principales visibles de un mensaje · Responder → enviar por defecto contestación solo al remitente ordinario
+
+C1-T44-037 · ¿Qué opción corresponde a esta descripción?
+mensajes guardados que aún no se han enviado
+A) Elementos enviados
+B) Borradores
+C) Canal de Teams
+D) CC
+Clave para después del intento · B · Borradores → mensajes guardados que aún no se han enviado
+
+C1-T44-038 · Outlook 365 · ¿Qué corresponde a «Borradores»?
+A) mensajes guardados que aún no se han enviado
+B) espacio temático dentro de un equipo
+C) copia visible a destinatarios secundarios
+D) contestar al remitente y a los demás destinatarios visibles pertinentes
+Clave para después del intento · A · Borradores → mensajes guardados que aún no se han enviado
+
+C1-T44-039 · Identifica en este orden los dos elementos.
+1. mensajes guardados que aún no se han enviado
+2. espacio temático dentro de un equipo
+A) Canal de Teams · Borradores
+B) Borradores · Responder a todos
+C) CC · Canal de Teams
+D) Borradores · Canal de Teams
+Clave para después del intento · D · Borradores → mensajes guardados que aún no se han enviado · Canal de Teams → espacio temático dentro de un equipo
+
+C1-T44-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• mensajes guardados que aún no se han enviado
+• copia visible a destinatarios secundarios
+A) Elementos enviados · CC
+B) Borradores · Canal de Teams
+C) Borradores · CC
+D) Canal de Teams · Elementos enviados
+Clave para después del intento · C · Borradores → mensajes guardados que aún no se han enviado · CC → copia visible a destinatarios secundarios
+
+C1-T44-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Borradores · CC · Canal de Teams · Elementos enviados
+A) Elementos enviados → copias guardadas de mensajes ya remitidos
+B) Canal de Teams → espacio temático dentro de un equipo
+C) Borradores → contestar al remitente y a los demás destinatarios visibles pertinentes
+D) CC → copia visible a destinatarios secundarios
+Clave para después del intento · C · Borradores → mensajes guardados que aún no se han enviado · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+
+C1-T44-042 · Selecciona la única correspondencia correcta.
+Borradores · CC · Canal de Teams · Responder a todos
+A) Canal de Teams → copia visible a destinatarios secundarios
+B) Borradores → mensajes guardados que aún no se han enviado
+C) CC → contestar al remitente y a los demás destinatarios visibles pertinentes
+D) Responder a todos → espacio temático dentro de un equipo
+Clave para después del intento · B · Borradores → mensajes guardados que aún no se han enviado · Canal de Teams → espacio temático dentro de un equipo · CC → copia visible a destinatarios secundarios · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+
+C1-T44-043 · ¿Qué opción corresponde a esta descripción?
+mensajes pendientes de transmisión tras pulsar enviar
+A) Bandeja de salida
+B) Regla de correo
+C) OneDrive
+D) CCO
+Clave para después del intento · A · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+
+C1-T44-044 · Outlook 365 · ¿Qué corresponde a «Bandeja de salida»?
+A) servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+B) copia con destinatarios ocultos al resto
+C) transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+D) mensajes pendientes de transmisión tras pulsar enviar
+Clave para después del intento · D · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+
+C1-T44-045 · Identifica en este orden los dos elementos.
+1. mensajes pendientes de transmisión tras pulsar enviar
+2. servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+A) OneDrive · Bandeja de salida
+B) Bandeja de salida · Reenviar
+C) CCO · OneDrive
+D) Bandeja de salida · OneDrive
+Clave para después del intento · D · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+
+C1-T44-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• mensajes pendientes de transmisión tras pulsar enviar
+• copia con destinatarios ocultos al resto
+A) Regla de correo · CCO
+B) Bandeja de salida · OneDrive
+C) Bandeja de salida · CCO
+D) OneDrive · Regla de correo
+Clave para después del intento · C · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar · CCO → copia con destinatarios ocultos al resto
+
+C1-T44-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bandeja de salida · CCO · OneDrive · Regla de correo
+A) Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+B) Bandeja de salida → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+C) OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+D) CCO → copia con destinatarios ocultos al resto
+Clave para después del intento · B · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+
+C1-T44-048 · Selecciona la única correspondencia correcta.
+Bandeja de salida · CCO · OneDrive · Reenviar
+A) Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+B) OneDrive → copia con destinatarios ocultos al resto
+C) CCO → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+D) Reenviar → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+Clave para después del intento · A · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft · CCO → copia con destinatarios ocultos al resto · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+
+C1-T44-049 · ¿Qué opción corresponde a esta descripción?
+copias guardadas de mensajes ya remitidos
+A) Elementos enviados
+B) Firma de correo
+C) Coautoría
+D) Responder
+Clave para después del intento · A · Elementos enviados → copias guardadas de mensajes ya remitidos
+
+C1-T44-050 · Outlook 365 · ¿Qué corresponde a «Elementos enviados»?
+A) edición simultánea por varias personas de un archivo compartido compatible
+B) enviar por defecto contestación solo al remitente ordinario
+C) mensajes guardados que aún no se han enviado
+D) copias guardadas de mensajes ya remitidos
+Clave para después del intento · D · Elementos enviados → copias guardadas de mensajes ya remitidos
+
+C1-T44-051 · Identifica en este orden los dos elementos.
+1. copias guardadas de mensajes ya remitidos
+2. edición simultánea por varias personas de un archivo compartido compatible
+A) Coautoría · Elementos enviados
+B) Elementos enviados · Borradores
+C) Elementos enviados · Coautoría
+D) Responder · Coautoría
+Clave para después del intento · C · Elementos enviados → copias guardadas de mensajes ya remitidos · Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+
+C1-T44-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• copias guardadas de mensajes ya remitidos
+• enviar por defecto contestación solo al remitente ordinario
+A) Firma de correo · Responder
+B) Elementos enviados · Responder
+C) Elementos enviados · Coautoría
+D) Coautoría · Firma de correo
+Clave para después del intento · B · Elementos enviados → copias guardadas de mensajes ya remitidos · Responder → enviar por defecto contestación solo al remitente ordinario
+
+C1-T44-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Coautoría · Elementos enviados · Firma de correo · Responder
+A) Firma de correo → bloque personalizable al final de un mensaje
+B) Elementos enviados → mensajes guardados que aún no se han enviado
+C) Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+D) Responder → enviar por defecto contestación solo al remitente ordinario
+Clave para después del intento · B · Elementos enviados → copias guardadas de mensajes ya remitidos · Borradores → mensajes guardados que aún no se han enviado
+
+C1-T44-054 · Selecciona la única correspondencia correcta.
+Borradores · Coautoría · Elementos enviados · Responder
+A) Elementos enviados → copias guardadas de mensajes ya remitidos
+B) Coautoría → enviar por defecto contestación solo al remitente ordinario
+C) Responder → mensajes guardados que aún no se han enviado
+D) Borradores → edición simultánea por varias personas de un archivo compartido compatible
+Clave para después del intento · A · Elementos enviados → copias guardadas de mensajes ya remitidos · Coautoría → edición simultánea por varias personas de un archivo compartido compatible · Responder → enviar por defecto contestación solo al remitente ordinario · Borradores → mensajes guardados que aún no se han enviado
+
+C1-T44-055 · ¿Qué opción corresponde a esta descripción?
+automatiza acciones al cumplirse condiciones del mensaje
+A) Respuestas automáticas
+B) Para
+C) Responder a todos
+D) Regla de correo
+Clave para después del intento · D · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+
+C1-T44-056 · Outlook 365 · ¿Qué corresponde a «Regla de correo»?
+A) destinatarios principales visibles de un mensaje
+B) contestar al remitente y a los demás destinatarios visibles pertinentes
+C) automatiza acciones al cumplirse condiciones del mensaje
+D) mensajes pendientes de transmisión tras pulsar enviar
+Clave para después del intento · C · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+
+C1-T44-057 · Identifica en este orden los dos elementos.
+1. automatiza acciones al cumplirse condiciones del mensaje
+2. destinatarios principales visibles de un mensaje
+A) Para · Regla de correo
+B) Regla de correo · Bandeja de salida
+C) Regla de correo · Para
+D) Responder a todos · Para
+Clave para después del intento · C · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje · Para → destinatarios principales visibles de un mensaje
+
+C1-T44-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• automatiza acciones al cumplirse condiciones del mensaje
+• contestar al remitente y a los demás destinatarios visibles pertinentes
+A) Respuestas automáticas · Responder a todos
+B) Regla de correo · Responder a todos
+C) Regla de correo · Para
+D) Para · Respuestas automáticas
+Clave para después del intento · B · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+
+C1-T44-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Para · Regla de correo · Responder a todos · Respuestas automáticas
+A) Regla de correo → mensajes pendientes de transmisión tras pulsar enviar
+B) Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+C) Para → destinatarios principales visibles de un mensaje
+D) Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+Clave para después del intento · A · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+
+C1-T44-060 · Selecciona la única correspondencia correcta.
+Bandeja de salida · Para · Regla de correo · Responder a todos
+A) Para → contestar al remitente y a los demás destinatarios visibles pertinentes
+B) Responder a todos → mensajes pendientes de transmisión tras pulsar enviar
+C) Bandeja de salida → destinatarios principales visibles de un mensaje
+D) Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+Clave para después del intento · D · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje · Para → destinatarios principales visibles de un mensaje · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+
+C1-T44-061 · ¿Qué opción corresponde a esta descripción?
+bloque personalizable al final de un mensaje
+A) Calendario de Outlook
+B) CC
+C) Reenviar
+D) Firma de correo
+Clave para después del intento · D · Firma de correo → bloque personalizable al final de un mensaje
+
+C1-T44-062 · Outlook 365 · ¿Qué corresponde a «Firma de correo»?
+A) copia visible a destinatarios secundarios
+B) transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+C) bloque personalizable al final de un mensaje
+D) copias guardadas de mensajes ya remitidos
+Clave para después del intento · C · Firma de correo → bloque personalizable al final de un mensaje
+
+C1-T44-063 · Identifica en este orden los dos elementos.
+1. bloque personalizable al final de un mensaje
+2. copia visible a destinatarios secundarios
+A) CC · Firma de correo
+B) Firma de correo · CC
+C) Firma de correo · Elementos enviados
+D) Reenviar · CC
+Clave para después del intento · B · Firma de correo → bloque personalizable al final de un mensaje · CC → copia visible a destinatarios secundarios
+
+C1-T44-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• bloque personalizable al final de un mensaje
+• transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+A) Firma de correo · Reenviar
+B) Calendario de Outlook · Reenviar
+C) Firma de correo · CC
+D) CC · Calendario de Outlook
+Clave para después del intento · A · Firma de correo → bloque personalizable al final de un mensaje · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+
+C1-T44-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CC · Calendario de Outlook · Firma de correo · Reenviar
+A) Firma de correo → copias guardadas de mensajes ya remitidos
+B) Calendario de Outlook → gestión de citas y convocatorias de reunión
+C) CC → copia visible a destinatarios secundarios
+D) Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+Clave para después del intento · A · Firma de correo → bloque personalizable al final de un mensaje · Elementos enviados → copias guardadas de mensajes ya remitidos
+
+C1-T44-066 · Selecciona la única correspondencia correcta.
+CC · Elementos enviados · Firma de correo · Reenviar
+A) CC → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+B) Reenviar → copias guardadas de mensajes ya remitidos
+C) Elementos enviados → copia visible a destinatarios secundarios
+D) Firma de correo → bloque personalizable al final de un mensaje
+Clave para después del intento · D · Firma de correo → bloque personalizable al final de un mensaje · CC → copia visible a destinatarios secundarios · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios · Elementos enviados → copias guardadas de mensajes ya remitidos
+
+C1-T44-067 · ¿Qué opción corresponde a esta descripción?
+aviso de ausencia que se envía al recibir correo
+A) Canal de Teams
+B) CCO
+C) Respuestas automáticas
+D) Borradores
+Clave para después del intento · C · Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+
+C1-T44-068 · Outlook 365 · ¿Qué corresponde a «Respuestas automáticas»?
+A) copia con destinatarios ocultos al resto
+B) aviso de ausencia que se envía al recibir correo
+C) mensajes guardados que aún no se han enviado
+D) automatiza acciones al cumplirse condiciones del mensaje
+Clave para después del intento · B · Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+
+C1-T44-069 · Identifica en este orden los dos elementos.
+1. aviso de ausencia que se envía al recibir correo
+2. copia con destinatarios ocultos al resto
+A) CCO · Respuestas automáticas
+B) Respuestas automáticas · CCO
+C) Respuestas automáticas · Regla de correo
+D) Borradores · CCO
+Clave para después del intento · B · Respuestas automáticas → aviso de ausencia que se envía al recibir correo · CCO → copia con destinatarios ocultos al resto
+
+C1-T44-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• aviso de ausencia que se envía al recibir correo
+• mensajes guardados que aún no se han enviado
+A) Respuestas automáticas · Borradores
+B) Canal de Teams · Borradores
+C) Respuestas automáticas · CCO
+D) CCO · Canal de Teams
+Clave para después del intento · A · Respuestas automáticas → aviso de ausencia que se envía al recibir correo · Borradores → mensajes guardados que aún no se han enviado
+
+C1-T44-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Borradores · CCO · Canal de Teams · Respuestas automáticas
+A) Canal de Teams → espacio temático dentro de un equipo
+B) CCO → copia con destinatarios ocultos al resto
+C) Borradores → mensajes guardados que aún no se han enviado
+D) Respuestas automáticas → automatiza acciones al cumplirse condiciones del mensaje
+Clave para después del intento · D · Respuestas automáticas → aviso de ausencia que se envía al recibir correo · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+
+C1-T44-072 · Selecciona la única correspondencia correcta.
+Borradores · CCO · Regla de correo · Respuestas automáticas
+A) CCO → mensajes guardados que aún no se han enviado
+B) Borradores → automatiza acciones al cumplirse condiciones del mensaje
+C) Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+D) Regla de correo → copia con destinatarios ocultos al resto
+Clave para después del intento · C · Respuestas automáticas → aviso de ausencia que se envía al recibir correo · CCO → copia con destinatarios ocultos al resto · Borradores → mensajes guardados que aún no se han enviado · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+
+C1-T44-073 · ¿Qué opción corresponde a esta descripción?
+gestión de citas y convocatorias de reunión
+A) OneDrive
+B) Responder
+C) Calendario de Outlook
+D) Bandeja de salida
+Clave para después del intento · C · Calendario de Outlook → gestión de citas y convocatorias de reunión
+
+C1-T44-074 · Outlook 365 · ¿Qué corresponde a «Calendario de Outlook»?
+A) enviar por defecto contestación solo al remitente ordinario
+B) gestión de citas y convocatorias de reunión
+C) mensajes pendientes de transmisión tras pulsar enviar
+D) bloque personalizable al final de un mensaje
+Clave para después del intento · B · Calendario de Outlook → gestión de citas y convocatorias de reunión
+
+C1-T44-075 · Identifica en este orden los dos elementos.
+1. gestión de citas y convocatorias de reunión
+2. enviar por defecto contestación solo al remitente ordinario
+A) Calendario de Outlook · Responder
+B) Responder · Calendario de Outlook
+C) Calendario de Outlook · Firma de correo
+D) Bandeja de salida · Responder
+Clave para después del intento · A · Calendario de Outlook → gestión de citas y convocatorias de reunión · Responder → enviar por defecto contestación solo al remitente ordinario
+
+C1-T44-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• gestión de citas y convocatorias de reunión
+• mensajes pendientes de transmisión tras pulsar enviar
+A) OneDrive · Bandeja de salida
+B) Calendario de Outlook · Responder
+C) Responder · OneDrive
+D) Calendario de Outlook · Bandeja de salida
+Clave para después del intento · D · Calendario de Outlook → gestión de citas y convocatorias de reunión · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+
+C1-T44-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bandeja de salida · Calendario de Outlook · OneDrive · Responder
+A) OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+B) Responder → enviar por defecto contestación solo al remitente ordinario
+C) Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar
+D) Calendario de Outlook → bloque personalizable al final de un mensaje
+Clave para después del intento · D · Calendario de Outlook → gestión de citas y convocatorias de reunión · Firma de correo → bloque personalizable al final de un mensaje
+
+C1-T44-078 · Selecciona la única correspondencia correcta.
+Bandeja de salida · Calendario de Outlook · Firma de correo · Responder
+A) Responder → mensajes pendientes de transmisión tras pulsar enviar
+B) Bandeja de salida → bloque personalizable al final de un mensaje
+C) Calendario de Outlook → gestión de citas y convocatorias de reunión
+D) Firma de correo → enviar por defecto contestación solo al remitente ordinario
+Clave para después del intento · C · Calendario de Outlook → gestión de citas y convocatorias de reunión · Responder → enviar por defecto contestación solo al remitente ordinario · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar · Firma de correo → bloque personalizable al final de un mensaje
+
+C1-T44-079 · ¿Qué opción corresponde a esta descripción?
+espacio temático dentro de un equipo
+A) Coautoría
+B) Canal de Teams
+C) Responder a todos
+D) Elementos enviados
+Clave para después del intento · B · Canal de Teams → espacio temático dentro de un equipo
+
+C1-T44-080 · Outlook 365 · ¿Qué corresponde a «Canal de Teams»?
+A) espacio temático dentro de un equipo
+B) contestar al remitente y a los demás destinatarios visibles pertinentes
+C) copias guardadas de mensajes ya remitidos
+D) aviso de ausencia que se envía al recibir correo
+Clave para después del intento · A · Canal de Teams → espacio temático dentro de un equipo
+
+C1-T44-081 · Identifica en este orden los dos elementos.
+1. espacio temático dentro de un equipo
+2. contestar al remitente y a los demás destinatarios visibles pertinentes
+A) Canal de Teams · Responder a todos
+B) Responder a todos · Canal de Teams
+C) Canal de Teams · Respuestas automáticas
+D) Elementos enviados · Responder a todos
+Clave para después del intento · A · Canal de Teams → espacio temático dentro de un equipo · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+
+C1-T44-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• espacio temático dentro de un equipo
+• copias guardadas de mensajes ya remitidos
+A) Coautoría · Elementos enviados
+B) Canal de Teams · Responder a todos
+C) Responder a todos · Coautoría
+D) Canal de Teams · Elementos enviados
+Clave para después del intento · D · Canal de Teams → espacio temático dentro de un equipo · Elementos enviados → copias guardadas de mensajes ya remitidos
+
+C1-T44-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Canal de Teams · Coautoría · Elementos enviados · Responder a todos
+A) Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+B) Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes
+C) Canal de Teams → aviso de ausencia que se envía al recibir correo
+D) Elementos enviados → copias guardadas de mensajes ya remitidos
+Clave para después del intento · C · Canal de Teams → espacio temático dentro de un equipo · Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+
+C1-T44-084 · Selecciona la única correspondencia correcta.
+Canal de Teams · Elementos enviados · Responder a todos · Respuestas automáticas
+A) Responder a todos → copias guardadas de mensajes ya remitidos
+B) Canal de Teams → espacio temático dentro de un equipo
+C) Elementos enviados → aviso de ausencia que se envía al recibir correo
+D) Respuestas automáticas → contestar al remitente y a los demás destinatarios visibles pertinentes
+Clave para después del intento · B · Canal de Teams → espacio temático dentro de un equipo · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes · Elementos enviados → copias guardadas de mensajes ya remitidos · Respuestas automáticas → aviso de ausencia que se envía al recibir correo
+
+C1-T44-085 · ¿Qué opción corresponde a esta descripción?
+servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+A) Para
+B) OneDrive
+C) Reenviar
+D) Regla de correo
+Clave para después del intento · B · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+
+C1-T44-086 · Outlook 365 · ¿Qué corresponde a «OneDrive»?
+A) servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+B) transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+C) automatiza acciones al cumplirse condiciones del mensaje
+D) gestión de citas y convocatorias de reunión
+Clave para después del intento · A · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+
+C1-T44-087 · Identifica en este orden los dos elementos.
+1. servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+2. transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+A) Reenviar · OneDrive
+B) OneDrive · Calendario de Outlook
+C) Regla de correo · Reenviar
+D) OneDrive · Reenviar
+Clave para después del intento · D · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+
+C1-T44-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+• automatiza acciones al cumplirse condiciones del mensaje
+A) Para · Regla de correo
+B) OneDrive · Reenviar
+C) OneDrive · Regla de correo
+D) Reenviar · Para
+Clave para después del intento · C · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+
+C1-T44-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+OneDrive · Para · Reenviar · Regla de correo
+A) Para → destinatarios principales visibles de un mensaje
+B) Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+C) OneDrive → gestión de citas y convocatorias de reunión
+D) Regla de correo → automatiza acciones al cumplirse condiciones del mensaje
+Clave para después del intento · C · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft · Calendario de Outlook → gestión de citas y convocatorias de reunión
+
+C1-T44-090 · Selecciona la única correspondencia correcta.
+Calendario de Outlook · OneDrive · Reenviar · Regla de correo
+A) Reenviar → automatiza acciones al cumplirse condiciones del mensaje
+B) OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+C) Regla de correo → gestión de citas y convocatorias de reunión
+D) Calendario de Outlook → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+Clave para después del intento · B · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios · Regla de correo → automatiza acciones al cumplirse condiciones del mensaje · Calendario de Outlook → gestión de citas y convocatorias de reunión
+
+C1-T44-091 · ¿Qué opción corresponde a esta descripción?
+edición simultánea por varias personas de un archivo compartido compatible
+A) Coautoría
+B) CC
+C) Borradores
+D) Firma de correo
+Clave para después del intento · A · Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+
+C1-T44-092 · Outlook 365 · ¿Qué corresponde a «Coautoría»?
+A) mensajes guardados que aún no se han enviado
+B) bloque personalizable al final de un mensaje
+C) espacio temático dentro de un equipo
+D) edición simultánea por varias personas de un archivo compartido compatible
+Clave para después del intento · D · Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+
+C1-T44-093 · Identifica en este orden los dos elementos.
+1. edición simultánea por varias personas de un archivo compartido compatible
+2. mensajes guardados que aún no se han enviado
+A) Borradores · Coautoría
+B) Coautoría · Canal de Teams
+C) Firma de correo · Borradores
+D) Coautoría · Borradores
+Clave para después del intento · D · Coautoría → edición simultánea por varias personas de un archivo compartido compatible · Borradores → mensajes guardados que aún no se han enviado
+
+C1-T44-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• edición simultánea por varias personas de un archivo compartido compatible
+• bloque personalizable al final de un mensaje
+A) CC · Firma de correo
+B) Coautoría · Borradores
+C) Coautoría · Firma de correo
+D) Borradores · CC
+Clave para después del intento · C · Coautoría → edición simultánea por varias personas de un archivo compartido compatible · Firma de correo → bloque personalizable al final de un mensaje
+
+C1-T44-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Borradores · CC · Coautoría · Firma de correo
+A) CC → copia visible a destinatarios secundarios
+B) Coautoría → espacio temático dentro de un equipo
+C) Borradores → mensajes guardados que aún no se han enviado
+D) Firma de correo → bloque personalizable al final de un mensaje
+Clave para después del intento · B · Coautoría → edición simultánea por varias personas de un archivo compartido compatible · Canal de Teams → espacio temático dentro de un equipo
+
+C1-T44-096 · Selecciona la única correspondencia correcta.
+Borradores · Canal de Teams · Coautoría · Firma de correo
+A) Coautoría → edición simultánea por varias personas de un archivo compartido compatible
+B) Borradores → bloque personalizable al final de un mensaje
+C) Firma de correo → espacio temático dentro de un equipo
+D) Canal de Teams → mensajes guardados que aún no se han enviado
+Clave para después del intento · A · Coautoría → edición simultánea por varias personas de un archivo compartido compatible · Borradores → mensajes guardados que aún no se han enviado · Firma de correo → bloque personalizable al final de un mensaje · Canal de Teams → espacio temático dentro de un equipo
+
+C1-T44-097 · Ordena los conceptos según estas tres pistas.
+1. contestar al remitente y a los demás destinatarios visibles pertinentes
+2. gestión de citas y convocatorias de reunión
+3. destinatarios principales visibles de un mensaje
+A) Responder a todos · Calendario de Outlook · Para
+B) Para · Calendario de Outlook · Responder a todos
+C) Responder a todos · Para · Calendario de Outlook
+D) Responder a todos · Elementos enviados · Para
+Clave para después del intento · A · Responder a todos → contestar al remitente y a los demás destinatarios visibles pertinentes · Calendario de Outlook → gestión de citas y convocatorias de reunión · Para → destinatarios principales visibles de un mensaje
+
+C1-T44-098 · Ordena los conceptos según estas tres pistas.
+1. transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios
+2. espacio temático dentro de un equipo
+3. copia visible a destinatarios secundarios
+A) CC · Canal de Teams · Reenviar
+B) Reenviar · CC · Canal de Teams
+C) Reenviar · Regla de correo · CC
+D) Reenviar · Canal de Teams · CC
+Clave para después del intento · D · Reenviar → transmitir un mensaje recibido a nuevos destinatarios con sus adjuntos ordinarios · Canal de Teams → espacio temático dentro de un equipo · CC → copia visible a destinatarios secundarios
+
+C1-T44-099 · Ordena los conceptos según estas tres pistas.
+1. mensajes guardados que aún no se han enviado
+2. servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft
+3. copia con destinatarios ocultos al resto
+A) CCO · OneDrive · Borradores
+B) Borradores · CCO · OneDrive
+C) Borradores · OneDrive · CCO
+D) Borradores · Firma de correo · CCO
+Clave para después del intento · C · Borradores → mensajes guardados que aún no se han enviado · OneDrive → servicio de almacenamiento y sincronización de archivos personales en la nube de Microsoft · CCO → copia con destinatarios ocultos al resto
+
+C1-T44-100 · Ordena los conceptos según estas tres pistas.
+1. mensajes pendientes de transmisión tras pulsar enviar
+2. edición simultánea por varias personas de un archivo compartido compatible
+3. enviar por defecto contestación solo al remitente ordinario
+A) Responder · Coautoría · Bandeja de salida
+B) Bandeja de salida · Coautoría · Responder
+C) Bandeja de salida · Responder · Coautoría
+D) Bandeja de salida · Respuestas automáticas · Responder
+Clave para después del intento · B · Bandeja de salida → mensajes pendientes de transmisión tras pulsar enviar · Coautoría → edición simultánea por varias personas de un archivo compartido compatible · Responder → enviar por defecto contestación solo al remitente ordinario
+
+Fuentes del tema
+
+Microsoft · outlook https://support.microsoft.com/es-es/outlook
+
+Microsoft · teams https://support.microsoft.com/es-es/teams
+
+Microsoft · onedrive https://support.microsoft.com/es-es/onedrive

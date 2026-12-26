@@ -1,0 +1,918 @@
+Tema 14 · Administración electrónica
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Ley 39/2015, Ley 40/2015 y servicios digitales de la AGE
+
+Sede electrónica:dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+Portal de internet:punto de acceso web a información y en su caso a la sede correspondiente
+
+Punto de Acceso General:entrada común a información y trámites de distintas administraciones
+
+Mi Carpeta Ciudadana:consulta personal agrupada de datos y expedientes disponibles
+
+Cl@ve:sistema común de identificación electrónica de las administraciones
+
+AutoFirma:aplicación de escritorio para firmar electrónicamente
+
+DEHú:dirección electrónica habilitada única para notificaciones
+
+SIR:interconexión de registros entre administraciones
+
+DIR3:directorio común de unidades orgánicas y oficinas
+
+CSV:código que permite cotejar un documento en la sede emisora
+
+Registro electrónico de apoderamientos:inscripción de poderes para actuar por cuenta ajena
+
+Apoderamiento apud acta:otorgamiento de representación mediante comparecencia presencial o electrónica
+
+FACe:punto general de entrada de facturas electrónicas de la AGE
+
+CIRCE:tramitación electrónica para crear empresas mediante el documento único electrónico
+
+PAE:punto de atención a emprendedores
+
+BOE:diario oficial estatal accesible por vía electrónica
+
+Práctica oral
+
+C1-T14-001 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+A) Punto de Acceso General
+B) SIR
+C) Sede electrónica
+D) Apoderamiento apud acta
+Clave para después del intento · C · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+C1-T14-002 · Administración electrónica · ¿Qué corresponde a «Sede electrónica»?
+A) interconexión de registros entre administraciones
+B) dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+C) otorgamiento de representación mediante comparecencia presencial o electrónica
+D) punto de atención a emprendedores
+Clave para después del intento · B · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+C1-T14-003 · Administración electrónica · Identifica en este orden los dos elementos.
+1. dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+2. interconexión de registros entre administraciones
+A) Sede electrónica · SIR
+B) SIR · Sede electrónica
+C) Sede electrónica · PAE
+D) Apoderamiento apud acta · SIR
+Clave para después del intento · A · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización · SIR → interconexión de registros entre administraciones
+
+C1-T14-004 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+• otorgamiento de representación mediante comparecencia presencial o electrónica
+A) Punto de Acceso General · Apoderamiento apud acta
+B) Sede electrónica · SIR
+C) SIR · Punto de Acceso General
+D) Sede electrónica · Apoderamiento apud acta
+Clave para después del intento · D · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+
+C1-T14-005 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Apoderamiento apud acta · Punto de Acceso General · SIR · Sede electrónica
+A) Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+B) SIR → interconexión de registros entre administraciones
+C) Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+D) Sede electrónica → punto de atención a emprendedores
+Clave para después del intento · D · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización · PAE → punto de atención a emprendedores
+
+C1-T14-006 · Administración electrónica · Selecciona la única correspondencia correcta.
+Apoderamiento apud acta · PAE · SIR · Sede electrónica
+A) SIR → otorgamiento de representación mediante comparecencia presencial o electrónica
+B) Apoderamiento apud acta → punto de atención a emprendedores
+C) Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+D) PAE → interconexión de registros entre administraciones
+Clave para después del intento · C · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización · SIR → interconexión de registros entre administraciones · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica · PAE → punto de atención a emprendedores
+
+C1-T14-007 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+punto de acceso web a información y en su caso a la sede correspondiente
+A) Mi Carpeta Ciudadana
+B) Portal de internet
+C) DIR3
+D) FACe
+Clave para después del intento · B · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+
+C1-T14-008 · Administración electrónica · ¿Qué corresponde a «Portal de internet»?
+A) punto de acceso web a información y en su caso a la sede correspondiente
+B) directorio común de unidades orgánicas y oficinas
+C) punto general de entrada de facturas electrónicas de la AGE
+D) diario oficial estatal accesible por vía electrónica
+Clave para después del intento · A · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+
+C1-T14-009 · Administración electrónica · Identifica en este orden los dos elementos.
+1. punto de acceso web a información y en su caso a la sede correspondiente
+2. directorio común de unidades orgánicas y oficinas
+A) Portal de internet · DIR3
+B) DIR3 · Portal de internet
+C) Portal de internet · BOE
+D) FACe · DIR3
+Clave para después del intento · A · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente · DIR3 → directorio común de unidades orgánicas y oficinas
+
+C1-T14-010 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• punto de acceso web a información y en su caso a la sede correspondiente
+• punto general de entrada de facturas electrónicas de la AGE
+A) Mi Carpeta Ciudadana · FACe
+B) Portal de internet · DIR3
+C) DIR3 · Mi Carpeta Ciudadana
+D) Portal de internet · FACe
+Clave para después del intento · D · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente · FACe → punto general de entrada de facturas electrónicas de la AGE
+
+C1-T14-011 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+DIR3 · FACe · Mi Carpeta Ciudadana · Portal de internet
+A) Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+B) DIR3 → directorio común de unidades orgánicas y oficinas
+C) Portal de internet → diario oficial estatal accesible por vía electrónica
+D) FACe → punto general de entrada de facturas electrónicas de la AGE
+Clave para después del intento · C · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente · BOE → diario oficial estatal accesible por vía electrónica
+
+C1-T14-012 · Administración electrónica · Selecciona la única correspondencia correcta.
+BOE · DIR3 · FACe · Portal de internet
+A) DIR3 → punto general de entrada de facturas electrónicas de la AGE
+B) Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+C) FACe → diario oficial estatal accesible por vía electrónica
+D) BOE → directorio común de unidades orgánicas y oficinas
+Clave para después del intento · B · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente · DIR3 → directorio común de unidades orgánicas y oficinas · FACe → punto general de entrada de facturas electrónicas de la AGE · BOE → diario oficial estatal accesible por vía electrónica
+
+C1-T14-013 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+entrada común a información y trámites de distintas administraciones
+A) Cl@ve
+B) Punto de Acceso General
+C) CSV
+D) CIRCE
+Clave para después del intento · B · Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+
+C1-T14-014 · Administración electrónica · ¿Qué corresponde a «Punto de Acceso General»?
+A) entrada común a información y trámites de distintas administraciones
+B) código que permite cotejar un documento en la sede emisora
+C) tramitación electrónica para crear empresas mediante el documento único electrónico
+D) dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+Clave para después del intento · A · Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+
+C1-T14-015 · Administración electrónica · Identifica en este orden los dos elementos.
+1. entrada común a información y trámites de distintas administraciones
+2. código que permite cotejar un documento en la sede emisora
+A) CSV · Punto de Acceso General
+B) Punto de Acceso General · Sede electrónica
+C) CIRCE · CSV
+D) Punto de Acceso General · CSV
+Clave para después del intento · D · Punto de Acceso General → entrada común a información y trámites de distintas administraciones · CSV → código que permite cotejar un documento en la sede emisora
+
+C1-T14-016 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• entrada común a información y trámites de distintas administraciones
+• tramitación electrónica para crear empresas mediante el documento único electrónico
+A) Cl@ve · CIRCE
+B) Punto de Acceso General · CSV
+C) Punto de Acceso General · CIRCE
+D) CSV · Cl@ve
+Clave para después del intento · C · Punto de Acceso General → entrada común a información y trámites de distintas administraciones · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+
+C1-T14-017 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CIRCE · CSV · Cl@ve · Punto de Acceso General
+A) Cl@ve → sistema común de identificación electrónica de las administraciones
+B) CSV → código que permite cotejar un documento en la sede emisora
+C) Punto de Acceso General → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+D) CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+Clave para después del intento · C · Punto de Acceso General → entrada común a información y trámites de distintas administraciones · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+C1-T14-018 · Administración electrónica · Selecciona la única correspondencia correcta.
+CIRCE · CSV · Punto de Acceso General · Sede electrónica
+A) CSV → tramitación electrónica para crear empresas mediante el documento único electrónico
+B) Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+C) CIRCE → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+D) Sede electrónica → código que permite cotejar un documento en la sede emisora
+Clave para después del intento · B · Punto de Acceso General → entrada común a información y trámites de distintas administraciones · CSV → código que permite cotejar un documento en la sede emisora · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+C1-T14-019 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+consulta personal agrupada de datos y expedientes disponibles
+A) Mi Carpeta Ciudadana
+B) AutoFirma
+C) Registro electrónico de apoderamientos
+D) PAE
+Clave para después del intento · A · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+
+C1-T14-020 · Administración electrónica · ¿Qué corresponde a «Mi Carpeta Ciudadana»?
+A) inscripción de poderes para actuar por cuenta ajena
+B) punto de atención a emprendedores
+C) punto de acceso web a información y en su caso a la sede correspondiente
+D) consulta personal agrupada de datos y expedientes disponibles
+Clave para después del intento · D · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+
+C1-T14-021 · Administración electrónica · Identifica en este orden los dos elementos.
+1. consulta personal agrupada de datos y expedientes disponibles
+2. inscripción de poderes para actuar por cuenta ajena
+A) Registro electrónico de apoderamientos · Mi Carpeta Ciudadana
+B) Mi Carpeta Ciudadana · Portal de internet
+C) PAE · Registro electrónico de apoderamientos
+D) Mi Carpeta Ciudadana · Registro electrónico de apoderamientos
+Clave para después del intento · D · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+
+C1-T14-022 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• consulta personal agrupada de datos y expedientes disponibles
+• punto de atención a emprendedores
+A) AutoFirma · PAE
+B) Mi Carpeta Ciudadana · Registro electrónico de apoderamientos
+C) Mi Carpeta Ciudadana · PAE
+D) Registro electrónico de apoderamientos · AutoFirma
+Clave para después del intento · C · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles · PAE → punto de atención a emprendedores
+
+C1-T14-023 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AutoFirma · Mi Carpeta Ciudadana · PAE · Registro electrónico de apoderamientos
+A) AutoFirma → aplicación de escritorio para firmar electrónicamente
+B) Mi Carpeta Ciudadana → punto de acceso web a información y en su caso a la sede correspondiente
+C) Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+D) PAE → punto de atención a emprendedores
+Clave para después del intento · B · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+
+C1-T14-024 · Administración electrónica · Selecciona la única correspondencia correcta.
+Mi Carpeta Ciudadana · PAE · Portal de internet · Registro electrónico de apoderamientos
+A) Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+B) Registro electrónico de apoderamientos → punto de atención a emprendedores
+C) PAE → punto de acceso web a información y en su caso a la sede correspondiente
+D) Portal de internet → inscripción de poderes para actuar por cuenta ajena
+Clave para después del intento · A · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena · PAE → punto de atención a emprendedores · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+
+C1-T14-025 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+sistema común de identificación electrónica de las administraciones
+A) Cl@ve
+B) DEHú
+C) Apoderamiento apud acta
+D) BOE
+Clave para después del intento · A · Cl@ve → sistema común de identificación electrónica de las administraciones
+
+C1-T14-026 · Administración electrónica · ¿Qué corresponde a «Cl@ve»?
+A) otorgamiento de representación mediante comparecencia presencial o electrónica
+B) diario oficial estatal accesible por vía electrónica
+C) entrada común a información y trámites de distintas administraciones
+D) sistema común de identificación electrónica de las administraciones
+Clave para después del intento · D · Cl@ve → sistema común de identificación electrónica de las administraciones
+
+C1-T14-027 · Administración electrónica · Identifica en este orden los dos elementos.
+1. sistema común de identificación electrónica de las administraciones
+2. otorgamiento de representación mediante comparecencia presencial o electrónica
+A) Apoderamiento apud acta · Cl@ve
+B) Cl@ve · Punto de Acceso General
+C) Cl@ve · Apoderamiento apud acta
+D) BOE · Apoderamiento apud acta
+Clave para después del intento · C · Cl@ve → sistema común de identificación electrónica de las administraciones · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+
+C1-T14-028 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• sistema común de identificación electrónica de las administraciones
+• diario oficial estatal accesible por vía electrónica
+A) DEHú · BOE
+B) Cl@ve · BOE
+C) Cl@ve · Apoderamiento apud acta
+D) Apoderamiento apud acta · DEHú
+Clave para después del intento · B · Cl@ve → sistema común de identificación electrónica de las administraciones · BOE → diario oficial estatal accesible por vía electrónica
+
+C1-T14-029 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Apoderamiento apud acta · BOE · Cl@ve · DEHú
+A) DEHú → dirección electrónica habilitada única para notificaciones
+B) Cl@ve → entrada común a información y trámites de distintas administraciones
+C) Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+D) BOE → diario oficial estatal accesible por vía electrónica
+Clave para después del intento · B · Cl@ve → sistema común de identificación electrónica de las administraciones · Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+
+C1-T14-030 · Administración electrónica · Selecciona la única correspondencia correcta.
+Apoderamiento apud acta · BOE · Cl@ve · Punto de Acceso General
+A) Cl@ve → sistema común de identificación electrónica de las administraciones
+B) Apoderamiento apud acta → diario oficial estatal accesible por vía electrónica
+C) BOE → entrada común a información y trámites de distintas administraciones
+D) Punto de Acceso General → otorgamiento de representación mediante comparecencia presencial o electrónica
+Clave para después del intento · A · Cl@ve → sistema común de identificación electrónica de las administraciones · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica · BOE → diario oficial estatal accesible por vía electrónica · Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+
+C1-T14-031 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+aplicación de escritorio para firmar electrónicamente
+A) SIR
+B) FACe
+C) Sede electrónica
+D) AutoFirma
+Clave para después del intento · D · AutoFirma → aplicación de escritorio para firmar electrónicamente
+
+C1-T14-032 · Administración electrónica · ¿Qué corresponde a «AutoFirma»?
+A) punto general de entrada de facturas electrónicas de la AGE
+B) dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+C) aplicación de escritorio para firmar electrónicamente
+D) consulta personal agrupada de datos y expedientes disponibles
+Clave para después del intento · C · AutoFirma → aplicación de escritorio para firmar electrónicamente
+
+C1-T14-033 · Administración electrónica · Identifica en este orden los dos elementos.
+1. aplicación de escritorio para firmar electrónicamente
+2. punto general de entrada de facturas electrónicas de la AGE
+A) FACe · AutoFirma
+B) AutoFirma · Mi Carpeta Ciudadana
+C) AutoFirma · FACe
+D) Sede electrónica · FACe
+Clave para después del intento · C · AutoFirma → aplicación de escritorio para firmar electrónicamente · FACe → punto general de entrada de facturas electrónicas de la AGE
+
+C1-T14-034 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• aplicación de escritorio para firmar electrónicamente
+• dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+A) SIR · Sede electrónica
+B) AutoFirma · Sede electrónica
+C) AutoFirma · FACe
+D) FACe · SIR
+Clave para después del intento · B · AutoFirma → aplicación de escritorio para firmar electrónicamente · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+C1-T14-035 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AutoFirma · FACe · SIR · Sede electrónica
+A) AutoFirma → consulta personal agrupada de datos y expedientes disponibles
+B) SIR → interconexión de registros entre administraciones
+C) FACe → punto general de entrada de facturas electrónicas de la AGE
+D) Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+Clave para después del intento · A · AutoFirma → aplicación de escritorio para firmar electrónicamente · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+
+C1-T14-036 · Administración electrónica · Selecciona la única correspondencia correcta.
+AutoFirma · FACe · Mi Carpeta Ciudadana · Sede electrónica
+A) FACe → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+B) Sede electrónica → consulta personal agrupada de datos y expedientes disponibles
+C) Mi Carpeta Ciudadana → punto general de entrada de facturas electrónicas de la AGE
+D) AutoFirma → aplicación de escritorio para firmar electrónicamente
+Clave para después del intento · D · AutoFirma → aplicación de escritorio para firmar electrónicamente · FACe → punto general de entrada de facturas electrónicas de la AGE · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+
+C1-T14-037 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+dirección electrónica habilitada única para notificaciones
+A) DIR3
+B) CIRCE
+C) Portal de internet
+D) DEHú
+Clave para después del intento · D · DEHú → dirección electrónica habilitada única para notificaciones
+
+C1-T14-038 · Administración electrónica · ¿Qué corresponde a «DEHú»?
+A) tramitación electrónica para crear empresas mediante el documento único electrónico
+B) punto de acceso web a información y en su caso a la sede correspondiente
+C) dirección electrónica habilitada única para notificaciones
+D) sistema común de identificación electrónica de las administraciones
+Clave para después del intento · C · DEHú → dirección electrónica habilitada única para notificaciones
+
+C1-T14-039 · Administración electrónica · Identifica en este orden los dos elementos.
+1. dirección electrónica habilitada única para notificaciones
+2. tramitación electrónica para crear empresas mediante el documento único electrónico
+A) CIRCE · DEHú
+B) DEHú · CIRCE
+C) DEHú · Cl@ve
+D) Portal de internet · CIRCE
+Clave para después del intento · B · DEHú → dirección electrónica habilitada única para notificaciones · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+
+C1-T14-040 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• dirección electrónica habilitada única para notificaciones
+• punto de acceso web a información y en su caso a la sede correspondiente
+A) DEHú · Portal de internet
+B) DIR3 · Portal de internet
+C) DEHú · CIRCE
+D) CIRCE · DIR3
+Clave para después del intento · A · DEHú → dirección electrónica habilitada única para notificaciones · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+
+C1-T14-041 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CIRCE · DEHú · DIR3 · Portal de internet
+A) DEHú → sistema común de identificación electrónica de las administraciones
+B) DIR3 → directorio común de unidades orgánicas y oficinas
+C) CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+D) Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+Clave para después del intento · A · DEHú → dirección electrónica habilitada única para notificaciones · Cl@ve → sistema común de identificación electrónica de las administraciones
+
+C1-T14-042 · Administración electrónica · Selecciona la única correspondencia correcta.
+CIRCE · Cl@ve · DEHú · Portal de internet
+A) CIRCE → punto de acceso web a información y en su caso a la sede correspondiente
+B) Portal de internet → sistema común de identificación electrónica de las administraciones
+C) Cl@ve → tramitación electrónica para crear empresas mediante el documento único electrónico
+D) DEHú → dirección electrónica habilitada única para notificaciones
+Clave para después del intento · D · DEHú → dirección electrónica habilitada única para notificaciones · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente · Cl@ve → sistema común de identificación electrónica de las administraciones
+
+C1-T14-043 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+interconexión de registros entre administraciones
+A) CSV
+B) PAE
+C) SIR
+D) Punto de Acceso General
+Clave para después del intento · C · SIR → interconexión de registros entre administraciones
+
+C1-T14-044 · Administración electrónica · ¿Qué corresponde a «SIR»?
+A) punto de atención a emprendedores
+B) interconexión de registros entre administraciones
+C) entrada común a información y trámites de distintas administraciones
+D) aplicación de escritorio para firmar electrónicamente
+Clave para después del intento · B · SIR → interconexión de registros entre administraciones
+
+C1-T14-045 · Administración electrónica · Identifica en este orden los dos elementos.
+1. interconexión de registros entre administraciones
+2. punto de atención a emprendedores
+A) PAE · SIR
+B) SIR · PAE
+C) SIR · AutoFirma
+D) Punto de Acceso General · PAE
+Clave para después del intento · B · SIR → interconexión de registros entre administraciones · PAE → punto de atención a emprendedores
+
+C1-T14-046 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• interconexión de registros entre administraciones
+• entrada común a información y trámites de distintas administraciones
+A) SIR · Punto de Acceso General
+B) CSV · Punto de Acceso General
+C) SIR · PAE
+D) PAE · CSV
+Clave para después del intento · A · SIR → interconexión de registros entre administraciones · Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+
+C1-T14-047 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CSV · PAE · Punto de Acceso General · SIR
+A) CSV → código que permite cotejar un documento en la sede emisora
+B) PAE → punto de atención a emprendedores
+C) Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+D) SIR → aplicación de escritorio para firmar electrónicamente
+Clave para después del intento · D · SIR → interconexión de registros entre administraciones · AutoFirma → aplicación de escritorio para firmar electrónicamente
+
+C1-T14-048 · Administración electrónica · Selecciona la única correspondencia correcta.
+AutoFirma · PAE · Punto de Acceso General · SIR
+A) PAE → entrada común a información y trámites de distintas administraciones
+B) Punto de Acceso General → aplicación de escritorio para firmar electrónicamente
+C) SIR → interconexión de registros entre administraciones
+D) AutoFirma → punto de atención a emprendedores
+Clave para después del intento · C · SIR → interconexión de registros entre administraciones · PAE → punto de atención a emprendedores · Punto de Acceso General → entrada común a información y trámites de distintas administraciones · AutoFirma → aplicación de escritorio para firmar electrónicamente
+
+C1-T14-049 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+directorio común de unidades orgánicas y oficinas
+A) Registro electrónico de apoderamientos
+B) BOE
+C) DIR3
+D) Mi Carpeta Ciudadana
+Clave para después del intento · C · DIR3 → directorio común de unidades orgánicas y oficinas
+
+C1-T14-050 · Administración electrónica · ¿Qué corresponde a «DIR3»?
+A) diario oficial estatal accesible por vía electrónica
+B) directorio común de unidades orgánicas y oficinas
+C) consulta personal agrupada de datos y expedientes disponibles
+D) dirección electrónica habilitada única para notificaciones
+Clave para después del intento · B · DIR3 → directorio común de unidades orgánicas y oficinas
+
+C1-T14-051 · Administración electrónica · Identifica en este orden los dos elementos.
+1. directorio común de unidades orgánicas y oficinas
+2. diario oficial estatal accesible por vía electrónica
+A) DIR3 · BOE
+B) BOE · DIR3
+C) DIR3 · DEHú
+D) Mi Carpeta Ciudadana · BOE
+Clave para después del intento · A · DIR3 → directorio común de unidades orgánicas y oficinas · BOE → diario oficial estatal accesible por vía electrónica
+
+C1-T14-052 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• directorio común de unidades orgánicas y oficinas
+• consulta personal agrupada de datos y expedientes disponibles
+A) Registro electrónico de apoderamientos · Mi Carpeta Ciudadana
+B) DIR3 · BOE
+C) BOE · Registro electrónico de apoderamientos
+D) DIR3 · Mi Carpeta Ciudadana
+Clave para después del intento · D · DIR3 → directorio común de unidades orgánicas y oficinas · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+
+C1-T14-053 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+BOE · DIR3 · Mi Carpeta Ciudadana · Registro electrónico de apoderamientos
+A) Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+B) BOE → diario oficial estatal accesible por vía electrónica
+C) Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+D) DIR3 → dirección electrónica habilitada única para notificaciones
+Clave para después del intento · D · DIR3 → directorio común de unidades orgánicas y oficinas · DEHú → dirección electrónica habilitada única para notificaciones
+
+C1-T14-054 · Administración electrónica · Selecciona la única correspondencia correcta.
+BOE · DEHú · DIR3 · Mi Carpeta Ciudadana
+A) BOE → consulta personal agrupada de datos y expedientes disponibles
+B) Mi Carpeta Ciudadana → dirección electrónica habilitada única para notificaciones
+C) DIR3 → directorio común de unidades orgánicas y oficinas
+D) DEHú → diario oficial estatal accesible por vía electrónica
+Clave para después del intento · C · DIR3 → directorio común de unidades orgánicas y oficinas · BOE → diario oficial estatal accesible por vía electrónica · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles · DEHú → dirección electrónica habilitada única para notificaciones
+
+C1-T14-055 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+código que permite cotejar un documento en la sede emisora
+A) Apoderamiento apud acta
+B) CSV
+C) Sede electrónica
+D) Cl@ve
+Clave para después del intento · B · CSV → código que permite cotejar un documento en la sede emisora
+
+C1-T14-056 · Administración electrónica · ¿Qué corresponde a «CSV»?
+A) código que permite cotejar un documento en la sede emisora
+B) dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+C) sistema común de identificación electrónica de las administraciones
+D) interconexión de registros entre administraciones
+Clave para después del intento · A · CSV → código que permite cotejar un documento en la sede emisora
+
+C1-T14-057 · Administración electrónica · Identifica en este orden los dos elementos.
+1. código que permite cotejar un documento en la sede emisora
+2. dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+A) CSV · Sede electrónica
+B) Sede electrónica · CSV
+C) CSV · SIR
+D) Cl@ve · Sede electrónica
+Clave para después del intento · A · CSV → código que permite cotejar un documento en la sede emisora · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+C1-T14-058 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• código que permite cotejar un documento en la sede emisora
+• sistema común de identificación electrónica de las administraciones
+A) Apoderamiento apud acta · Cl@ve
+B) CSV · Sede electrónica
+C) Sede electrónica · Apoderamiento apud acta
+D) CSV · Cl@ve
+Clave para después del intento · D · CSV → código que permite cotejar un documento en la sede emisora · Cl@ve → sistema común de identificación electrónica de las administraciones
+
+C1-T14-059 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Apoderamiento apud acta · CSV · Cl@ve · Sede electrónica
+A) Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+B) Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+C) CSV → interconexión de registros entre administraciones
+D) Cl@ve → sistema común de identificación electrónica de las administraciones
+Clave para después del intento · C · CSV → código que permite cotejar un documento en la sede emisora · SIR → interconexión de registros entre administraciones
+
+C1-T14-060 · Administración electrónica · Selecciona la única correspondencia correcta.
+CSV · Cl@ve · SIR · Sede electrónica
+A) Sede electrónica → sistema común de identificación electrónica de las administraciones
+B) CSV → código que permite cotejar un documento en la sede emisora
+C) Cl@ve → interconexión de registros entre administraciones
+D) SIR → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+Clave para después del intento · B · CSV → código que permite cotejar un documento en la sede emisora · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización · Cl@ve → sistema común de identificación electrónica de las administraciones · SIR → interconexión de registros entre administraciones
+
+C1-T14-061 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+inscripción de poderes para actuar por cuenta ajena
+A) FACe
+B) Registro electrónico de apoderamientos
+C) Portal de internet
+D) AutoFirma
+Clave para después del intento · B · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+
+C1-T14-062 · Administración electrónica · ¿Qué corresponde a «Registro electrónico de apoderamientos»?
+A) inscripción de poderes para actuar por cuenta ajena
+B) punto de acceso web a información y en su caso a la sede correspondiente
+C) aplicación de escritorio para firmar electrónicamente
+D) directorio común de unidades orgánicas y oficinas
+Clave para después del intento · A · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+
+C1-T14-063 · Administración electrónica · Identifica en este orden los dos elementos.
+1. inscripción de poderes para actuar por cuenta ajena
+2. punto de acceso web a información y en su caso a la sede correspondiente
+A) Portal de internet · Registro electrónico de apoderamientos
+B) Registro electrónico de apoderamientos · DIR3
+C) AutoFirma · Portal de internet
+D) Registro electrónico de apoderamientos · Portal de internet
+Clave para después del intento · D · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+
+C1-T14-064 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• inscripción de poderes para actuar por cuenta ajena
+• aplicación de escritorio para firmar electrónicamente
+A) FACe · AutoFirma
+B) Registro electrónico de apoderamientos · Portal de internet
+C) Registro electrónico de apoderamientos · AutoFirma
+D) Portal de internet · FACe
+Clave para después del intento · C · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena · AutoFirma → aplicación de escritorio para firmar electrónicamente
+
+C1-T14-065 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AutoFirma · FACe · Portal de internet · Registro electrónico de apoderamientos
+A) FACe → punto general de entrada de facturas electrónicas de la AGE
+B) Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+C) Registro electrónico de apoderamientos → directorio común de unidades orgánicas y oficinas
+D) AutoFirma → aplicación de escritorio para firmar electrónicamente
+Clave para después del intento · C · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena · DIR3 → directorio común de unidades orgánicas y oficinas
+
+C1-T14-066 · Administración electrónica · Selecciona la única correspondencia correcta.
+AutoFirma · DIR3 · Portal de internet · Registro electrónico de apoderamientos
+A) Portal de internet → aplicación de escritorio para firmar electrónicamente
+B) Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+C) AutoFirma → directorio común de unidades orgánicas y oficinas
+D) DIR3 → punto de acceso web a información y en su caso a la sede correspondiente
+Clave para después del intento · B · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente · AutoFirma → aplicación de escritorio para firmar electrónicamente · DIR3 → directorio común de unidades orgánicas y oficinas
+
+C1-T14-067 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+otorgamiento de representación mediante comparecencia presencial o electrónica
+A) Apoderamiento apud acta
+B) CIRCE
+C) Punto de Acceso General
+D) DEHú
+Clave para después del intento · A · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+
+C1-T14-068 · Administración electrónica · ¿Qué corresponde a «Apoderamiento apud acta»?
+A) entrada común a información y trámites de distintas administraciones
+B) dirección electrónica habilitada única para notificaciones
+C) código que permite cotejar un documento en la sede emisora
+D) otorgamiento de representación mediante comparecencia presencial o electrónica
+Clave para después del intento · D · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+
+C1-T14-069 · Administración electrónica · Identifica en este orden los dos elementos.
+1. otorgamiento de representación mediante comparecencia presencial o electrónica
+2. entrada común a información y trámites de distintas administraciones
+A) Punto de Acceso General · Apoderamiento apud acta
+B) Apoderamiento apud acta · CSV
+C) DEHú · Punto de Acceso General
+D) Apoderamiento apud acta · Punto de Acceso General
+Clave para después del intento · D · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica · Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+
+C1-T14-070 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• otorgamiento de representación mediante comparecencia presencial o electrónica
+• dirección electrónica habilitada única para notificaciones
+A) CIRCE · DEHú
+B) Apoderamiento apud acta · Punto de Acceso General
+C) Apoderamiento apud acta · DEHú
+D) Punto de Acceso General · CIRCE
+Clave para después del intento · C · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica · DEHú → dirección electrónica habilitada única para notificaciones
+
+C1-T14-071 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Apoderamiento apud acta · CIRCE · DEHú · Punto de Acceso General
+A) CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+B) Apoderamiento apud acta → código que permite cotejar un documento en la sede emisora
+C) Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+D) DEHú → dirección electrónica habilitada única para notificaciones
+Clave para después del intento · B · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica · CSV → código que permite cotejar un documento en la sede emisora
+
+C1-T14-072 · Administración electrónica · Selecciona la única correspondencia correcta.
+Apoderamiento apud acta · CSV · DEHú · Punto de Acceso General
+A) Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+B) Punto de Acceso General → dirección electrónica habilitada única para notificaciones
+C) DEHú → código que permite cotejar un documento en la sede emisora
+D) CSV → entrada común a información y trámites de distintas administraciones
+Clave para después del intento · A · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica · Punto de Acceso General → entrada común a información y trámites de distintas administraciones · DEHú → dirección electrónica habilitada única para notificaciones · CSV → código que permite cotejar un documento en la sede emisora
+
+C1-T14-073 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+punto general de entrada de facturas electrónicas de la AGE
+A) FACe
+B) PAE
+C) Mi Carpeta Ciudadana
+D) SIR
+Clave para después del intento · A · FACe → punto general de entrada de facturas electrónicas de la AGE
+
+C1-T14-074 · Administración electrónica · ¿Qué corresponde a «FACe»?
+A) consulta personal agrupada de datos y expedientes disponibles
+B) interconexión de registros entre administraciones
+C) inscripción de poderes para actuar por cuenta ajena
+D) punto general de entrada de facturas electrónicas de la AGE
+Clave para después del intento · D · FACe → punto general de entrada de facturas electrónicas de la AGE
+
+C1-T14-075 · Administración electrónica · Identifica en este orden los dos elementos.
+1. punto general de entrada de facturas electrónicas de la AGE
+2. consulta personal agrupada de datos y expedientes disponibles
+A) Mi Carpeta Ciudadana · FACe
+B) FACe · Registro electrónico de apoderamientos
+C) FACe · Mi Carpeta Ciudadana
+D) SIR · Mi Carpeta Ciudadana
+Clave para después del intento · C · FACe → punto general de entrada de facturas electrónicas de la AGE · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+
+C1-T14-076 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• punto general de entrada de facturas electrónicas de la AGE
+• interconexión de registros entre administraciones
+A) PAE · SIR
+B) FACe · SIR
+C) FACe · Mi Carpeta Ciudadana
+D) Mi Carpeta Ciudadana · PAE
+Clave para después del intento · B · FACe → punto general de entrada de facturas electrónicas de la AGE · SIR → interconexión de registros entre administraciones
+
+C1-T14-077 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+FACe · Mi Carpeta Ciudadana · PAE · SIR
+A) PAE → punto de atención a emprendedores
+B) FACe → inscripción de poderes para actuar por cuenta ajena
+C) Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+D) SIR → interconexión de registros entre administraciones
+Clave para después del intento · B · FACe → punto general de entrada de facturas electrónicas de la AGE · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+
+C1-T14-078 · Administración electrónica · Selecciona la única correspondencia correcta.
+FACe · Mi Carpeta Ciudadana · Registro electrónico de apoderamientos · SIR
+A) FACe → punto general de entrada de facturas electrónicas de la AGE
+B) Mi Carpeta Ciudadana → interconexión de registros entre administraciones
+C) SIR → inscripción de poderes para actuar por cuenta ajena
+D) Registro electrónico de apoderamientos → consulta personal agrupada de datos y expedientes disponibles
+Clave para después del intento · A · FACe → punto general de entrada de facturas electrónicas de la AGE · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles · SIR → interconexión de registros entre administraciones · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+
+C1-T14-079 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+tramitación electrónica para crear empresas mediante el documento único electrónico
+A) BOE
+B) Cl@ve
+C) DIR3
+D) CIRCE
+Clave para después del intento · D · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+
+C1-T14-080 · Administración electrónica · ¿Qué corresponde a «CIRCE»?
+A) sistema común de identificación electrónica de las administraciones
+B) directorio común de unidades orgánicas y oficinas
+C) tramitación electrónica para crear empresas mediante el documento único electrónico
+D) otorgamiento de representación mediante comparecencia presencial o electrónica
+Clave para después del intento · C · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+
+C1-T14-081 · Administración electrónica · Identifica en este orden los dos elementos.
+1. tramitación electrónica para crear empresas mediante el documento único electrónico
+2. sistema común de identificación electrónica de las administraciones
+A) Cl@ve · CIRCE
+B) CIRCE · Apoderamiento apud acta
+C) CIRCE · Cl@ve
+D) DIR3 · Cl@ve
+Clave para después del intento · C · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico · Cl@ve → sistema común de identificación electrónica de las administraciones
+
+C1-T14-082 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• tramitación electrónica para crear empresas mediante el documento único electrónico
+• directorio común de unidades orgánicas y oficinas
+A) BOE · DIR3
+B) CIRCE · DIR3
+C) CIRCE · Cl@ve
+D) Cl@ve · BOE
+Clave para después del intento · B · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico · DIR3 → directorio común de unidades orgánicas y oficinas
+
+C1-T14-083 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+BOE · CIRCE · Cl@ve · DIR3
+A) CIRCE → otorgamiento de representación mediante comparecencia presencial o electrónica
+B) BOE → diario oficial estatal accesible por vía electrónica
+C) Cl@ve → sistema común de identificación electrónica de las administraciones
+D) DIR3 → directorio común de unidades orgánicas y oficinas
+Clave para después del intento · A · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+
+C1-T14-084 · Administración electrónica · Selecciona la única correspondencia correcta.
+Apoderamiento apud acta · CIRCE · Cl@ve · DIR3
+A) Cl@ve → directorio común de unidades orgánicas y oficinas
+B) DIR3 → otorgamiento de representación mediante comparecencia presencial o electrónica
+C) Apoderamiento apud acta → sistema común de identificación electrónica de las administraciones
+D) CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+Clave para después del intento · D · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico · Cl@ve → sistema común de identificación electrónica de las administraciones · DIR3 → directorio común de unidades orgánicas y oficinas · Apoderamiento apud acta → otorgamiento de representación mediante comparecencia presencial o electrónica
+
+C1-T14-085 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+punto de atención a emprendedores
+A) Sede electrónica
+B) AutoFirma
+C) CSV
+D) PAE
+Clave para después del intento · D · PAE → punto de atención a emprendedores
+
+C1-T14-086 · Administración electrónica · ¿Qué corresponde a «PAE»?
+A) aplicación de escritorio para firmar electrónicamente
+B) código que permite cotejar un documento en la sede emisora
+C) punto de atención a emprendedores
+D) punto general de entrada de facturas electrónicas de la AGE
+Clave para después del intento · C · PAE → punto de atención a emprendedores
+
+C1-T14-087 · Administración electrónica · Identifica en este orden los dos elementos.
+1. punto de atención a emprendedores
+2. aplicación de escritorio para firmar electrónicamente
+A) AutoFirma · PAE
+B) PAE · AutoFirma
+C) PAE · FACe
+D) CSV · AutoFirma
+Clave para después del intento · B · PAE → punto de atención a emprendedores · AutoFirma → aplicación de escritorio para firmar electrónicamente
+
+C1-T14-088 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• punto de atención a emprendedores
+• código que permite cotejar un documento en la sede emisora
+A) PAE · CSV
+B) Sede electrónica · CSV
+C) PAE · AutoFirma
+D) AutoFirma · Sede electrónica
+Clave para después del intento · A · PAE → punto de atención a emprendedores · CSV → código que permite cotejar un documento en la sede emisora
+
+C1-T14-089 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AutoFirma · CSV · PAE · Sede electrónica
+A) PAE → punto general de entrada de facturas electrónicas de la AGE
+B) Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+C) AutoFirma → aplicación de escritorio para firmar electrónicamente
+D) CSV → código que permite cotejar un documento en la sede emisora
+Clave para después del intento · A · PAE → punto de atención a emprendedores · FACe → punto general de entrada de facturas electrónicas de la AGE
+
+C1-T14-090 · Administración electrónica · Selecciona la única correspondencia correcta.
+AutoFirma · CSV · FACe · PAE
+A) AutoFirma → código que permite cotejar un documento en la sede emisora
+B) CSV → punto general de entrada de facturas electrónicas de la AGE
+C) FACe → aplicación de escritorio para firmar electrónicamente
+D) PAE → punto de atención a emprendedores
+Clave para después del intento · D · PAE → punto de atención a emprendedores · AutoFirma → aplicación de escritorio para firmar electrónicamente · CSV → código que permite cotejar un documento en la sede emisora · FACe → punto general de entrada de facturas electrónicas de la AGE
+
+C1-T14-091 · Administración electrónica · ¿Qué opción corresponde a esta descripción?
+diario oficial estatal accesible por vía electrónica
+A) Portal de internet
+B) DEHú
+C) BOE
+D) Registro electrónico de apoderamientos
+Clave para después del intento · C · BOE → diario oficial estatal accesible por vía electrónica
+
+C1-T14-092 · Administración electrónica · ¿Qué corresponde a «BOE»?
+A) dirección electrónica habilitada única para notificaciones
+B) diario oficial estatal accesible por vía electrónica
+C) inscripción de poderes para actuar por cuenta ajena
+D) tramitación electrónica para crear empresas mediante el documento único electrónico
+Clave para después del intento · B · BOE → diario oficial estatal accesible por vía electrónica
+
+C1-T14-093 · Administración electrónica · Identifica en este orden los dos elementos.
+1. diario oficial estatal accesible por vía electrónica
+2. dirección electrónica habilitada única para notificaciones
+A) DEHú · BOE
+B) BOE · DEHú
+C) BOE · CIRCE
+D) Registro electrónico de apoderamientos · DEHú
+Clave para después del intento · B · BOE → diario oficial estatal accesible por vía electrónica · DEHú → dirección electrónica habilitada única para notificaciones
+
+C1-T14-094 · Administración electrónica · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• diario oficial estatal accesible por vía electrónica
+• inscripción de poderes para actuar por cuenta ajena
+A) BOE · Registro electrónico de apoderamientos
+B) Portal de internet · Registro electrónico de apoderamientos
+C) BOE · DEHú
+D) DEHú · Portal de internet
+Clave para después del intento · A · BOE → diario oficial estatal accesible por vía electrónica · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+
+C1-T14-095 · Administración electrónica · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+BOE · DEHú · Portal de internet · Registro electrónico de apoderamientos
+A) Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+B) DEHú → dirección electrónica habilitada única para notificaciones
+C) Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena
+D) BOE → tramitación electrónica para crear empresas mediante el documento único electrónico
+Clave para después del intento · D · BOE → diario oficial estatal accesible por vía electrónica · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+
+C1-T14-096 · Administración electrónica · Selecciona la única correspondencia correcta.
+BOE · CIRCE · DEHú · Registro electrónico de apoderamientos
+A) DEHú → inscripción de poderes para actuar por cuenta ajena
+B) Registro electrónico de apoderamientos → tramitación electrónica para crear empresas mediante el documento único electrónico
+C) BOE → diario oficial estatal accesible por vía electrónica
+D) CIRCE → dirección electrónica habilitada única para notificaciones
+Clave para después del intento · C · BOE → diario oficial estatal accesible por vía electrónica · DEHú → dirección electrónica habilitada única para notificaciones · Registro electrónico de apoderamientos → inscripción de poderes para actuar por cuenta ajena · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico
+
+C1-T14-097 · Administración electrónica · Ordena los conceptos según estas tres pistas.
+1. sistema común de identificación electrónica de las administraciones
+2. punto general de entrada de facturas electrónicas de la AGE
+3. dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+A) Sede electrónica · FACe · Cl@ve
+B) Cl@ve · Sede electrónica · FACe
+C) Cl@ve · FACe · Sede electrónica
+D) Cl@ve · DIR3 · Sede electrónica
+Clave para después del intento · C · Cl@ve → sistema común de identificación electrónica de las administraciones · FACe → punto general de entrada de facturas electrónicas de la AGE · Sede electrónica → dirección electrónica cuya titularidad administrativa conlleva responsabilidad sobre integridad y actualización
+
+C1-T14-098 · Administración electrónica · Ordena los conceptos según estas tres pistas.
+1. aplicación de escritorio para firmar electrónicamente
+2. tramitación electrónica para crear empresas mediante el documento único electrónico
+3. punto de acceso web a información y en su caso a la sede correspondiente
+A) Portal de internet · CIRCE · AutoFirma
+B) AutoFirma · CIRCE · Portal de internet
+C) AutoFirma · Portal de internet · CIRCE
+D) AutoFirma · CSV · Portal de internet
+Clave para después del intento · B · AutoFirma → aplicación de escritorio para firmar electrónicamente · CIRCE → tramitación electrónica para crear empresas mediante el documento único electrónico · Portal de internet → punto de acceso web a información y en su caso a la sede correspondiente
+
+C1-T14-099 · Administración electrónica · Ordena los conceptos según estas tres pistas.
+1. dirección electrónica habilitada única para notificaciones
+2. punto de atención a emprendedores
+3. entrada común a información y trámites de distintas administraciones
+A) DEHú · PAE · Punto de Acceso General
+B) Punto de Acceso General · PAE · DEHú
+C) DEHú · Punto de Acceso General · PAE
+D) DEHú · Registro electrónico de apoderamientos · Punto de Acceso General
+Clave para después del intento · A · DEHú → dirección electrónica habilitada única para notificaciones · PAE → punto de atención a emprendedores · Punto de Acceso General → entrada común a información y trámites de distintas administraciones
+
+C1-T14-100 · Administración electrónica · Ordena los conceptos según estas tres pistas.
+1. interconexión de registros entre administraciones
+2. diario oficial estatal accesible por vía electrónica
+3. consulta personal agrupada de datos y expedientes disponibles
+A) Mi Carpeta Ciudadana · BOE · SIR
+B) SIR · Mi Carpeta Ciudadana · BOE
+C) SIR · Apoderamiento apud acta · Mi Carpeta Ciudadana
+D) SIR · BOE · Mi Carpeta Ciudadana
+Clave para después del intento · D · SIR → interconexión de registros entre administraciones · BOE → diario oficial estatal accesible por vía electrónica · Mi Carpeta Ciudadana → consulta personal agrupada de datos y expedientes disponibles
+
+Fuentes del tema
+
+Ley 39/2015 · art. 5 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5
+
+Ley 39/2015 · art. 6 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a6
+
+Ley 39/2015 · art. 9 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9
+
+Ley 39/2015 · art. 10 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a10
+
+Ley 39/2015 · art. 14 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14
+
+Ley 39/2015 · art. 16 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16
+
+Ley 39/2015 · art. 43 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43
+
+Ley 40/2015 · art. 38 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38
+
+Ley 40/2015 · art. 39 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a39
+
+Ley 40/2015 · art. 40 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a40
+
+Ley 40/2015 · art. 41 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41
+
+Ley 40/2015 · art. 42 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a42
+
+Ley 40/2015 · art. 64 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a64
+
+Ley 40/2015 · art. 65 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a65
+
+Ley 40/2015 · art. 66 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a66
+
+Punto de Acceso General https://administracion.gob.es
+
+Mi Carpeta Ciudadana https://carpetaciudadana.gob.es
+
+Cl@ve https://clave.gob.es
+
+AutoFirma https://firmaelectronica.gob.es/Home/Descargas.html
+
+DEHú https://dehu.redsara.es
+
+SIR https://administracionelectronica.gob.es/ctt/sir
+
+DIR3 https://administracionelectronica.gob.es/ctt/dir3
+
+FACe https://face.gob.es
+
+CIRCE y PAE https://paeelectronico.es
+
+BOE https://www.boe.es

@@ -1,0 +1,870 @@
+Tema 40 · Explorador
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Windows 11 · Explorador de archivos
+
+Windows + E:abrir el Explorador de archivos
+
+F2:cambiar nombre del elemento seleccionado
+
+F5:actualizar contenido de la ventana activa
+
+Alt + Entrar:mostrar propiedades del elemento seleccionado
+
+Alt + Arriba:subir a la carpeta contenedora
+
+Alt + Izquierda:volver a la ubicación anterior del historial
+
+Alt + Derecha:avanzar en el historial de ubicaciones
+
+Ctrl + Mayús + N:crear nueva carpeta
+
+Ctrl + L:activar barra de direcciones
+
+Ctrl + F:activar cuadro de búsqueda de la carpeta
+
+Ctrl + C:copiar selección al portapapeles
+
+Ctrl + X:cortar selección para mover al pegar
+
+Ctrl + V:pegar contenido del portapapeles
+
+Ctrl + Z:deshacer última operación compatible
+
+Mayús + Supr:eliminar sin enviar a la papelera
+
+Alt + P:activar o desactivar el panel de vista previa
+
+Práctica oral
+
+C1-T40-001 · ¿Qué opción corresponde a esta descripción?
+abrir el Explorador de archivos
+A) Windows + E
+B) F2
+C) Ctrl + Mayús + N
+D) Ctrl + X
+Clave para después del intento · A · Windows + E → abrir el Explorador de archivos
+
+C1-T40-002 · Explorador · ¿Qué corresponde a «Windows + E»?
+A) crear nueva carpeta
+B) cortar selección para mover al pegar
+C) eliminar sin enviar a la papelera
+D) abrir el Explorador de archivos
+Clave para después del intento · D · Windows + E → abrir el Explorador de archivos
+
+C1-T40-003 · Identifica en este orden los dos elementos.
+1. abrir el Explorador de archivos
+2. crear nueva carpeta
+A) Ctrl + Mayús + N · Windows + E
+B) Windows + E · Mayús + Supr
+C) Windows + E · Ctrl + Mayús + N
+D) Ctrl + X · Ctrl + Mayús + N
+Clave para después del intento · C · Windows + E → abrir el Explorador de archivos · Ctrl + Mayús + N → crear nueva carpeta
+
+C1-T40-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• abrir el Explorador de archivos
+• cortar selección para mover al pegar
+A) F2 · Ctrl + X
+B) Windows + E · Ctrl + X
+C) Windows + E · Ctrl + Mayús + N
+D) Ctrl + Mayús + N · F2
+Clave para después del intento · B · Windows + E → abrir el Explorador de archivos · Ctrl + X → cortar selección para mover al pegar
+
+C1-T40-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ctrl + Mayús + N · Ctrl + X · F2 · Windows + E
+A) F2 → cambiar nombre del elemento seleccionado
+B) Windows + E → eliminar sin enviar a la papelera
+C) Ctrl + Mayús + N → crear nueva carpeta
+D) Ctrl + X → cortar selección para mover al pegar
+Clave para después del intento · B · Windows + E → abrir el Explorador de archivos · Mayús + Supr → eliminar sin enviar a la papelera
+
+C1-T40-006 · Selecciona la única correspondencia correcta.
+Ctrl + Mayús + N · Ctrl + X · Mayús + Supr · Windows + E
+A) Windows + E → abrir el Explorador de archivos
+B) Ctrl + Mayús + N → cortar selección para mover al pegar
+C) Ctrl + X → eliminar sin enviar a la papelera
+D) Mayús + Supr → crear nueva carpeta
+Clave para después del intento · A · Windows + E → abrir el Explorador de archivos · Ctrl + Mayús + N → crear nueva carpeta · Ctrl + X → cortar selección para mover al pegar · Mayús + Supr → eliminar sin enviar a la papelera
+
+C1-T40-007 · ¿Qué opción corresponde a esta descripción?
+cambiar nombre del elemento seleccionado
+A) F5
+B) Ctrl + L
+C) Ctrl + V
+D) F2
+Clave para después del intento · D · F2 → cambiar nombre del elemento seleccionado
+
+C1-T40-008 · Explorador · ¿Qué corresponde a «F2»?
+A) activar barra de direcciones
+B) pegar contenido del portapapeles
+C) cambiar nombre del elemento seleccionado
+D) activar o desactivar el panel de vista previa
+Clave para después del intento · C · F2 → cambiar nombre del elemento seleccionado
+
+C1-T40-009 · Identifica en este orden los dos elementos.
+1. cambiar nombre del elemento seleccionado
+2. activar barra de direcciones
+A) Ctrl + L · F2
+B) F2 · Alt + P
+C) F2 · Ctrl + L
+D) Ctrl + V · Ctrl + L
+Clave para después del intento · C · F2 → cambiar nombre del elemento seleccionado · Ctrl + L → activar barra de direcciones
+
+C1-T40-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cambiar nombre del elemento seleccionado
+• pegar contenido del portapapeles
+A) F5 · Ctrl + V
+B) F2 · Ctrl + V
+C) F2 · Ctrl + L
+D) Ctrl + L · F5
+Clave para después del intento · B · F2 → cambiar nombre del elemento seleccionado · Ctrl + V → pegar contenido del portapapeles
+
+C1-T40-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ctrl + L · Ctrl + V · F2 · F5
+A) F2 → activar o desactivar el panel de vista previa
+B) F5 → actualizar contenido de la ventana activa
+C) Ctrl + L → activar barra de direcciones
+D) Ctrl + V → pegar contenido del portapapeles
+Clave para después del intento · A · F2 → cambiar nombre del elemento seleccionado · Alt + P → activar o desactivar el panel de vista previa
+
+C1-T40-012 · Selecciona la única correspondencia correcta.
+Alt + P · Ctrl + L · Ctrl + V · F2
+A) Ctrl + L → pegar contenido del portapapeles
+B) Ctrl + V → activar o desactivar el panel de vista previa
+C) Alt + P → activar barra de direcciones
+D) F2 → cambiar nombre del elemento seleccionado
+Clave para después del intento · D · F2 → cambiar nombre del elemento seleccionado · Ctrl + L → activar barra de direcciones · Ctrl + V → pegar contenido del portapapeles · Alt + P → activar o desactivar el panel de vista previa
+
+C1-T40-013 · ¿Qué opción corresponde a esta descripción?
+actualizar contenido de la ventana activa
+A) Alt + Entrar
+B) Ctrl + F
+C) Ctrl + Z
+D) F5
+Clave para después del intento · D · F5 → actualizar contenido de la ventana activa
+
+C1-T40-014 · Explorador · ¿Qué corresponde a «F5»?
+A) activar cuadro de búsqueda de la carpeta
+B) deshacer última operación compatible
+C) actualizar contenido de la ventana activa
+D) abrir el Explorador de archivos
+Clave para después del intento · C · F5 → actualizar contenido de la ventana activa
+
+C1-T40-015 · Identifica en este orden los dos elementos.
+1. actualizar contenido de la ventana activa
+2. activar cuadro de búsqueda de la carpeta
+A) Ctrl + F · F5
+B) F5 · Ctrl + F
+C) F5 · Windows + E
+D) Ctrl + Z · Ctrl + F
+Clave para después del intento · B · F5 → actualizar contenido de la ventana activa · Ctrl + F → activar cuadro de búsqueda de la carpeta
+
+C1-T40-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• actualizar contenido de la ventana activa
+• deshacer última operación compatible
+A) F5 · Ctrl + Z
+B) Alt + Entrar · Ctrl + Z
+C) F5 · Ctrl + F
+D) Ctrl + F · Alt + Entrar
+Clave para después del intento · A · F5 → actualizar contenido de la ventana activa · Ctrl + Z → deshacer última operación compatible
+
+C1-T40-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Entrar · Ctrl + F · Ctrl + Z · F5
+A) F5 → abrir el Explorador de archivos
+B) Alt + Entrar → mostrar propiedades del elemento seleccionado
+C) Ctrl + F → activar cuadro de búsqueda de la carpeta
+D) Ctrl + Z → deshacer última operación compatible
+Clave para después del intento · A · F5 → actualizar contenido de la ventana activa · Windows + E → abrir el Explorador de archivos
+
+C1-T40-018 · Selecciona la única correspondencia correcta.
+Ctrl + F · Ctrl + Z · F5 · Windows + E
+A) Ctrl + F → deshacer última operación compatible
+B) Ctrl + Z → abrir el Explorador de archivos
+C) Windows + E → activar cuadro de búsqueda de la carpeta
+D) F5 → actualizar contenido de la ventana activa
+Clave para después del intento · D · F5 → actualizar contenido de la ventana activa · Ctrl + F → activar cuadro de búsqueda de la carpeta · Ctrl + Z → deshacer última operación compatible · Windows + E → abrir el Explorador de archivos
+
+C1-T40-019 · ¿Qué opción corresponde a esta descripción?
+mostrar propiedades del elemento seleccionado
+A) Alt + Arriba
+B) Ctrl + C
+C) Alt + Entrar
+D) Mayús + Supr
+Clave para después del intento · C · Alt + Entrar → mostrar propiedades del elemento seleccionado
+
+C1-T40-020 · Explorador · ¿Qué corresponde a «Alt + Entrar»?
+A) copiar selección al portapapeles
+B) mostrar propiedades del elemento seleccionado
+C) eliminar sin enviar a la papelera
+D) cambiar nombre del elemento seleccionado
+Clave para después del intento · B · Alt + Entrar → mostrar propiedades del elemento seleccionado
+
+C1-T40-021 · Identifica en este orden los dos elementos.
+1. mostrar propiedades del elemento seleccionado
+2. copiar selección al portapapeles
+A) Ctrl + C · Alt + Entrar
+B) Alt + Entrar · Ctrl + C
+C) Alt + Entrar · F2
+D) Mayús + Supr · Ctrl + C
+Clave para después del intento · B · Alt + Entrar → mostrar propiedades del elemento seleccionado · Ctrl + C → copiar selección al portapapeles
+
+C1-T40-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• mostrar propiedades del elemento seleccionado
+• eliminar sin enviar a la papelera
+A) Alt + Entrar · Mayús + Supr
+B) Alt + Arriba · Mayús + Supr
+C) Alt + Entrar · Ctrl + C
+D) Ctrl + C · Alt + Arriba
+Clave para después del intento · A · Alt + Entrar → mostrar propiedades del elemento seleccionado · Mayús + Supr → eliminar sin enviar a la papelera
+
+C1-T40-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Arriba · Alt + Entrar · Ctrl + C · Mayús + Supr
+A) Alt + Arriba → subir a la carpeta contenedora
+B) Ctrl + C → copiar selección al portapapeles
+C) Mayús + Supr → eliminar sin enviar a la papelera
+D) Alt + Entrar → cambiar nombre del elemento seleccionado
+Clave para después del intento · D · Alt + Entrar → mostrar propiedades del elemento seleccionado · F2 → cambiar nombre del elemento seleccionado
+
+C1-T40-024 · Selecciona la única correspondencia correcta.
+Alt + Entrar · Ctrl + C · F2 · Mayús + Supr
+A) Ctrl + C → eliminar sin enviar a la papelera
+B) Mayús + Supr → cambiar nombre del elemento seleccionado
+C) Alt + Entrar → mostrar propiedades del elemento seleccionado
+D) F2 → copiar selección al portapapeles
+Clave para después del intento · C · Alt + Entrar → mostrar propiedades del elemento seleccionado · Ctrl + C → copiar selección al portapapeles · Mayús + Supr → eliminar sin enviar a la papelera · F2 → cambiar nombre del elemento seleccionado
+
+C1-T40-025 · ¿Qué opción corresponde a esta descripción?
+subir a la carpeta contenedora
+A) Alt + Izquierda
+B) Ctrl + X
+C) Alt + Arriba
+D) Alt + P
+Clave para después del intento · C · Alt + Arriba → subir a la carpeta contenedora
+
+C1-T40-026 · Explorador · ¿Qué corresponde a «Alt + Arriba»?
+A) cortar selección para mover al pegar
+B) subir a la carpeta contenedora
+C) activar o desactivar el panel de vista previa
+D) actualizar contenido de la ventana activa
+Clave para después del intento · B · Alt + Arriba → subir a la carpeta contenedora
+
+C1-T40-027 · Identifica en este orden los dos elementos.
+1. subir a la carpeta contenedora
+2. cortar selección para mover al pegar
+A) Alt + Arriba · Ctrl + X
+B) Ctrl + X · Alt + Arriba
+C) Alt + Arriba · F5
+D) Alt + P · Ctrl + X
+Clave para después del intento · A · Alt + Arriba → subir a la carpeta contenedora · Ctrl + X → cortar selección para mover al pegar
+
+C1-T40-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• subir a la carpeta contenedora
+• activar o desactivar el panel de vista previa
+A) Alt + Izquierda · Alt + P
+B) Alt + Arriba · Ctrl + X
+C) Ctrl + X · Alt + Izquierda
+D) Alt + Arriba · Alt + P
+Clave para después del intento · D · Alt + Arriba → subir a la carpeta contenedora · Alt + P → activar o desactivar el panel de vista previa
+
+C1-T40-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Arriba · Alt + Izquierda · Alt + P · Ctrl + X
+A) Alt + Izquierda → volver a la ubicación anterior del historial
+B) Ctrl + X → cortar selección para mover al pegar
+C) Alt + P → activar o desactivar el panel de vista previa
+D) Alt + Arriba → actualizar contenido de la ventana activa
+Clave para después del intento · D · Alt + Arriba → subir a la carpeta contenedora · F5 → actualizar contenido de la ventana activa
+
+C1-T40-030 · Selecciona la única correspondencia correcta.
+Alt + Arriba · Alt + P · Ctrl + X · F5
+A) Ctrl + X → activar o desactivar el panel de vista previa
+B) Alt + P → actualizar contenido de la ventana activa
+C) Alt + Arriba → subir a la carpeta contenedora
+D) F5 → cortar selección para mover al pegar
+Clave para después del intento · C · Alt + Arriba → subir a la carpeta contenedora · Ctrl + X → cortar selección para mover al pegar · Alt + P → activar o desactivar el panel de vista previa · F5 → actualizar contenido de la ventana activa
+
+C1-T40-031 · ¿Qué opción corresponde a esta descripción?
+volver a la ubicación anterior del historial
+A) Alt + Derecha
+B) Alt + Izquierda
+C) Ctrl + V
+D) Windows + E
+Clave para después del intento · B · Alt + Izquierda → volver a la ubicación anterior del historial
+
+C1-T40-032 · Explorador · ¿Qué corresponde a «Alt + Izquierda»?
+A) volver a la ubicación anterior del historial
+B) pegar contenido del portapapeles
+C) abrir el Explorador de archivos
+D) mostrar propiedades del elemento seleccionado
+Clave para después del intento · A · Alt + Izquierda → volver a la ubicación anterior del historial
+
+C1-T40-033 · Identifica en este orden los dos elementos.
+1. volver a la ubicación anterior del historial
+2. pegar contenido del portapapeles
+A) Alt + Izquierda · Ctrl + V
+B) Ctrl + V · Alt + Izquierda
+C) Alt + Izquierda · Alt + Entrar
+D) Windows + E · Ctrl + V
+Clave para después del intento · A · Alt + Izquierda → volver a la ubicación anterior del historial · Ctrl + V → pegar contenido del portapapeles
+
+C1-T40-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• volver a la ubicación anterior del historial
+• abrir el Explorador de archivos
+A) Alt + Derecha · Windows + E
+B) Alt + Izquierda · Ctrl + V
+C) Ctrl + V · Alt + Derecha
+D) Alt + Izquierda · Windows + E
+Clave para después del intento · D · Alt + Izquierda → volver a la ubicación anterior del historial · Windows + E → abrir el Explorador de archivos
+
+C1-T40-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Derecha · Alt + Izquierda · Ctrl + V · Windows + E
+A) Alt + Derecha → avanzar en el historial de ubicaciones
+B) Ctrl + V → pegar contenido del portapapeles
+C) Alt + Izquierda → mostrar propiedades del elemento seleccionado
+D) Windows + E → abrir el Explorador de archivos
+Clave para después del intento · C · Alt + Izquierda → volver a la ubicación anterior del historial · Alt + Entrar → mostrar propiedades del elemento seleccionado
+
+C1-T40-036 · Selecciona la única correspondencia correcta.
+Alt + Entrar · Alt + Izquierda · Ctrl + V · Windows + E
+A) Ctrl + V → abrir el Explorador de archivos
+B) Alt + Izquierda → volver a la ubicación anterior del historial
+C) Windows + E → mostrar propiedades del elemento seleccionado
+D) Alt + Entrar → pegar contenido del portapapeles
+Clave para después del intento · B · Alt + Izquierda → volver a la ubicación anterior del historial · Ctrl + V → pegar contenido del portapapeles · Windows + E → abrir el Explorador de archivos · Alt + Entrar → mostrar propiedades del elemento seleccionado
+
+C1-T40-037 · ¿Qué opción corresponde a esta descripción?
+avanzar en el historial de ubicaciones
+A) Ctrl + Mayús + N
+B) Alt + Derecha
+C) Ctrl + Z
+D) F2
+Clave para después del intento · B · Alt + Derecha → avanzar en el historial de ubicaciones
+
+C1-T40-038 · Explorador · ¿Qué corresponde a «Alt + Derecha»?
+A) avanzar en el historial de ubicaciones
+B) deshacer última operación compatible
+C) cambiar nombre del elemento seleccionado
+D) subir a la carpeta contenedora
+Clave para después del intento · A · Alt + Derecha → avanzar en el historial de ubicaciones
+
+C1-T40-039 · Identifica en este orden los dos elementos.
+1. avanzar en el historial de ubicaciones
+2. deshacer última operación compatible
+A) Ctrl + Z · Alt + Derecha
+B) Alt + Derecha · Alt + Arriba
+C) F2 · Ctrl + Z
+D) Alt + Derecha · Ctrl + Z
+Clave para después del intento · D · Alt + Derecha → avanzar en el historial de ubicaciones · Ctrl + Z → deshacer última operación compatible
+
+C1-T40-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• avanzar en el historial de ubicaciones
+• cambiar nombre del elemento seleccionado
+A) Ctrl + Mayús + N · F2
+B) Alt + Derecha · Ctrl + Z
+C) Alt + Derecha · F2
+D) Ctrl + Z · Ctrl + Mayús + N
+Clave para después del intento · C · Alt + Derecha → avanzar en el historial de ubicaciones · F2 → cambiar nombre del elemento seleccionado
+
+C1-T40-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Derecha · Ctrl + Mayús + N · Ctrl + Z · F2
+A) Ctrl + Mayús + N → crear nueva carpeta
+B) Ctrl + Z → deshacer última operación compatible
+C) Alt + Derecha → subir a la carpeta contenedora
+D) F2 → cambiar nombre del elemento seleccionado
+Clave para después del intento · C · Alt + Derecha → avanzar en el historial de ubicaciones · Alt + Arriba → subir a la carpeta contenedora
+
+C1-T40-042 · Selecciona la única correspondencia correcta.
+Alt + Arriba · Alt + Derecha · Ctrl + Z · F2
+A) Ctrl + Z → cambiar nombre del elemento seleccionado
+B) Alt + Derecha → avanzar en el historial de ubicaciones
+C) F2 → subir a la carpeta contenedora
+D) Alt + Arriba → deshacer última operación compatible
+Clave para después del intento · B · Alt + Derecha → avanzar en el historial de ubicaciones · Ctrl + Z → deshacer última operación compatible · F2 → cambiar nombre del elemento seleccionado · Alt + Arriba → subir a la carpeta contenedora
+
+C1-T40-043 · ¿Qué opción corresponde a esta descripción?
+crear nueva carpeta
+A) Ctrl + Mayús + N
+B) Ctrl + L
+C) Mayús + Supr
+D) F5
+Clave para después del intento · A · Ctrl + Mayús + N → crear nueva carpeta
+
+C1-T40-044 · Explorador · ¿Qué corresponde a «Ctrl + Mayús + N»?
+A) eliminar sin enviar a la papelera
+B) actualizar contenido de la ventana activa
+C) volver a la ubicación anterior del historial
+D) crear nueva carpeta
+Clave para después del intento · D · Ctrl + Mayús + N → crear nueva carpeta
+
+C1-T40-045 · Identifica en este orden los dos elementos.
+1. crear nueva carpeta
+2. eliminar sin enviar a la papelera
+A) Mayús + Supr · Ctrl + Mayús + N
+B) Ctrl + Mayús + N · Alt + Izquierda
+C) F5 · Mayús + Supr
+D) Ctrl + Mayús + N · Mayús + Supr
+Clave para después del intento · D · Ctrl + Mayús + N → crear nueva carpeta · Mayús + Supr → eliminar sin enviar a la papelera
+
+C1-T40-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• crear nueva carpeta
+• actualizar contenido de la ventana activa
+A) Ctrl + L · F5
+B) Ctrl + Mayús + N · Mayús + Supr
+C) Ctrl + Mayús + N · F5
+D) Mayús + Supr · Ctrl + L
+Clave para después del intento · C · Ctrl + Mayús + N → crear nueva carpeta · F5 → actualizar contenido de la ventana activa
+
+C1-T40-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ctrl + L · Ctrl + Mayús + N · F5 · Mayús + Supr
+A) Ctrl + L → activar barra de direcciones
+B) Ctrl + Mayús + N → volver a la ubicación anterior del historial
+C) Mayús + Supr → eliminar sin enviar a la papelera
+D) F5 → actualizar contenido de la ventana activa
+Clave para después del intento · B · Ctrl + Mayús + N → crear nueva carpeta · Alt + Izquierda → volver a la ubicación anterior del historial
+
+C1-T40-048 · Selecciona la única correspondencia correcta.
+Alt + Izquierda · Ctrl + Mayús + N · F5 · Mayús + Supr
+A) Ctrl + Mayús + N → crear nueva carpeta
+B) Mayús + Supr → actualizar contenido de la ventana activa
+C) F5 → volver a la ubicación anterior del historial
+D) Alt + Izquierda → eliminar sin enviar a la papelera
+Clave para después del intento · A · Ctrl + Mayús + N → crear nueva carpeta · Mayús + Supr → eliminar sin enviar a la papelera · F5 → actualizar contenido de la ventana activa · Alt + Izquierda → volver a la ubicación anterior del historial
+
+C1-T40-049 · ¿Qué opción corresponde a esta descripción?
+activar barra de direcciones
+A) Ctrl + L
+B) Ctrl + F
+C) Alt + P
+D) Alt + Entrar
+Clave para después del intento · A · Ctrl + L → activar barra de direcciones
+
+C1-T40-050 · Explorador · ¿Qué corresponde a «Ctrl + L»?
+A) activar o desactivar el panel de vista previa
+B) mostrar propiedades del elemento seleccionado
+C) avanzar en el historial de ubicaciones
+D) activar barra de direcciones
+Clave para después del intento · D · Ctrl + L → activar barra de direcciones
+
+C1-T40-051 · Identifica en este orden los dos elementos.
+1. activar barra de direcciones
+2. activar o desactivar el panel de vista previa
+A) Alt + P · Ctrl + L
+B) Ctrl + L · Alt + Derecha
+C) Ctrl + L · Alt + P
+D) Alt + Entrar · Alt + P
+Clave para después del intento · C · Ctrl + L → activar barra de direcciones · Alt + P → activar o desactivar el panel de vista previa
+
+C1-T40-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• activar barra de direcciones
+• mostrar propiedades del elemento seleccionado
+A) Ctrl + F · Alt + Entrar
+B) Ctrl + L · Alt + Entrar
+C) Ctrl + L · Alt + P
+D) Alt + P · Ctrl + F
+Clave para después del intento · B · Ctrl + L → activar barra de direcciones · Alt + Entrar → mostrar propiedades del elemento seleccionado
+
+C1-T40-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Entrar · Alt + P · Ctrl + F · Ctrl + L
+A) Ctrl + F → activar cuadro de búsqueda de la carpeta
+B) Ctrl + L → avanzar en el historial de ubicaciones
+C) Alt + P → activar o desactivar el panel de vista previa
+D) Alt + Entrar → mostrar propiedades del elemento seleccionado
+Clave para después del intento · B · Ctrl + L → activar barra de direcciones · Alt + Derecha → avanzar en el historial de ubicaciones
+
+C1-T40-054 · Selecciona la única correspondencia correcta.
+Alt + Derecha · Alt + Entrar · Alt + P · Ctrl + L
+A) Ctrl + L → activar barra de direcciones
+B) Alt + P → mostrar propiedades del elemento seleccionado
+C) Alt + Entrar → avanzar en el historial de ubicaciones
+D) Alt + Derecha → activar o desactivar el panel de vista previa
+Clave para después del intento · A · Ctrl + L → activar barra de direcciones · Alt + P → activar o desactivar el panel de vista previa · Alt + Entrar → mostrar propiedades del elemento seleccionado · Alt + Derecha → avanzar en el historial de ubicaciones
+
+C1-T40-055 · ¿Qué opción corresponde a esta descripción?
+activar cuadro de búsqueda de la carpeta
+A) Ctrl + C
+B) Windows + E
+C) Alt + Arriba
+D) Ctrl + F
+Clave para después del intento · D · Ctrl + F → activar cuadro de búsqueda de la carpeta
+
+C1-T40-056 · Explorador · ¿Qué corresponde a «Ctrl + F»?
+A) abrir el Explorador de archivos
+B) subir a la carpeta contenedora
+C) activar cuadro de búsqueda de la carpeta
+D) crear nueva carpeta
+Clave para después del intento · C · Ctrl + F → activar cuadro de búsqueda de la carpeta
+
+C1-T40-057 · Identifica en este orden los dos elementos.
+1. activar cuadro de búsqueda de la carpeta
+2. abrir el Explorador de archivos
+A) Windows + E · Ctrl + F
+B) Ctrl + F · Ctrl + Mayús + N
+C) Ctrl + F · Windows + E
+D) Alt + Arriba · Windows + E
+Clave para después del intento · C · Ctrl + F → activar cuadro de búsqueda de la carpeta · Windows + E → abrir el Explorador de archivos
+
+C1-T40-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• activar cuadro de búsqueda de la carpeta
+• subir a la carpeta contenedora
+A) Ctrl + C · Alt + Arriba
+B) Ctrl + F · Alt + Arriba
+C) Ctrl + F · Windows + E
+D) Windows + E · Ctrl + C
+Clave para después del intento · B · Ctrl + F → activar cuadro de búsqueda de la carpeta · Alt + Arriba → subir a la carpeta contenedora
+
+C1-T40-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Arriba · Ctrl + C · Ctrl + F · Windows + E
+A) Ctrl + F → crear nueva carpeta
+B) Ctrl + C → copiar selección al portapapeles
+C) Windows + E → abrir el Explorador de archivos
+D) Alt + Arriba → subir a la carpeta contenedora
+Clave para después del intento · A · Ctrl + F → activar cuadro de búsqueda de la carpeta · Ctrl + Mayús + N → crear nueva carpeta
+
+C1-T40-060 · Selecciona la única correspondencia correcta.
+Alt + Arriba · Ctrl + F · Ctrl + Mayús + N · Windows + E
+A) Windows + E → subir a la carpeta contenedora
+B) Alt + Arriba → crear nueva carpeta
+C) Ctrl + Mayús + N → abrir el Explorador de archivos
+D) Ctrl + F → activar cuadro de búsqueda de la carpeta
+Clave para después del intento · D · Ctrl + F → activar cuadro de búsqueda de la carpeta · Windows + E → abrir el Explorador de archivos · Alt + Arriba → subir a la carpeta contenedora · Ctrl + Mayús + N → crear nueva carpeta
+
+C1-T40-061 · ¿Qué opción corresponde a esta descripción?
+copiar selección al portapapeles
+A) Ctrl + X
+B) F2
+C) Alt + Izquierda
+D) Ctrl + C
+Clave para después del intento · D · Ctrl + C → copiar selección al portapapeles
+
+C1-T40-062 · Explorador · ¿Qué corresponde a «Ctrl + C»?
+A) cambiar nombre del elemento seleccionado
+B) volver a la ubicación anterior del historial
+C) copiar selección al portapapeles
+D) activar barra de direcciones
+Clave para después del intento · C · Ctrl + C → copiar selección al portapapeles
+
+C1-T40-063 · Identifica en este orden los dos elementos.
+1. copiar selección al portapapeles
+2. cambiar nombre del elemento seleccionado
+A) F2 · Ctrl + C
+B) Ctrl + C · F2
+C) Ctrl + C · Ctrl + L
+D) Alt + Izquierda · F2
+Clave para después del intento · B · Ctrl + C → copiar selección al portapapeles · F2 → cambiar nombre del elemento seleccionado
+
+C1-T40-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• copiar selección al portapapeles
+• volver a la ubicación anterior del historial
+A) Ctrl + C · Alt + Izquierda
+B) Ctrl + X · Alt + Izquierda
+C) Ctrl + C · F2
+D) F2 · Ctrl + X
+Clave para después del intento · A · Ctrl + C → copiar selección al portapapeles · Alt + Izquierda → volver a la ubicación anterior del historial
+
+C1-T40-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Izquierda · Ctrl + C · Ctrl + X · F2
+A) Ctrl + C → activar barra de direcciones
+B) Ctrl + X → cortar selección para mover al pegar
+C) F2 → cambiar nombre del elemento seleccionado
+D) Alt + Izquierda → volver a la ubicación anterior del historial
+Clave para después del intento · A · Ctrl + C → copiar selección al portapapeles · Ctrl + L → activar barra de direcciones
+
+C1-T40-066 · Selecciona la única correspondencia correcta.
+Alt + Izquierda · Ctrl + C · Ctrl + L · F2
+A) F2 → volver a la ubicación anterior del historial
+B) Alt + Izquierda → activar barra de direcciones
+C) Ctrl + L → cambiar nombre del elemento seleccionado
+D) Ctrl + C → copiar selección al portapapeles
+Clave para después del intento · D · Ctrl + C → copiar selección al portapapeles · F2 → cambiar nombre del elemento seleccionado · Alt + Izquierda → volver a la ubicación anterior del historial · Ctrl + L → activar barra de direcciones
+
+C1-T40-067 · ¿Qué opción corresponde a esta descripción?
+cortar selección para mover al pegar
+A) Ctrl + V
+B) F5
+C) Ctrl + X
+D) Alt + Derecha
+Clave para después del intento · C · Ctrl + X → cortar selección para mover al pegar
+
+C1-T40-068 · Explorador · ¿Qué corresponde a «Ctrl + X»?
+A) actualizar contenido de la ventana activa
+B) cortar selección para mover al pegar
+C) avanzar en el historial de ubicaciones
+D) activar cuadro de búsqueda de la carpeta
+Clave para después del intento · B · Ctrl + X → cortar selección para mover al pegar
+
+C1-T40-069 · Identifica en este orden los dos elementos.
+1. cortar selección para mover al pegar
+2. actualizar contenido de la ventana activa
+A) F5 · Ctrl + X
+B) Ctrl + X · F5
+C) Ctrl + X · Ctrl + F
+D) Alt + Derecha · F5
+Clave para después del intento · B · Ctrl + X → cortar selección para mover al pegar · F5 → actualizar contenido de la ventana activa
+
+C1-T40-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cortar selección para mover al pegar
+• avanzar en el historial de ubicaciones
+A) Ctrl + X · Alt + Derecha
+B) Ctrl + V · Alt + Derecha
+C) Ctrl + X · F5
+D) F5 · Ctrl + V
+Clave para después del intento · A · Ctrl + X → cortar selección para mover al pegar · Alt + Derecha → avanzar en el historial de ubicaciones
+
+C1-T40-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Derecha · Ctrl + V · Ctrl + X · F5
+A) Ctrl + V → pegar contenido del portapapeles
+B) F5 → actualizar contenido de la ventana activa
+C) Alt + Derecha → avanzar en el historial de ubicaciones
+D) Ctrl + X → activar cuadro de búsqueda de la carpeta
+Clave para después del intento · D · Ctrl + X → cortar selección para mover al pegar · Ctrl + F → activar cuadro de búsqueda de la carpeta
+
+C1-T40-072 · Selecciona la única correspondencia correcta.
+Alt + Derecha · Ctrl + F · Ctrl + X · F5
+A) F5 → avanzar en el historial de ubicaciones
+B) Alt + Derecha → activar cuadro de búsqueda de la carpeta
+C) Ctrl + X → cortar selección para mover al pegar
+D) Ctrl + F → actualizar contenido de la ventana activa
+Clave para después del intento · C · Ctrl + X → cortar selección para mover al pegar · F5 → actualizar contenido de la ventana activa · Alt + Derecha → avanzar en el historial de ubicaciones · Ctrl + F → activar cuadro de búsqueda de la carpeta
+
+C1-T40-073 · ¿Qué opción corresponde a esta descripción?
+pegar contenido del portapapeles
+A) Ctrl + Z
+B) Alt + Entrar
+C) Ctrl + V
+D) Ctrl + Mayús + N
+Clave para después del intento · C · Ctrl + V → pegar contenido del portapapeles
+
+C1-T40-074 · Explorador · ¿Qué corresponde a «Ctrl + V»?
+A) mostrar propiedades del elemento seleccionado
+B) pegar contenido del portapapeles
+C) crear nueva carpeta
+D) copiar selección al portapapeles
+Clave para después del intento · B · Ctrl + V → pegar contenido del portapapeles
+
+C1-T40-075 · Identifica en este orden los dos elementos.
+1. pegar contenido del portapapeles
+2. mostrar propiedades del elemento seleccionado
+A) Ctrl + V · Alt + Entrar
+B) Alt + Entrar · Ctrl + V
+C) Ctrl + V · Ctrl + C
+D) Ctrl + Mayús + N · Alt + Entrar
+Clave para después del intento · A · Ctrl + V → pegar contenido del portapapeles · Alt + Entrar → mostrar propiedades del elemento seleccionado
+
+C1-T40-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• pegar contenido del portapapeles
+• crear nueva carpeta
+A) Ctrl + Z · Ctrl + Mayús + N
+B) Ctrl + V · Alt + Entrar
+C) Alt + Entrar · Ctrl + Z
+D) Ctrl + V · Ctrl + Mayús + N
+Clave para después del intento · D · Ctrl + V → pegar contenido del portapapeles · Ctrl + Mayús + N → crear nueva carpeta
+
+C1-T40-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Entrar · Ctrl + Mayús + N · Ctrl + V · Ctrl + Z
+A) Ctrl + Z → deshacer última operación compatible
+B) Alt + Entrar → mostrar propiedades del elemento seleccionado
+C) Ctrl + Mayús + N → crear nueva carpeta
+D) Ctrl + V → copiar selección al portapapeles
+Clave para después del intento · D · Ctrl + V → pegar contenido del portapapeles · Ctrl + C → copiar selección al portapapeles
+
+C1-T40-078 · Selecciona la única correspondencia correcta.
+Alt + Entrar · Ctrl + C · Ctrl + Mayús + N · Ctrl + V
+A) Alt + Entrar → crear nueva carpeta
+B) Ctrl + Mayús + N → copiar selección al portapapeles
+C) Ctrl + V → pegar contenido del portapapeles
+D) Ctrl + C → mostrar propiedades del elemento seleccionado
+Clave para después del intento · C · Ctrl + V → pegar contenido del portapapeles · Alt + Entrar → mostrar propiedades del elemento seleccionado · Ctrl + Mayús + N → crear nueva carpeta · Ctrl + C → copiar selección al portapapeles
+
+C1-T40-079 · ¿Qué opción corresponde a esta descripción?
+deshacer última operación compatible
+A) Mayús + Supr
+B) Ctrl + Z
+C) Alt + Arriba
+D) Ctrl + L
+Clave para después del intento · B · Ctrl + Z → deshacer última operación compatible
+
+C1-T40-080 · Explorador · ¿Qué corresponde a «Ctrl + Z»?
+A) deshacer última operación compatible
+B) subir a la carpeta contenedora
+C) activar barra de direcciones
+D) cortar selección para mover al pegar
+Clave para después del intento · A · Ctrl + Z → deshacer última operación compatible
+
+C1-T40-081 · Identifica en este orden los dos elementos.
+1. deshacer última operación compatible
+2. subir a la carpeta contenedora
+A) Ctrl + Z · Alt + Arriba
+B) Alt + Arriba · Ctrl + Z
+C) Ctrl + Z · Ctrl + X
+D) Ctrl + L · Alt + Arriba
+Clave para después del intento · A · Ctrl + Z → deshacer última operación compatible · Alt + Arriba → subir a la carpeta contenedora
+
+C1-T40-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• deshacer última operación compatible
+• activar barra de direcciones
+A) Mayús + Supr · Ctrl + L
+B) Ctrl + Z · Alt + Arriba
+C) Alt + Arriba · Mayús + Supr
+D) Ctrl + Z · Ctrl + L
+Clave para después del intento · D · Ctrl + Z → deshacer última operación compatible · Ctrl + L → activar barra de direcciones
+
+C1-T40-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Arriba · Ctrl + L · Ctrl + Z · Mayús + Supr
+A) Mayús + Supr → eliminar sin enviar a la papelera
+B) Alt + Arriba → subir a la carpeta contenedora
+C) Ctrl + Z → cortar selección para mover al pegar
+D) Ctrl + L → activar barra de direcciones
+Clave para después del intento · C · Ctrl + Z → deshacer última operación compatible · Ctrl + X → cortar selección para mover al pegar
+
+C1-T40-084 · Selecciona la única correspondencia correcta.
+Alt + Arriba · Ctrl + L · Ctrl + X · Ctrl + Z
+A) Alt + Arriba → activar barra de direcciones
+B) Ctrl + Z → deshacer última operación compatible
+C) Ctrl + L → cortar selección para mover al pegar
+D) Ctrl + X → subir a la carpeta contenedora
+Clave para después del intento · B · Ctrl + Z → deshacer última operación compatible · Alt + Arriba → subir a la carpeta contenedora · Ctrl + L → activar barra de direcciones · Ctrl + X → cortar selección para mover al pegar
+
+C1-T40-085 · ¿Qué opción corresponde a esta descripción?
+eliminar sin enviar a la papelera
+A) Alt + P
+B) Mayús + Supr
+C) Alt + Izquierda
+D) Ctrl + F
+Clave para después del intento · B · Mayús + Supr → eliminar sin enviar a la papelera
+
+C1-T40-086 · Explorador · ¿Qué corresponde a «Mayús + Supr»?
+A) eliminar sin enviar a la papelera
+B) volver a la ubicación anterior del historial
+C) activar cuadro de búsqueda de la carpeta
+D) pegar contenido del portapapeles
+Clave para después del intento · A · Mayús + Supr → eliminar sin enviar a la papelera
+
+C1-T40-087 · Identifica en este orden los dos elementos.
+1. eliminar sin enviar a la papelera
+2. volver a la ubicación anterior del historial
+A) Alt + Izquierda · Mayús + Supr
+B) Mayús + Supr · Ctrl + V
+C) Ctrl + F · Alt + Izquierda
+D) Mayús + Supr · Alt + Izquierda
+Clave para después del intento · D · Mayús + Supr → eliminar sin enviar a la papelera · Alt + Izquierda → volver a la ubicación anterior del historial
+
+C1-T40-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• eliminar sin enviar a la papelera
+• activar cuadro de búsqueda de la carpeta
+A) Alt + P · Ctrl + F
+B) Mayús + Supr · Alt + Izquierda
+C) Mayús + Supr · Ctrl + F
+D) Alt + Izquierda · Alt + P
+Clave para después del intento · C · Mayús + Supr → eliminar sin enviar a la papelera · Ctrl + F → activar cuadro de búsqueda de la carpeta
+
+C1-T40-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Izquierda · Alt + P · Ctrl + F · Mayús + Supr
+A) Alt + P → activar o desactivar el panel de vista previa
+B) Alt + Izquierda → volver a la ubicación anterior del historial
+C) Mayús + Supr → pegar contenido del portapapeles
+D) Ctrl + F → activar cuadro de búsqueda de la carpeta
+Clave para después del intento · C · Mayús + Supr → eliminar sin enviar a la papelera · Ctrl + V → pegar contenido del portapapeles
+
+C1-T40-090 · Selecciona la única correspondencia correcta.
+Alt + Izquierda · Ctrl + F · Ctrl + V · Mayús + Supr
+A) Alt + Izquierda → activar cuadro de búsqueda de la carpeta
+B) Mayús + Supr → eliminar sin enviar a la papelera
+C) Ctrl + F → pegar contenido del portapapeles
+D) Ctrl + V → volver a la ubicación anterior del historial
+Clave para después del intento · B · Mayús + Supr → eliminar sin enviar a la papelera · Alt + Izquierda → volver a la ubicación anterior del historial · Ctrl + F → activar cuadro de búsqueda de la carpeta · Ctrl + V → pegar contenido del portapapeles
+
+C1-T40-091 · ¿Qué opción corresponde a esta descripción?
+activar o desactivar el panel de vista previa
+A) Alt + P
+B) Windows + E
+C) Alt + Derecha
+D) Ctrl + C
+Clave para después del intento · A · Alt + P → activar o desactivar el panel de vista previa
+
+C1-T40-092 · Explorador · ¿Qué corresponde a «Alt + P»?
+A) avanzar en el historial de ubicaciones
+B) copiar selección al portapapeles
+C) deshacer última operación compatible
+D) activar o desactivar el panel de vista previa
+Clave para después del intento · D · Alt + P → activar o desactivar el panel de vista previa
+
+C1-T40-093 · Identifica en este orden los dos elementos.
+1. activar o desactivar el panel de vista previa
+2. avanzar en el historial de ubicaciones
+A) Alt + Derecha · Alt + P
+B) Alt + P · Ctrl + Z
+C) Ctrl + C · Alt + Derecha
+D) Alt + P · Alt + Derecha
+Clave para después del intento · D · Alt + P → activar o desactivar el panel de vista previa · Alt + Derecha → avanzar en el historial de ubicaciones
+
+C1-T40-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• activar o desactivar el panel de vista previa
+• copiar selección al portapapeles
+A) Windows + E · Ctrl + C
+B) Alt + P · Alt + Derecha
+C) Alt + P · Ctrl + C
+D) Alt + Derecha · Windows + E
+Clave para después del intento · C · Alt + P → activar o desactivar el panel de vista previa · Ctrl + C → copiar selección al portapapeles
+
+C1-T40-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Derecha · Alt + P · Ctrl + C · Windows + E
+A) Windows + E → abrir el Explorador de archivos
+B) Alt + P → deshacer última operación compatible
+C) Alt + Derecha → avanzar en el historial de ubicaciones
+D) Ctrl + C → copiar selección al portapapeles
+Clave para después del intento · B · Alt + P → activar o desactivar el panel de vista previa · Ctrl + Z → deshacer última operación compatible
+
+C1-T40-096 · Selecciona la única correspondencia correcta.
+Alt + Derecha · Alt + P · Ctrl + C · Ctrl + Z
+A) Alt + P → activar o desactivar el panel de vista previa
+B) Alt + Derecha → copiar selección al portapapeles
+C) Ctrl + C → deshacer última operación compatible
+D) Ctrl + Z → avanzar en el historial de ubicaciones
+Clave para después del intento · A · Alt + P → activar o desactivar el panel de vista previa · Alt + Derecha → avanzar en el historial de ubicaciones · Ctrl + C → copiar selección al portapapeles · Ctrl + Z → deshacer última operación compatible
+
+C1-T40-097 · Ordena los conceptos según estas tres pistas.
+1. subir a la carpeta contenedora
+2. pegar contenido del portapapeles
+3. abrir el Explorador de archivos
+A) Alt + Arriba · Ctrl + V · Windows + E
+B) Windows + E · Ctrl + V · Alt + Arriba
+C) Alt + Arriba · Windows + E · Ctrl + V
+D) Alt + Arriba · Ctrl + L · Windows + E
+Clave para después del intento · A · Alt + Arriba → subir a la carpeta contenedora · Ctrl + V → pegar contenido del portapapeles · Windows + E → abrir el Explorador de archivos
+
+C1-T40-098 · Ordena los conceptos según estas tres pistas.
+1. volver a la ubicación anterior del historial
+2. deshacer última operación compatible
+3. cambiar nombre del elemento seleccionado
+A) F2 · Ctrl + Z · Alt + Izquierda
+B) Alt + Izquierda · F2 · Ctrl + Z
+C) Alt + Izquierda · Ctrl + F · F2
+D) Alt + Izquierda · Ctrl + Z · F2
+Clave para después del intento · D · Alt + Izquierda → volver a la ubicación anterior del historial · Ctrl + Z → deshacer última operación compatible · F2 → cambiar nombre del elemento seleccionado
+
+C1-T40-099 · Ordena los conceptos según estas tres pistas.
+1. avanzar en el historial de ubicaciones
+2. eliminar sin enviar a la papelera
+3. actualizar contenido de la ventana activa
+A) F5 · Mayús + Supr · Alt + Derecha
+B) Alt + Derecha · F5 · Mayús + Supr
+C) Alt + Derecha · Mayús + Supr · F5
+D) Alt + Derecha · Ctrl + C · F5
+Clave para después del intento · C · Alt + Derecha → avanzar en el historial de ubicaciones · Mayús + Supr → eliminar sin enviar a la papelera · F5 → actualizar contenido de la ventana activa
+
+C1-T40-100 · Ordena los conceptos según estas tres pistas.
+1. crear nueva carpeta
+2. activar o desactivar el panel de vista previa
+3. mostrar propiedades del elemento seleccionado
+A) Alt + Entrar · Alt + P · Ctrl + Mayús + N
+B) Ctrl + Mayús + N · Alt + P · Alt + Entrar
+C) Ctrl + Mayús + N · Alt + Entrar · Alt + P
+D) Ctrl + Mayús + N · Ctrl + X · Alt + Entrar
+Clave para después del intento · B · Ctrl + Mayús + N → crear nueva carpeta · Alt + P → activar o desactivar el panel de vista previa · Alt + Entrar → mostrar propiedades del elemento seleccionado
+
+Fuentes del tema
+
+Microsoft · windows https://support.microsoft.com/es-es/windows

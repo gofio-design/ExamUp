@@ -1,4 +1,4 @@
-const names=['Organización del Estado','Oficinas públicas','Derecho administrativo','Gestión de personal','Gestión financiera','Informática y ofimática'],app=document.querySelector('main'),key='opoc1_v1'
+const names=['Organización del Estado','Oficinas públicas','Derecho administrativo','Gestión de personal','Gestión financiera','Informática y ofimática'],app=document.querySelector('main')
 let db={seen:{},history:[],run:null}
 function warn(){document.querySelector('#warn').textContent='Almacenamiento bloqueado. El progreso solo durará esta sesión.'}
 try{db=JSON.parse(localStorage.getItem(key))||db}catch{warn()}
@@ -15,6 +15,7 @@ function pending(){return bank.filter(x=>db.seen[x.id]===false)}
 function home(){clearInterval(timer);
 let n=pending().length
 show(`<section class="hero"><svg viewBox="0 0 300 236" aria-hidden="true"><g fill="none" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"><path d="M-20 247L124 103H65M124 103V162" stroke="#d8efe0"/><path d="M65 252L215 102H156M215 102V161" stroke="#65c990"/><path d="M163 249L289 123" stroke="#007443"/></g></svg><small>Turno libre · Convocatoria 2026</small><h1>Practica. Progresa.<br><span style="color:#007443">Consigue tu objetivo.</span></h1><p>4.500 ejercicios · 45 temas · 6 bloques</p><button class="go" onclick="${db.run?'question()':'start(-1)'}">${db.run?'Continuar sesión':'Test mixto · 12 preguntas'} →</button></section>
+${progressPanel()}
 ${searchPanel()}
 <div class="row plan"><div><b>Leyes y temas</b><p class="sub">★ Frecuencia en exámenes oficiales · 45 temas</p></div><button onclick="learnTopic()">Estudiar</button></div>
 <div class="row plan"><div><small>Repetición espaciada</small><b>${due().length} para hoy</b><p class="sub">${nextDue()}</p></div><button onclick="start(-4)" ${due().length?'':'disabled'}>Repasar hoy →</button></div>
@@ -25,7 +26,7 @@ ${searchPanel()}
 <div class="row"><h2>Practica por bloque</h2><button onclick="start(-2)" ${n?'':'disabled'}>Repasar pendientes · ${n}</button></div>
 <div class="grid">${names.map((name,k)=>{let total=base.filter(x=>x.k===k).length,hit=base.filter(x=>x.k===k&&db.seen[x.id]).length;return `<button class="tile" onclick="start(${k})"><span class="tag">0${k+1} ↗</span><b>${name}</b><div style="width:100%"><div class="meter"><div style="width:${100*hit/total}%"></div></div>${hit} de ${total} correctas</div></button>`}).join('')}</div>
 <h2>Banco inicial</h2><button onclick="start(-3)">Practicar las 84 preguntas originales</button><p class="sub">Los dos supuestos de 20 preguntas se trabajan en los simulacros.</p><details><summary>Cómo se construye el banco</summary><p>Los 4.500 ejercicios son variantes de estudio basadas en 720 asociaciones. Cada tema combina identificación, definición, comparación, detección de errores y ordenación. Varias preguntas trabajan la misma idea. Las 124 preguntas iniciales se conservan aparte. No son exámenes oficiales. Comprueba los contenidos jurídicos con la normativa vigente.</p></details><h2>Últimas sesiones</h2>${db.last?'<button onclick="results()">Revisar último simulacro</button>':''}${db.history.map(h=>`<details><summary>${h.title} · ${h.date} · ${h.score}</summary>${h.info}</details>`).join('')||'Aquí verás tus resultados al terminar el primer test.'}
-<p>Por cada acierto sumas 1 punto. Cada error resta ⅓ y las preguntas en blanco no restan. Los pendientes incluyen errores y respuestas en blanco hasta que aciertes.</p>`)
+<p>Por cada acierto sumas 1 punto. Cada error resta ⅓ y las preguntas en blanco no restan. Los pendientes incluyen errores y respuestas en blanco hasta que aciertes.</p>${healthPanel()}`);refreshHealth(false)
 }
 function start(k){
 if(db.run&&!confirm('¿Sustituir la sesión en curso? Se conservarán las respuestas ya corregidas.'))return

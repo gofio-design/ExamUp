@@ -1,0 +1,870 @@
+Tema 39 · Windows 11
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Windows 11 · entorno y métodos abreviados
+
+Windows + I:abrir Configuración
+
+Windows + L:bloquear el equipo
+
+Windows + D:mostrar u ocultar el escritorio
+
+Windows + Tab:abrir la Vista de tareas
+
+Alt + Tab:cambiar entre ventanas abiertas
+
+Alt + F4:cerrar la ventana activa de una aplicación
+
+Windows + R:abrir el cuadro Ejecutar
+
+Windows + V:mostrar historial del portapapeles si está habilitado
+
+Ctrl + Mayús + Esc:abrir directamente el Administrador de tareas
+
+Windows + A:abrir ajustes rápidos
+
+Windows + N:mostrar notificaciones y calendario
+
+Windows + Z:mostrar diseños de acoplamiento en una ventana compatible
+
+Windows + P:elegir modo de proyección en pantallas
+
+Windows + Mayús + S:activar selección de área para captura de pantalla
+
+Windows + Ctrl + D:crear escritorio virtual
+
+Windows + Ctrl + F4:cerrar escritorio virtual actual
+
+Práctica oral
+
+C1-T39-001 · ¿Qué opción corresponde a esta descripción?
+abrir Configuración
+A) Windows + Tab
+B) Windows + R
+C) Windows + Z
+D) Windows + I
+Clave para después del intento · D · Windows + I → abrir Configuración
+
+C1-T39-002 · Windows 11 · ¿Qué corresponde a «Windows + I»?
+A) abrir el cuadro Ejecutar
+B) mostrar diseños de acoplamiento en una ventana compatible
+C) abrir Configuración
+D) crear escritorio virtual
+Clave para después del intento · C · Windows + I → abrir Configuración
+
+C1-T39-003 · Identifica en este orden los dos elementos.
+1. abrir Configuración
+2. abrir el cuadro Ejecutar
+A) Windows + R · Windows + I
+B) Windows + I · Windows + R
+C) Windows + I · Windows + Ctrl + D
+D) Windows + Z · Windows + R
+Clave para después del intento · B · Windows + I → abrir Configuración · Windows + R → abrir el cuadro Ejecutar
+
+C1-T39-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• abrir Configuración
+• mostrar diseños de acoplamiento en una ventana compatible
+A) Windows + I · Windows + Z
+B) Windows + Tab · Windows + Z
+C) Windows + I · Windows + R
+D) Windows + R · Windows + Tab
+Clave para después del intento · A · Windows + I → abrir Configuración · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+
+C1-T39-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Windows + I · Windows + R · Windows + Tab · Windows + Z
+A) Windows + I → crear escritorio virtual
+B) Windows + Tab → abrir la Vista de tareas
+C) Windows + R → abrir el cuadro Ejecutar
+D) Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+Clave para después del intento · A · Windows + I → abrir Configuración · Windows + Ctrl + D → crear escritorio virtual
+
+C1-T39-006 · Selecciona la única correspondencia correcta.
+Windows + Ctrl + D · Windows + I · Windows + R · Windows + Z
+A) Windows + R → mostrar diseños de acoplamiento en una ventana compatible
+B) Windows + Z → crear escritorio virtual
+C) Windows + Ctrl + D → abrir el cuadro Ejecutar
+D) Windows + I → abrir Configuración
+Clave para después del intento · D · Windows + I → abrir Configuración · Windows + R → abrir el cuadro Ejecutar · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible · Windows + Ctrl + D → crear escritorio virtual
+
+C1-T39-007 · ¿Qué opción corresponde a esta descripción?
+bloquear el equipo
+A) Alt + Tab
+B) Windows + V
+C) Windows + L
+D) Windows + P
+Clave para después del intento · C · Windows + L → bloquear el equipo
+
+C1-T39-008 · Windows 11 · ¿Qué corresponde a «Windows + L»?
+A) mostrar historial del portapapeles si está habilitado
+B) bloquear el equipo
+C) elegir modo de proyección en pantallas
+D) cerrar escritorio virtual actual
+Clave para después del intento · B · Windows + L → bloquear el equipo
+
+C1-T39-009 · Identifica en este orden los dos elementos.
+1. bloquear el equipo
+2. mostrar historial del portapapeles si está habilitado
+A) Windows + V · Windows + L
+B) Windows + L · Windows + V
+C) Windows + L · Windows + Ctrl + F4
+D) Windows + P · Windows + V
+Clave para después del intento · B · Windows + L → bloquear el equipo · Windows + V → mostrar historial del portapapeles si está habilitado
+
+C1-T39-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• bloquear el equipo
+• elegir modo de proyección en pantallas
+A) Windows + L · Windows + P
+B) Alt + Tab · Windows + P
+C) Windows + L · Windows + V
+D) Windows + V · Alt + Tab
+Clave para después del intento · A · Windows + L → bloquear el equipo · Windows + P → elegir modo de proyección en pantallas
+
+C1-T39-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Tab · Windows + L · Windows + P · Windows + V
+A) Alt + Tab → cambiar entre ventanas abiertas
+B) Windows + V → mostrar historial del portapapeles si está habilitado
+C) Windows + P → elegir modo de proyección en pantallas
+D) Windows + L → cerrar escritorio virtual actual
+Clave para después del intento · D · Windows + L → bloquear el equipo · Windows + Ctrl + F4 → cerrar escritorio virtual actual
+
+C1-T39-012 · Selecciona la única correspondencia correcta.
+Windows + Ctrl + F4 · Windows + L · Windows + P · Windows + V
+A) Windows + V → elegir modo de proyección en pantallas
+B) Windows + P → cerrar escritorio virtual actual
+C) Windows + L → bloquear el equipo
+D) Windows + Ctrl + F4 → mostrar historial del portapapeles si está habilitado
+Clave para después del intento · C · Windows + L → bloquear el equipo · Windows + V → mostrar historial del portapapeles si está habilitado · Windows + P → elegir modo de proyección en pantallas · Windows + Ctrl + F4 → cerrar escritorio virtual actual
+
+C1-T39-013 · ¿Qué opción corresponde a esta descripción?
+mostrar u ocultar el escritorio
+A) Alt + F4
+B) Ctrl + Mayús + Esc
+C) Windows + D
+D) Windows + Mayús + S
+Clave para después del intento · C · Windows + D → mostrar u ocultar el escritorio
+
+C1-T39-014 · Windows 11 · ¿Qué corresponde a «Windows + D»?
+A) abrir directamente el Administrador de tareas
+B) mostrar u ocultar el escritorio
+C) activar selección de área para captura de pantalla
+D) abrir Configuración
+Clave para después del intento · B · Windows + D → mostrar u ocultar el escritorio
+
+C1-T39-015 · Identifica en este orden los dos elementos.
+1. mostrar u ocultar el escritorio
+2. abrir directamente el Administrador de tareas
+A) Windows + D · Ctrl + Mayús + Esc
+B) Ctrl + Mayús + Esc · Windows + D
+C) Windows + D · Windows + I
+D) Windows + Mayús + S · Ctrl + Mayús + Esc
+Clave para después del intento · A · Windows + D → mostrar u ocultar el escritorio · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+
+C1-T39-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• mostrar u ocultar el escritorio
+• activar selección de área para captura de pantalla
+A) Alt + F4 · Windows + Mayús + S
+B) Windows + D · Ctrl + Mayús + Esc
+C) Ctrl + Mayús + Esc · Alt + F4
+D) Windows + D · Windows + Mayús + S
+Clave para después del intento · D · Windows + D → mostrar u ocultar el escritorio · Windows + Mayús + S → activar selección de área para captura de pantalla
+
+C1-T39-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + F4 · Ctrl + Mayús + Esc · Windows + D · Windows + Mayús + S
+A) Alt + F4 → cerrar la ventana activa de una aplicación
+B) Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+C) Windows + Mayús + S → activar selección de área para captura de pantalla
+D) Windows + D → abrir Configuración
+Clave para después del intento · D · Windows + D → mostrar u ocultar el escritorio · Windows + I → abrir Configuración
+
+C1-T39-018 · Selecciona la única correspondencia correcta.
+Ctrl + Mayús + Esc · Windows + D · Windows + I · Windows + Mayús + S
+A) Ctrl + Mayús + Esc → activar selección de área para captura de pantalla
+B) Windows + Mayús + S → abrir Configuración
+C) Windows + D → mostrar u ocultar el escritorio
+D) Windows + I → abrir directamente el Administrador de tareas
+Clave para después del intento · C · Windows + D → mostrar u ocultar el escritorio · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas · Windows + Mayús + S → activar selección de área para captura de pantalla · Windows + I → abrir Configuración
+
+C1-T39-019 · ¿Qué opción corresponde a esta descripción?
+abrir la Vista de tareas
+A) Windows + R
+B) Windows + Tab
+C) Windows + A
+D) Windows + Ctrl + D
+Clave para después del intento · B · Windows + Tab → abrir la Vista de tareas
+
+C1-T39-020 · Windows 11 · ¿Qué corresponde a «Windows + Tab»?
+A) abrir la Vista de tareas
+B) abrir ajustes rápidos
+C) crear escritorio virtual
+D) bloquear el equipo
+Clave para después del intento · A · Windows + Tab → abrir la Vista de tareas
+
+C1-T39-021 · Identifica en este orden los dos elementos.
+1. abrir la Vista de tareas
+2. abrir ajustes rápidos
+A) Windows + Tab · Windows + A
+B) Windows + A · Windows + Tab
+C) Windows + Tab · Windows + L
+D) Windows + Ctrl + D · Windows + A
+Clave para después del intento · A · Windows + Tab → abrir la Vista de tareas · Windows + A → abrir ajustes rápidos
+
+C1-T39-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• abrir la Vista de tareas
+• crear escritorio virtual
+A) Windows + R · Windows + Ctrl + D
+B) Windows + Tab · Windows + A
+C) Windows + A · Windows + R
+D) Windows + Tab · Windows + Ctrl + D
+Clave para después del intento · D · Windows + Tab → abrir la Vista de tareas · Windows + Ctrl + D → crear escritorio virtual
+
+C1-T39-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Windows + A · Windows + Ctrl + D · Windows + R · Windows + Tab
+A) Windows + R → abrir el cuadro Ejecutar
+B) Windows + A → abrir ajustes rápidos
+C) Windows + Tab → bloquear el equipo
+D) Windows + Ctrl + D → crear escritorio virtual
+Clave para después del intento · C · Windows + Tab → abrir la Vista de tareas · Windows + L → bloquear el equipo
+
+C1-T39-024 · Selecciona la única correspondencia correcta.
+Windows + A · Windows + Ctrl + D · Windows + L · Windows + Tab
+A) Windows + A → crear escritorio virtual
+B) Windows + Tab → abrir la Vista de tareas
+C) Windows + Ctrl + D → bloquear el equipo
+D) Windows + L → abrir ajustes rápidos
+Clave para después del intento · B · Windows + Tab → abrir la Vista de tareas · Windows + A → abrir ajustes rápidos · Windows + Ctrl + D → crear escritorio virtual · Windows + L → bloquear el equipo
+
+C1-T39-025 · ¿Qué opción corresponde a esta descripción?
+cambiar entre ventanas abiertas
+A) Windows + V
+B) Alt + Tab
+C) Windows + N
+D) Windows + Ctrl + F4
+Clave para después del intento · B · Alt + Tab → cambiar entre ventanas abiertas
+
+C1-T39-026 · Windows 11 · ¿Qué corresponde a «Alt + Tab»?
+A) cambiar entre ventanas abiertas
+B) mostrar notificaciones y calendario
+C) cerrar escritorio virtual actual
+D) mostrar u ocultar el escritorio
+Clave para después del intento · A · Alt + Tab → cambiar entre ventanas abiertas
+
+C1-T39-027 · Identifica en este orden los dos elementos.
+1. cambiar entre ventanas abiertas
+2. mostrar notificaciones y calendario
+A) Windows + N · Alt + Tab
+B) Alt + Tab · Windows + D
+C) Windows + Ctrl + F4 · Windows + N
+D) Alt + Tab · Windows + N
+Clave para después del intento · D · Alt + Tab → cambiar entre ventanas abiertas · Windows + N → mostrar notificaciones y calendario
+
+C1-T39-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cambiar entre ventanas abiertas
+• cerrar escritorio virtual actual
+A) Windows + V · Windows + Ctrl + F4
+B) Alt + Tab · Windows + N
+C) Alt + Tab · Windows + Ctrl + F4
+D) Windows + N · Windows + V
+Clave para después del intento · C · Alt + Tab → cambiar entre ventanas abiertas · Windows + Ctrl + F4 → cerrar escritorio virtual actual
+
+C1-T39-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Tab · Windows + Ctrl + F4 · Windows + N · Windows + V
+A) Windows + V → mostrar historial del portapapeles si está habilitado
+B) Windows + N → mostrar notificaciones y calendario
+C) Alt + Tab → mostrar u ocultar el escritorio
+D) Windows + Ctrl + F4 → cerrar escritorio virtual actual
+Clave para después del intento · C · Alt + Tab → cambiar entre ventanas abiertas · Windows + D → mostrar u ocultar el escritorio
+
+C1-T39-030 · Selecciona la única correspondencia correcta.
+Alt + Tab · Windows + Ctrl + F4 · Windows + D · Windows + N
+A) Windows + N → cerrar escritorio virtual actual
+B) Alt + Tab → cambiar entre ventanas abiertas
+C) Windows + Ctrl + F4 → mostrar u ocultar el escritorio
+D) Windows + D → mostrar notificaciones y calendario
+Clave para después del intento · B · Alt + Tab → cambiar entre ventanas abiertas · Windows + N → mostrar notificaciones y calendario · Windows + Ctrl + F4 → cerrar escritorio virtual actual · Windows + D → mostrar u ocultar el escritorio
+
+C1-T39-031 · ¿Qué opción corresponde a esta descripción?
+cerrar la ventana activa de una aplicación
+A) Alt + F4
+B) Ctrl + Mayús + Esc
+C) Windows + Z
+D) Windows + I
+Clave para después del intento · A · Alt + F4 → cerrar la ventana activa de una aplicación
+
+C1-T39-032 · Windows 11 · ¿Qué corresponde a «Alt + F4»?
+A) mostrar diseños de acoplamiento en una ventana compatible
+B) abrir Configuración
+C) abrir la Vista de tareas
+D) cerrar la ventana activa de una aplicación
+Clave para después del intento · D · Alt + F4 → cerrar la ventana activa de una aplicación
+
+C1-T39-033 · Identifica en este orden los dos elementos.
+1. cerrar la ventana activa de una aplicación
+2. mostrar diseños de acoplamiento en una ventana compatible
+A) Windows + Z · Alt + F4
+B) Alt + F4 · Windows + Tab
+C) Windows + I · Windows + Z
+D) Alt + F4 · Windows + Z
+Clave para después del intento · D · Alt + F4 → cerrar la ventana activa de una aplicación · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+
+C1-T39-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cerrar la ventana activa de una aplicación
+• abrir Configuración
+A) Ctrl + Mayús + Esc · Windows + I
+B) Alt + F4 · Windows + Z
+C) Alt + F4 · Windows + I
+D) Windows + Z · Ctrl + Mayús + Esc
+Clave para después del intento · C · Alt + F4 → cerrar la ventana activa de una aplicación · Windows + I → abrir Configuración
+
+C1-T39-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + F4 · Ctrl + Mayús + Esc · Windows + I · Windows + Z
+A) Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+B) Alt + F4 → abrir la Vista de tareas
+C) Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+D) Windows + I → abrir Configuración
+Clave para después del intento · B · Alt + F4 → cerrar la ventana activa de una aplicación · Windows + Tab → abrir la Vista de tareas
+
+C1-T39-036 · Selecciona la única correspondencia correcta.
+Alt + F4 · Windows + I · Windows + Tab · Windows + Z
+A) Alt + F4 → cerrar la ventana activa de una aplicación
+B) Windows + Z → abrir Configuración
+C) Windows + I → abrir la Vista de tareas
+D) Windows + Tab → mostrar diseños de acoplamiento en una ventana compatible
+Clave para después del intento · A · Alt + F4 → cerrar la ventana activa de una aplicación · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible · Windows + I → abrir Configuración · Windows + Tab → abrir la Vista de tareas
+
+C1-T39-037 · ¿Qué opción corresponde a esta descripción?
+abrir el cuadro Ejecutar
+A) Windows + R
+B) Windows + A
+C) Windows + P
+D) Windows + L
+Clave para después del intento · A · Windows + R → abrir el cuadro Ejecutar
+
+C1-T39-038 · Windows 11 · ¿Qué corresponde a «Windows + R»?
+A) elegir modo de proyección en pantallas
+B) bloquear el equipo
+C) cambiar entre ventanas abiertas
+D) abrir el cuadro Ejecutar
+Clave para después del intento · D · Windows + R → abrir el cuadro Ejecutar
+
+C1-T39-039 · Identifica en este orden los dos elementos.
+1. abrir el cuadro Ejecutar
+2. elegir modo de proyección en pantallas
+A) Windows + P · Windows + R
+B) Windows + R · Alt + Tab
+C) Windows + R · Windows + P
+D) Windows + L · Windows + P
+Clave para después del intento · C · Windows + R → abrir el cuadro Ejecutar · Windows + P → elegir modo de proyección en pantallas
+
+C1-T39-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• abrir el cuadro Ejecutar
+• bloquear el equipo
+A) Windows + A · Windows + L
+B) Windows + R · Windows + L
+C) Windows + R · Windows + P
+D) Windows + P · Windows + A
+Clave para después del intento · B · Windows + R → abrir el cuadro Ejecutar · Windows + L → bloquear el equipo
+
+C1-T39-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Windows + A · Windows + L · Windows + P · Windows + R
+A) Windows + A → abrir ajustes rápidos
+B) Windows + R → cambiar entre ventanas abiertas
+C) Windows + P → elegir modo de proyección en pantallas
+D) Windows + L → bloquear el equipo
+Clave para después del intento · B · Windows + R → abrir el cuadro Ejecutar · Alt + Tab → cambiar entre ventanas abiertas
+
+C1-T39-042 · Selecciona la única correspondencia correcta.
+Alt + Tab · Windows + L · Windows + P · Windows + R
+A) Windows + R → abrir el cuadro Ejecutar
+B) Windows + P → bloquear el equipo
+C) Windows + L → cambiar entre ventanas abiertas
+D) Alt + Tab → elegir modo de proyección en pantallas
+Clave para después del intento · A · Windows + R → abrir el cuadro Ejecutar · Windows + P → elegir modo de proyección en pantallas · Windows + L → bloquear el equipo · Alt + Tab → cambiar entre ventanas abiertas
+
+C1-T39-043 · ¿Qué opción corresponde a esta descripción?
+mostrar historial del portapapeles si está habilitado
+A) Windows + N
+B) Windows + Mayús + S
+C) Windows + D
+D) Windows + V
+Clave para después del intento · D · Windows + V → mostrar historial del portapapeles si está habilitado
+
+C1-T39-044 · Windows 11 · ¿Qué corresponde a «Windows + V»?
+A) activar selección de área para captura de pantalla
+B) mostrar u ocultar el escritorio
+C) mostrar historial del portapapeles si está habilitado
+D) cerrar la ventana activa de una aplicación
+Clave para después del intento · C · Windows + V → mostrar historial del portapapeles si está habilitado
+
+C1-T39-045 · Identifica en este orden los dos elementos.
+1. mostrar historial del portapapeles si está habilitado
+2. activar selección de área para captura de pantalla
+A) Windows + Mayús + S · Windows + V
+B) Windows + V · Alt + F4
+C) Windows + V · Windows + Mayús + S
+D) Windows + D · Windows + Mayús + S
+Clave para después del intento · C · Windows + V → mostrar historial del portapapeles si está habilitado · Windows + Mayús + S → activar selección de área para captura de pantalla
+
+C1-T39-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• mostrar historial del portapapeles si está habilitado
+• mostrar u ocultar el escritorio
+A) Windows + N · Windows + D
+B) Windows + V · Windows + D
+C) Windows + V · Windows + Mayús + S
+D) Windows + Mayús + S · Windows + N
+Clave para después del intento · B · Windows + V → mostrar historial del portapapeles si está habilitado · Windows + D → mostrar u ocultar el escritorio
+
+C1-T39-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Windows + D · Windows + Mayús + S · Windows + N · Windows + V
+A) Windows + V → cerrar la ventana activa de una aplicación
+B) Windows + N → mostrar notificaciones y calendario
+C) Windows + Mayús + S → activar selección de área para captura de pantalla
+D) Windows + D → mostrar u ocultar el escritorio
+Clave para después del intento · A · Windows + V → mostrar historial del portapapeles si está habilitado · Alt + F4 → cerrar la ventana activa de una aplicación
+
+C1-T39-048 · Selecciona la única correspondencia correcta.
+Alt + F4 · Windows + D · Windows + Mayús + S · Windows + V
+A) Windows + Mayús + S → mostrar u ocultar el escritorio
+B) Windows + D → cerrar la ventana activa de una aplicación
+C) Alt + F4 → activar selección de área para captura de pantalla
+D) Windows + V → mostrar historial del portapapeles si está habilitado
+Clave para después del intento · D · Windows + V → mostrar historial del portapapeles si está habilitado · Windows + Mayús + S → activar selección de área para captura de pantalla · Windows + D → mostrar u ocultar el escritorio · Alt + F4 → cerrar la ventana activa de una aplicación
+
+C1-T39-049 · ¿Qué opción corresponde a esta descripción?
+abrir directamente el Administrador de tareas
+A) Windows + Z
+B) Windows + Ctrl + D
+C) Windows + Tab
+D) Ctrl + Mayús + Esc
+Clave para después del intento · D · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+
+C1-T39-050 · Windows 11 · ¿Qué corresponde a «Ctrl + Mayús + Esc»?
+A) crear escritorio virtual
+B) abrir la Vista de tareas
+C) abrir directamente el Administrador de tareas
+D) abrir el cuadro Ejecutar
+Clave para después del intento · C · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+
+C1-T39-051 · Identifica en este orden los dos elementos.
+1. abrir directamente el Administrador de tareas
+2. crear escritorio virtual
+A) Windows + Ctrl + D · Ctrl + Mayús + Esc
+B) Ctrl + Mayús + Esc · Windows + Ctrl + D
+C) Ctrl + Mayús + Esc · Windows + R
+D) Windows + Tab · Windows + Ctrl + D
+Clave para después del intento · B · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas · Windows + Ctrl + D → crear escritorio virtual
+
+C1-T39-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• abrir directamente el Administrador de tareas
+• abrir la Vista de tareas
+A) Ctrl + Mayús + Esc · Windows + Tab
+B) Windows + Z · Windows + Tab
+C) Ctrl + Mayús + Esc · Windows + Ctrl + D
+D) Windows + Ctrl + D · Windows + Z
+Clave para después del intento · A · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas · Windows + Tab → abrir la Vista de tareas
+
+C1-T39-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ctrl + Mayús + Esc · Windows + Ctrl + D · Windows + Tab · Windows + Z
+A) Ctrl + Mayús + Esc → abrir el cuadro Ejecutar
+B) Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+C) Windows + Ctrl + D → crear escritorio virtual
+D) Windows + Tab → abrir la Vista de tareas
+Clave para después del intento · A · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas · Windows + R → abrir el cuadro Ejecutar
+
+C1-T39-054 · Selecciona la única correspondencia correcta.
+Ctrl + Mayús + Esc · Windows + Ctrl + D · Windows + R · Windows + Tab
+A) Windows + Ctrl + D → abrir la Vista de tareas
+B) Windows + Tab → abrir el cuadro Ejecutar
+C) Windows + R → crear escritorio virtual
+D) Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+Clave para después del intento · D · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas · Windows + Ctrl + D → crear escritorio virtual · Windows + Tab → abrir la Vista de tareas · Windows + R → abrir el cuadro Ejecutar
+
+C1-T39-055 · ¿Qué opción corresponde a esta descripción?
+abrir ajustes rápidos
+A) Windows + P
+B) Windows + Ctrl + F4
+C) Windows + A
+D) Alt + Tab
+Clave para después del intento · C · Windows + A → abrir ajustes rápidos
+
+C1-T39-056 · Windows 11 · ¿Qué corresponde a «Windows + A»?
+A) cerrar escritorio virtual actual
+B) abrir ajustes rápidos
+C) cambiar entre ventanas abiertas
+D) mostrar historial del portapapeles si está habilitado
+Clave para después del intento · B · Windows + A → abrir ajustes rápidos
+
+C1-T39-057 · Identifica en este orden los dos elementos.
+1. abrir ajustes rápidos
+2. cerrar escritorio virtual actual
+A) Windows + Ctrl + F4 · Windows + A
+B) Windows + A · Windows + Ctrl + F4
+C) Windows + A · Windows + V
+D) Alt + Tab · Windows + Ctrl + F4
+Clave para después del intento · B · Windows + A → abrir ajustes rápidos · Windows + Ctrl + F4 → cerrar escritorio virtual actual
+
+C1-T39-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• abrir ajustes rápidos
+• cambiar entre ventanas abiertas
+A) Windows + A · Alt + Tab
+B) Windows + P · Alt + Tab
+C) Windows + A · Windows + Ctrl + F4
+D) Windows + Ctrl + F4 · Windows + P
+Clave para después del intento · A · Windows + A → abrir ajustes rápidos · Alt + Tab → cambiar entre ventanas abiertas
+
+C1-T39-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Tab · Windows + A · Windows + Ctrl + F4 · Windows + P
+A) Windows + P → elegir modo de proyección en pantallas
+B) Windows + Ctrl + F4 → cerrar escritorio virtual actual
+C) Alt + Tab → cambiar entre ventanas abiertas
+D) Windows + A → mostrar historial del portapapeles si está habilitado
+Clave para después del intento · D · Windows + A → abrir ajustes rápidos · Windows + V → mostrar historial del portapapeles si está habilitado
+
+C1-T39-060 · Selecciona la única correspondencia correcta.
+Alt + Tab · Windows + A · Windows + Ctrl + F4 · Windows + V
+A) Windows + Ctrl + F4 → cambiar entre ventanas abiertas
+B) Alt + Tab → mostrar historial del portapapeles si está habilitado
+C) Windows + A → abrir ajustes rápidos
+D) Windows + V → cerrar escritorio virtual actual
+Clave para después del intento · C · Windows + A → abrir ajustes rápidos · Windows + Ctrl + F4 → cerrar escritorio virtual actual · Alt + Tab → cambiar entre ventanas abiertas · Windows + V → mostrar historial del portapapeles si está habilitado
+
+C1-T39-061 · ¿Qué opción corresponde a esta descripción?
+mostrar notificaciones y calendario
+A) Windows + Mayús + S
+B) Windows + I
+C) Windows + N
+D) Alt + F4
+Clave para después del intento · C · Windows + N → mostrar notificaciones y calendario
+
+C1-T39-062 · Windows 11 · ¿Qué corresponde a «Windows + N»?
+A) abrir Configuración
+B) mostrar notificaciones y calendario
+C) cerrar la ventana activa de una aplicación
+D) abrir directamente el Administrador de tareas
+Clave para después del intento · B · Windows + N → mostrar notificaciones y calendario
+
+C1-T39-063 · Identifica en este orden los dos elementos.
+1. mostrar notificaciones y calendario
+2. abrir Configuración
+A) Windows + N · Windows + I
+B) Windows + I · Windows + N
+C) Windows + N · Ctrl + Mayús + Esc
+D) Alt + F4 · Windows + I
+Clave para después del intento · A · Windows + N → mostrar notificaciones y calendario · Windows + I → abrir Configuración
+
+C1-T39-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• mostrar notificaciones y calendario
+• cerrar la ventana activa de una aplicación
+A) Windows + Mayús + S · Alt + F4
+B) Windows + N · Windows + I
+C) Windows + I · Windows + Mayús + S
+D) Windows + N · Alt + F4
+Clave para después del intento · D · Windows + N → mostrar notificaciones y calendario · Alt + F4 → cerrar la ventana activa de una aplicación
+
+C1-T39-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + F4 · Windows + I · Windows + Mayús + S · Windows + N
+A) Windows + Mayús + S → activar selección de área para captura de pantalla
+B) Windows + I → abrir Configuración
+C) Alt + F4 → cerrar la ventana activa de una aplicación
+D) Windows + N → abrir directamente el Administrador de tareas
+Clave para después del intento · D · Windows + N → mostrar notificaciones y calendario · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+
+C1-T39-066 · Selecciona la única correspondencia correcta.
+Alt + F4 · Ctrl + Mayús + Esc · Windows + I · Windows + N
+A) Windows + I → cerrar la ventana activa de una aplicación
+B) Alt + F4 → abrir directamente el Administrador de tareas
+C) Windows + N → mostrar notificaciones y calendario
+D) Ctrl + Mayús + Esc → abrir Configuración
+Clave para después del intento · C · Windows + N → mostrar notificaciones y calendario · Windows + I → abrir Configuración · Alt + F4 → cerrar la ventana activa de una aplicación · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+
+C1-T39-067 · ¿Qué opción corresponde a esta descripción?
+mostrar diseños de acoplamiento en una ventana compatible
+A) Windows + Ctrl + D
+B) Windows + Z
+C) Windows + L
+D) Windows + R
+Clave para después del intento · B · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+
+C1-T39-068 · Windows 11 · ¿Qué corresponde a «Windows + Z»?
+A) mostrar diseños de acoplamiento en una ventana compatible
+B) bloquear el equipo
+C) abrir el cuadro Ejecutar
+D) abrir ajustes rápidos
+Clave para después del intento · A · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+
+C1-T39-069 · Identifica en este orden los dos elementos.
+1. mostrar diseños de acoplamiento en una ventana compatible
+2. bloquear el equipo
+A) Windows + Z · Windows + L
+B) Windows + L · Windows + Z
+C) Windows + Z · Windows + A
+D) Windows + R · Windows + L
+Clave para después del intento · A · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible · Windows + L → bloquear el equipo
+
+C1-T39-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• mostrar diseños de acoplamiento en una ventana compatible
+• abrir el cuadro Ejecutar
+A) Windows + Ctrl + D · Windows + R
+B) Windows + Z · Windows + L
+C) Windows + L · Windows + Ctrl + D
+D) Windows + Z · Windows + R
+Clave para después del intento · D · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible · Windows + R → abrir el cuadro Ejecutar
+
+C1-T39-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Windows + Ctrl + D · Windows + L · Windows + R · Windows + Z
+A) Windows + Ctrl + D → crear escritorio virtual
+B) Windows + L → bloquear el equipo
+C) Windows + Z → abrir ajustes rápidos
+D) Windows + R → abrir el cuadro Ejecutar
+Clave para después del intento · C · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible · Windows + A → abrir ajustes rápidos
+
+C1-T39-072 · Selecciona la única correspondencia correcta.
+Windows + A · Windows + L · Windows + R · Windows + Z
+A) Windows + L → abrir el cuadro Ejecutar
+B) Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+C) Windows + R → abrir ajustes rápidos
+D) Windows + A → bloquear el equipo
+Clave para después del intento · B · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible · Windows + L → bloquear el equipo · Windows + R → abrir el cuadro Ejecutar · Windows + A → abrir ajustes rápidos
+
+C1-T39-073 · ¿Qué opción corresponde a esta descripción?
+elegir modo de proyección en pantallas
+A) Windows + Ctrl + F4
+B) Windows + P
+C) Windows + D
+D) Windows + V
+Clave para después del intento · B · Windows + P → elegir modo de proyección en pantallas
+
+C1-T39-074 · Windows 11 · ¿Qué corresponde a «Windows + P»?
+A) elegir modo de proyección en pantallas
+B) mostrar u ocultar el escritorio
+C) mostrar historial del portapapeles si está habilitado
+D) mostrar notificaciones y calendario
+Clave para después del intento · A · Windows + P → elegir modo de proyección en pantallas
+
+C1-T39-075 · Identifica en este orden los dos elementos.
+1. elegir modo de proyección en pantallas
+2. mostrar u ocultar el escritorio
+A) Windows + D · Windows + P
+B) Windows + P · Windows + N
+C) Windows + V · Windows + D
+D) Windows + P · Windows + D
+Clave para después del intento · D · Windows + P → elegir modo de proyección en pantallas · Windows + D → mostrar u ocultar el escritorio
+
+C1-T39-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• elegir modo de proyección en pantallas
+• mostrar historial del portapapeles si está habilitado
+A) Windows + Ctrl + F4 · Windows + V
+B) Windows + P · Windows + D
+C) Windows + P · Windows + V
+D) Windows + D · Windows + Ctrl + F4
+Clave para después del intento · C · Windows + P → elegir modo de proyección en pantallas · Windows + V → mostrar historial del portapapeles si está habilitado
+
+C1-T39-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Windows + Ctrl + F4 · Windows + D · Windows + P · Windows + V
+A) Windows + Ctrl + F4 → cerrar escritorio virtual actual
+B) Windows + D → mostrar u ocultar el escritorio
+C) Windows + P → mostrar notificaciones y calendario
+D) Windows + V → mostrar historial del portapapeles si está habilitado
+Clave para después del intento · C · Windows + P → elegir modo de proyección en pantallas · Windows + N → mostrar notificaciones y calendario
+
+C1-T39-078 · Selecciona la única correspondencia correcta.
+Windows + D · Windows + N · Windows + P · Windows + V
+A) Windows + D → mostrar historial del portapapeles si está habilitado
+B) Windows + P → elegir modo de proyección en pantallas
+C) Windows + V → mostrar notificaciones y calendario
+D) Windows + N → mostrar u ocultar el escritorio
+Clave para después del intento · B · Windows + P → elegir modo de proyección en pantallas · Windows + D → mostrar u ocultar el escritorio · Windows + V → mostrar historial del portapapeles si está habilitado · Windows + N → mostrar notificaciones y calendario
+
+C1-T39-079 · ¿Qué opción corresponde a esta descripción?
+activar selección de área para captura de pantalla
+A) Windows + Mayús + S
+B) Windows + I
+C) Windows + Tab
+D) Ctrl + Mayús + Esc
+Clave para después del intento · A · Windows + Mayús + S → activar selección de área para captura de pantalla
+
+C1-T39-080 · Windows 11 · ¿Qué corresponde a «Windows + Mayús + S»?
+A) abrir la Vista de tareas
+B) abrir directamente el Administrador de tareas
+C) mostrar diseños de acoplamiento en una ventana compatible
+D) activar selección de área para captura de pantalla
+Clave para después del intento · D · Windows + Mayús + S → activar selección de área para captura de pantalla
+
+C1-T39-081 · Identifica en este orden los dos elementos.
+1. activar selección de área para captura de pantalla
+2. abrir la Vista de tareas
+A) Windows + Tab · Windows + Mayús + S
+B) Windows + Mayús + S · Windows + Z
+C) Ctrl + Mayús + Esc · Windows + Tab
+D) Windows + Mayús + S · Windows + Tab
+Clave para después del intento · D · Windows + Mayús + S → activar selección de área para captura de pantalla · Windows + Tab → abrir la Vista de tareas
+
+C1-T39-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• activar selección de área para captura de pantalla
+• abrir directamente el Administrador de tareas
+A) Windows + I · Ctrl + Mayús + Esc
+B) Windows + Mayús + S · Windows + Tab
+C) Windows + Mayús + S · Ctrl + Mayús + Esc
+D) Windows + Tab · Windows + I
+Clave para después del intento · C · Windows + Mayús + S → activar selección de área para captura de pantalla · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+
+C1-T39-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ctrl + Mayús + Esc · Windows + I · Windows + Mayús + S · Windows + Tab
+A) Windows + I → abrir Configuración
+B) Windows + Mayús + S → mostrar diseños de acoplamiento en una ventana compatible
+C) Windows + Tab → abrir la Vista de tareas
+D) Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas
+Clave para después del intento · B · Windows + Mayús + S → activar selección de área para captura de pantalla · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+
+C1-T39-084 · Selecciona la única correspondencia correcta.
+Ctrl + Mayús + Esc · Windows + Mayús + S · Windows + Tab · Windows + Z
+A) Windows + Mayús + S → activar selección de área para captura de pantalla
+B) Windows + Tab → abrir directamente el Administrador de tareas
+C) Ctrl + Mayús + Esc → mostrar diseños de acoplamiento en una ventana compatible
+D) Windows + Z → abrir la Vista de tareas
+Clave para después del intento · A · Windows + Mayús + S → activar selección de área para captura de pantalla · Windows + Tab → abrir la Vista de tareas · Ctrl + Mayús + Esc → abrir directamente el Administrador de tareas · Windows + Z → mostrar diseños de acoplamiento en una ventana compatible
+
+C1-T39-085 · ¿Qué opción corresponde a esta descripción?
+crear escritorio virtual
+A) Windows + Ctrl + D
+B) Windows + L
+C) Alt + Tab
+D) Windows + A
+Clave para después del intento · A · Windows + Ctrl + D → crear escritorio virtual
+
+C1-T39-086 · Windows 11 · ¿Qué corresponde a «Windows + Ctrl + D»?
+A) cambiar entre ventanas abiertas
+B) abrir ajustes rápidos
+C) elegir modo de proyección en pantallas
+D) crear escritorio virtual
+Clave para después del intento · D · Windows + Ctrl + D → crear escritorio virtual
+
+C1-T39-087 · Identifica en este orden los dos elementos.
+1. crear escritorio virtual
+2. cambiar entre ventanas abiertas
+A) Alt + Tab · Windows + Ctrl + D
+B) Windows + Ctrl + D · Windows + P
+C) Windows + Ctrl + D · Alt + Tab
+D) Windows + A · Alt + Tab
+Clave para después del intento · C · Windows + Ctrl + D → crear escritorio virtual · Alt + Tab → cambiar entre ventanas abiertas
+
+C1-T39-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• crear escritorio virtual
+• abrir ajustes rápidos
+A) Windows + L · Windows + A
+B) Windows + Ctrl + D · Windows + A
+C) Windows + Ctrl + D · Alt + Tab
+D) Alt + Tab · Windows + L
+Clave para después del intento · B · Windows + Ctrl + D → crear escritorio virtual · Windows + A → abrir ajustes rápidos
+
+C1-T39-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + Tab · Windows + A · Windows + Ctrl + D · Windows + L
+A) Windows + L → bloquear el equipo
+B) Windows + Ctrl + D → elegir modo de proyección en pantallas
+C) Alt + Tab → cambiar entre ventanas abiertas
+D) Windows + A → abrir ajustes rápidos
+Clave para después del intento · B · Windows + Ctrl + D → crear escritorio virtual · Windows + P → elegir modo de proyección en pantallas
+
+C1-T39-090 · Selecciona la única correspondencia correcta.
+Alt + Tab · Windows + A · Windows + Ctrl + D · Windows + P
+A) Windows + Ctrl + D → crear escritorio virtual
+B) Alt + Tab → abrir ajustes rápidos
+C) Windows + A → elegir modo de proyección en pantallas
+D) Windows + P → cambiar entre ventanas abiertas
+Clave para después del intento · A · Windows + Ctrl + D → crear escritorio virtual · Alt + Tab → cambiar entre ventanas abiertas · Windows + A → abrir ajustes rápidos · Windows + P → elegir modo de proyección en pantallas
+
+C1-T39-091 · ¿Qué opción corresponde a esta descripción?
+cerrar escritorio virtual actual
+A) Windows + D
+B) Alt + F4
+C) Windows + N
+D) Windows + Ctrl + F4
+Clave para después del intento · D · Windows + Ctrl + F4 → cerrar escritorio virtual actual
+
+C1-T39-092 · Windows 11 · ¿Qué corresponde a «Windows + Ctrl + F4»?
+A) cerrar la ventana activa de una aplicación
+B) mostrar notificaciones y calendario
+C) cerrar escritorio virtual actual
+D) activar selección de área para captura de pantalla
+Clave para después del intento · C · Windows + Ctrl + F4 → cerrar escritorio virtual actual
+
+C1-T39-093 · Identifica en este orden los dos elementos.
+1. cerrar escritorio virtual actual
+2. cerrar la ventana activa de una aplicación
+A) Alt + F4 · Windows + Ctrl + F4
+B) Windows + Ctrl + F4 · Windows + Mayús + S
+C) Windows + Ctrl + F4 · Alt + F4
+D) Windows + N · Alt + F4
+Clave para después del intento · C · Windows + Ctrl + F4 → cerrar escritorio virtual actual · Alt + F4 → cerrar la ventana activa de una aplicación
+
+C1-T39-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cerrar escritorio virtual actual
+• mostrar notificaciones y calendario
+A) Windows + D · Windows + N
+B) Windows + Ctrl + F4 · Windows + N
+C) Windows + Ctrl + F4 · Alt + F4
+D) Alt + F4 · Windows + D
+Clave para después del intento · B · Windows + Ctrl + F4 → cerrar escritorio virtual actual · Windows + N → mostrar notificaciones y calendario
+
+C1-T39-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alt + F4 · Windows + Ctrl + F4 · Windows + D · Windows + N
+A) Windows + Ctrl + F4 → activar selección de área para captura de pantalla
+B) Windows + D → mostrar u ocultar el escritorio
+C) Alt + F4 → cerrar la ventana activa de una aplicación
+D) Windows + N → mostrar notificaciones y calendario
+Clave para después del intento · A · Windows + Ctrl + F4 → cerrar escritorio virtual actual · Windows + Mayús + S → activar selección de área para captura de pantalla
+
+C1-T39-096 · Selecciona la única correspondencia correcta.
+Alt + F4 · Windows + Ctrl + F4 · Windows + Mayús + S · Windows + N
+A) Alt + F4 → mostrar notificaciones y calendario
+B) Windows + N → activar selección de área para captura de pantalla
+C) Windows + Mayús + S → cerrar la ventana activa de una aplicación
+D) Windows + Ctrl + F4 → cerrar escritorio virtual actual
+Clave para después del intento · D · Windows + Ctrl + F4 → cerrar escritorio virtual actual · Alt + F4 → cerrar la ventana activa de una aplicación · Windows + N → mostrar notificaciones y calendario · Windows + Mayús + S → activar selección de área para captura de pantalla
+
+C1-T39-097 · Ordena los conceptos según estas tres pistas.
+1. cambiar entre ventanas abiertas
+2. elegir modo de proyección en pantallas
+3. abrir Configuración
+A) Windows + I · Windows + P · Alt + Tab
+B) Alt + Tab · Windows + I · Windows + P
+C) Alt + Tab · Ctrl + Mayús + Esc · Windows + I
+D) Alt + Tab · Windows + P · Windows + I
+Clave para después del intento · D · Alt + Tab → cambiar entre ventanas abiertas · Windows + P → elegir modo de proyección en pantallas · Windows + I → abrir Configuración
+
+C1-T39-098 · Ordena los conceptos según estas tres pistas.
+1. cerrar la ventana activa de una aplicación
+2. activar selección de área para captura de pantalla
+3. bloquear el equipo
+A) Windows + L · Windows + Mayús + S · Alt + F4
+B) Alt + F4 · Windows + L · Windows + Mayús + S
+C) Alt + F4 · Windows + Mayús + S · Windows + L
+D) Alt + F4 · Windows + A · Windows + L
+Clave para después del intento · C · Alt + F4 → cerrar la ventana activa de una aplicación · Windows + Mayús + S → activar selección de área para captura de pantalla · Windows + L → bloquear el equipo
+
+C1-T39-099 · Ordena los conceptos según estas tres pistas.
+1. abrir el cuadro Ejecutar
+2. crear escritorio virtual
+3. mostrar u ocultar el escritorio
+A) Windows + D · Windows + Ctrl + D · Windows + R
+B) Windows + R · Windows + Ctrl + D · Windows + D
+C) Windows + R · Windows + D · Windows + Ctrl + D
+D) Windows + R · Windows + N · Windows + D
+Clave para después del intento · B · Windows + R → abrir el cuadro Ejecutar · Windows + Ctrl + D → crear escritorio virtual · Windows + D → mostrar u ocultar el escritorio
+
+C1-T39-100 · Ordena los conceptos según estas tres pistas.
+1. mostrar historial del portapapeles si está habilitado
+2. cerrar escritorio virtual actual
+3. abrir la Vista de tareas
+A) Windows + V · Windows + Ctrl + F4 · Windows + Tab
+B) Windows + Tab · Windows + Ctrl + F4 · Windows + V
+C) Windows + V · Windows + Tab · Windows + Ctrl + F4
+D) Windows + V · Windows + Z · Windows + Tab
+Clave para después del intento · A · Windows + V → mostrar historial del portapapeles si está habilitado · Windows + Ctrl + F4 → cerrar escritorio virtual actual · Windows + Tab → abrir la Vista de tareas
+
+Fuentes del tema
+
+Microsoft · windows https://support.microsoft.com/es-es/windows

@@ -1,0 +1,892 @@
+Tema 13 · Registro y archivo
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Ley 39/2015 · arts. 16, 17, 26, 27 y 70. RD 1708/2011
+
+Registro de entrada:deja constancia de la recepción de un escrito
+
+Registro de salida:anota la remisión de una comunicación oficial a otro órgano o particular
+
+Asiento registral:anotación individual numerada de un documento
+
+Recibo de presentación:acreditación entregada al presentador con fecha, hora y número
+
+Digitalización:conversión de papel a imagen electrónica codificada
+
+Copia auténtica:reproducción con identidad de órgano y contenido garantizados conforme a ley
+
+Expediente administrativo:conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+
+Índice electrónico:relación de documentos que garantiza integridad al remitir un expediente
+
+Metadatos:información estructurada que describe un documento
+
+Archivo de oficina:conserva documentación en tramitación o uso frecuente por la unidad productora
+
+Archivo central:recibe transferencias de archivos de gestión del departamento
+
+Archivo intermedio:recibe documentación de archivos centrales para su valoración antes del destino final
+
+Archivo histórico:conservación permanente por valor histórico
+
+Orden alfabético:clasificación secuencial por letras del apellido
+
+Orden cronológico:secuencia basada en fechas
+
+Orden numérico:secuencia según el número de referencia
+
+Práctica oral
+
+C1-T13-001 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+deja constancia de la recepción de un escrito
+A) Registro de salida
+B) Registro de entrada
+C) Expediente administrativo
+D) Archivo intermedio
+Clave para después del intento · B · Registro de entrada → deja constancia de la recepción de un escrito
+
+C1-T13-002 · Registro y archivo · ¿Qué corresponde a «Registro de entrada»?
+A) deja constancia de la recepción de un escrito
+B) conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+C) recibe documentación de archivos centrales para su valoración antes del destino final
+D) secuencia basada en fechas
+Clave para después del intento · A · Registro de entrada → deja constancia de la recepción de un escrito
+
+C1-T13-003 · Registro y archivo · Identifica en este orden los dos elementos.
+1. deja constancia de la recepción de un escrito
+2. conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+A) Expediente administrativo · Registro de entrada
+B) Registro de entrada · Orden cronológico
+C) Archivo intermedio · Expediente administrativo
+D) Registro de entrada · Expediente administrativo
+Clave para después del intento · D · Registro de entrada → deja constancia de la recepción de un escrito · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+
+C1-T13-004 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• deja constancia de la recepción de un escrito
+• recibe documentación de archivos centrales para su valoración antes del destino final
+A) Registro de salida · Archivo intermedio
+B) Registro de entrada · Expediente administrativo
+C) Registro de entrada · Archivo intermedio
+D) Expediente administrativo · Registro de salida
+Clave para después del intento · C · Registro de entrada → deja constancia de la recepción de un escrito · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+
+C1-T13-005 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo intermedio · Expediente administrativo · Registro de entrada · Registro de salida
+A) Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+B) Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+C) Registro de entrada → secuencia basada en fechas
+D) Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+Clave para después del intento · C · Registro de entrada → deja constancia de la recepción de un escrito · Orden cronológico → secuencia basada en fechas
+
+C1-T13-006 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo intermedio · Expediente administrativo · Orden cronológico · Registro de entrada
+A) Expediente administrativo → recibe documentación de archivos centrales para su valoración antes del destino final
+B) Registro de entrada → deja constancia de la recepción de un escrito
+C) Archivo intermedio → secuencia basada en fechas
+D) Orden cronológico → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+Clave para después del intento · B · Registro de entrada → deja constancia de la recepción de un escrito · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final · Orden cronológico → secuencia basada en fechas
+
+C1-T13-007 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+anota la remisión de una comunicación oficial a otro órgano o particular
+A) Registro de salida
+B) Asiento registral
+C) Índice electrónico
+D) Archivo histórico
+Clave para después del intento · A · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+
+C1-T13-008 · Registro y archivo · ¿Qué corresponde a «Registro de salida»?
+A) relación de documentos que garantiza integridad al remitir un expediente
+B) conservación permanente por valor histórico
+C) secuencia según el número de referencia
+D) anota la remisión de una comunicación oficial a otro órgano o particular
+Clave para después del intento · D · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+
+C1-T13-009 · Registro y archivo · Identifica en este orden los dos elementos.
+1. anota la remisión de una comunicación oficial a otro órgano o particular
+2. relación de documentos que garantiza integridad al remitir un expediente
+A) Índice electrónico · Registro de salida
+B) Registro de salida · Orden numérico
+C) Archivo histórico · Índice electrónico
+D) Registro de salida · Índice electrónico
+Clave para después del intento · D · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+
+C1-T13-010 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• anota la remisión de una comunicación oficial a otro órgano o particular
+• conservación permanente por valor histórico
+A) Asiento registral · Archivo histórico
+B) Registro de salida · Índice electrónico
+C) Registro de salida · Archivo histórico
+D) Índice electrónico · Asiento registral
+Clave para después del intento · C · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular · Archivo histórico → conservación permanente por valor histórico
+
+C1-T13-011 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo histórico · Asiento registral · Registro de salida · Índice electrónico
+A) Asiento registral → anotación individual numerada de un documento
+B) Registro de salida → secuencia según el número de referencia
+C) Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+D) Archivo histórico → conservación permanente por valor histórico
+Clave para después del intento · B · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular · Orden numérico → secuencia según el número de referencia
+
+C1-T13-012 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo histórico · Orden numérico · Registro de salida · Índice electrónico
+A) Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+B) Índice electrónico → conservación permanente por valor histórico
+C) Archivo histórico → secuencia según el número de referencia
+D) Orden numérico → relación de documentos que garantiza integridad al remitir un expediente
+Clave para después del intento · A · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente · Archivo histórico → conservación permanente por valor histórico · Orden numérico → secuencia según el número de referencia
+
+C1-T13-013 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+anotación individual numerada de un documento
+A) Asiento registral
+B) Recibo de presentación
+C) Metadatos
+D) Orden alfabético
+Clave para después del intento · A · Asiento registral → anotación individual numerada de un documento
+
+C1-T13-014 · Registro y archivo · ¿Qué corresponde a «Asiento registral»?
+A) información estructurada que describe un documento
+B) clasificación secuencial por letras del apellido
+C) deja constancia de la recepción de un escrito
+D) anotación individual numerada de un documento
+Clave para después del intento · D · Asiento registral → anotación individual numerada de un documento
+
+C1-T13-015 · Registro y archivo · Identifica en este orden los dos elementos.
+1. anotación individual numerada de un documento
+2. información estructurada que describe un documento
+A) Metadatos · Asiento registral
+B) Asiento registral · Registro de entrada
+C) Asiento registral · Metadatos
+D) Orden alfabético · Metadatos
+Clave para después del intento · C · Asiento registral → anotación individual numerada de un documento · Metadatos → información estructurada que describe un documento
+
+C1-T13-016 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• anotación individual numerada de un documento
+• clasificación secuencial por letras del apellido
+A) Recibo de presentación · Orden alfabético
+B) Asiento registral · Orden alfabético
+C) Asiento registral · Metadatos
+D) Metadatos · Recibo de presentación
+Clave para después del intento · B · Asiento registral → anotación individual numerada de un documento · Orden alfabético → clasificación secuencial por letras del apellido
+
+C1-T13-017 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Asiento registral · Metadatos · Orden alfabético · Recibo de presentación
+A) Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+B) Asiento registral → deja constancia de la recepción de un escrito
+C) Metadatos → información estructurada que describe un documento
+D) Orden alfabético → clasificación secuencial por letras del apellido
+Clave para después del intento · B · Asiento registral → anotación individual numerada de un documento · Registro de entrada → deja constancia de la recepción de un escrito
+
+C1-T13-018 · Registro y archivo · Selecciona la única correspondencia correcta.
+Asiento registral · Metadatos · Orden alfabético · Registro de entrada
+A) Asiento registral → anotación individual numerada de un documento
+B) Metadatos → clasificación secuencial por letras del apellido
+C) Orden alfabético → deja constancia de la recepción de un escrito
+D) Registro de entrada → información estructurada que describe un documento
+Clave para después del intento · A · Asiento registral → anotación individual numerada de un documento · Metadatos → información estructurada que describe un documento · Orden alfabético → clasificación secuencial por letras del apellido · Registro de entrada → deja constancia de la recepción de un escrito
+
+C1-T13-019 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+acreditación entregada al presentador con fecha, hora y número
+A) Digitalización
+B) Archivo de oficina
+C) Orden cronológico
+D) Recibo de presentación
+Clave para después del intento · D · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+
+C1-T13-020 · Registro y archivo · ¿Qué corresponde a «Recibo de presentación»?
+A) conserva documentación en tramitación o uso frecuente por la unidad productora
+B) secuencia basada en fechas
+C) acreditación entregada al presentador con fecha, hora y número
+D) anota la remisión de una comunicación oficial a otro órgano o particular
+Clave para después del intento · C · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+
+C1-T13-021 · Registro y archivo · Identifica en este orden los dos elementos.
+1. acreditación entregada al presentador con fecha, hora y número
+2. conserva documentación en tramitación o uso frecuente por la unidad productora
+A) Archivo de oficina · Recibo de presentación
+B) Recibo de presentación · Registro de salida
+C) Recibo de presentación · Archivo de oficina
+D) Orden cronológico · Archivo de oficina
+Clave para después del intento · C · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+
+C1-T13-022 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• acreditación entregada al presentador con fecha, hora y número
+• secuencia basada en fechas
+A) Digitalización · Orden cronológico
+B) Recibo de presentación · Orden cronológico
+C) Recibo de presentación · Archivo de oficina
+D) Archivo de oficina · Digitalización
+Clave para después del intento · B · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número · Orden cronológico → secuencia basada en fechas
+
+C1-T13-023 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo de oficina · Digitalización · Orden cronológico · Recibo de presentación
+A) Recibo de presentación → anota la remisión de una comunicación oficial a otro órgano o particular
+B) Digitalización → conversión de papel a imagen electrónica codificada
+C) Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+D) Orden cronológico → secuencia basada en fechas
+Clave para después del intento · A · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+
+C1-T13-024 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo de oficina · Orden cronológico · Recibo de presentación · Registro de salida
+A) Archivo de oficina → secuencia basada en fechas
+B) Orden cronológico → anota la remisión de una comunicación oficial a otro órgano o particular
+C) Registro de salida → conserva documentación en tramitación o uso frecuente por la unidad productora
+D) Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+Clave para después del intento · D · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora · Orden cronológico → secuencia basada en fechas · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+
+C1-T13-025 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+conversión de papel a imagen electrónica codificada
+A) Copia auténtica
+B) Archivo central
+C) Orden numérico
+D) Digitalización
+Clave para después del intento · D · Digitalización → conversión de papel a imagen electrónica codificada
+
+C1-T13-026 · Registro y archivo · ¿Qué corresponde a «Digitalización»?
+A) recibe transferencias de archivos de gestión del departamento
+B) secuencia según el número de referencia
+C) conversión de papel a imagen electrónica codificada
+D) anotación individual numerada de un documento
+Clave para después del intento · C · Digitalización → conversión de papel a imagen electrónica codificada
+
+C1-T13-027 · Registro y archivo · Identifica en este orden los dos elementos.
+1. conversión de papel a imagen electrónica codificada
+2. recibe transferencias de archivos de gestión del departamento
+A) Archivo central · Digitalización
+B) Digitalización · Archivo central
+C) Digitalización · Asiento registral
+D) Orden numérico · Archivo central
+Clave para después del intento · B · Digitalización → conversión de papel a imagen electrónica codificada · Archivo central → recibe transferencias de archivos de gestión del departamento
+
+C1-T13-028 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• conversión de papel a imagen electrónica codificada
+• secuencia según el número de referencia
+A) Digitalización · Orden numérico
+B) Copia auténtica · Orden numérico
+C) Digitalización · Archivo central
+D) Archivo central · Copia auténtica
+Clave para después del intento · A · Digitalización → conversión de papel a imagen electrónica codificada · Orden numérico → secuencia según el número de referencia
+
+C1-T13-029 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo central · Copia auténtica · Digitalización · Orden numérico
+A) Digitalización → anotación individual numerada de un documento
+B) Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+C) Archivo central → recibe transferencias de archivos de gestión del departamento
+D) Orden numérico → secuencia según el número de referencia
+Clave para después del intento · A · Digitalización → conversión de papel a imagen electrónica codificada · Asiento registral → anotación individual numerada de un documento
+
+C1-T13-030 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo central · Asiento registral · Digitalización · Orden numérico
+A) Archivo central → secuencia según el número de referencia
+B) Orden numérico → anotación individual numerada de un documento
+C) Asiento registral → recibe transferencias de archivos de gestión del departamento
+D) Digitalización → conversión de papel a imagen electrónica codificada
+Clave para después del intento · D · Digitalización → conversión de papel a imagen electrónica codificada · Archivo central → recibe transferencias de archivos de gestión del departamento · Orden numérico → secuencia según el número de referencia · Asiento registral → anotación individual numerada de un documento
+
+C1-T13-031 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+reproducción con identidad de órgano y contenido garantizados conforme a ley
+A) Expediente administrativo
+B) Archivo intermedio
+C) Copia auténtica
+D) Registro de entrada
+Clave para después del intento · C · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+
+C1-T13-032 · Registro y archivo · ¿Qué corresponde a «Copia auténtica»?
+A) recibe documentación de archivos centrales para su valoración antes del destino final
+B) reproducción con identidad de órgano y contenido garantizados conforme a ley
+C) deja constancia de la recepción de un escrito
+D) acreditación entregada al presentador con fecha, hora y número
+Clave para después del intento · B · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+
+C1-T13-033 · Registro y archivo · Identifica en este orden los dos elementos.
+1. reproducción con identidad de órgano y contenido garantizados conforme a ley
+2. recibe documentación de archivos centrales para su valoración antes del destino final
+A) Archivo intermedio · Copia auténtica
+B) Copia auténtica · Archivo intermedio
+C) Copia auténtica · Recibo de presentación
+D) Registro de entrada · Archivo intermedio
+Clave para después del intento · B · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+
+C1-T13-034 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• reproducción con identidad de órgano y contenido garantizados conforme a ley
+• deja constancia de la recepción de un escrito
+A) Copia auténtica · Registro de entrada
+B) Expediente administrativo · Registro de entrada
+C) Copia auténtica · Archivo intermedio
+D) Archivo intermedio · Expediente administrativo
+Clave para después del intento · A · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley · Registro de entrada → deja constancia de la recepción de un escrito
+
+C1-T13-035 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo intermedio · Copia auténtica · Expediente administrativo · Registro de entrada
+A) Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+B) Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+C) Registro de entrada → deja constancia de la recepción de un escrito
+D) Copia auténtica → acreditación entregada al presentador con fecha, hora y número
+Clave para después del intento · D · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+
+C1-T13-036 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo intermedio · Copia auténtica · Recibo de presentación · Registro de entrada
+A) Archivo intermedio → deja constancia de la recepción de un escrito
+B) Registro de entrada → acreditación entregada al presentador con fecha, hora y número
+C) Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+D) Recibo de presentación → recibe documentación de archivos centrales para su valoración antes del destino final
+Clave para después del intento · C · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final · Registro de entrada → deja constancia de la recepción de un escrito · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+
+C1-T13-037 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+A) Índice electrónico
+B) Archivo histórico
+C) Expediente administrativo
+D) Registro de salida
+Clave para después del intento · C · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+
+C1-T13-038 · Registro y archivo · ¿Qué corresponde a «Expediente administrativo»?
+A) conservación permanente por valor histórico
+B) conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+C) anota la remisión de una comunicación oficial a otro órgano o particular
+D) conversión de papel a imagen electrónica codificada
+Clave para después del intento · B · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+
+C1-T13-039 · Registro y archivo · Identifica en este orden los dos elementos.
+1. conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+2. conservación permanente por valor histórico
+A) Expediente administrativo · Archivo histórico
+B) Archivo histórico · Expediente administrativo
+C) Expediente administrativo · Digitalización
+D) Registro de salida · Archivo histórico
+Clave para después del intento · A · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución · Archivo histórico → conservación permanente por valor histórico
+
+C1-T13-040 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+• anota la remisión de una comunicación oficial a otro órgano o particular
+A) Índice electrónico · Registro de salida
+B) Expediente administrativo · Archivo histórico
+C) Archivo histórico · Índice electrónico
+D) Expediente administrativo · Registro de salida
+Clave para después del intento · D · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+
+C1-T13-041 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo histórico · Expediente administrativo · Registro de salida · Índice electrónico
+A) Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+B) Archivo histórico → conservación permanente por valor histórico
+C) Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+D) Expediente administrativo → conversión de papel a imagen electrónica codificada
+Clave para después del intento · D · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución · Digitalización → conversión de papel a imagen electrónica codificada
+
+C1-T13-042 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo histórico · Digitalización · Expediente administrativo · Registro de salida
+A) Archivo histórico → anota la remisión de una comunicación oficial a otro órgano o particular
+B) Registro de salida → conversión de papel a imagen electrónica codificada
+C) Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+D) Digitalización → conservación permanente por valor histórico
+Clave para después del intento · C · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución · Archivo histórico → conservación permanente por valor histórico · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular · Digitalización → conversión de papel a imagen electrónica codificada
+
+C1-T13-043 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+relación de documentos que garantiza integridad al remitir un expediente
+A) Metadatos
+B) Índice electrónico
+C) Orden alfabético
+D) Asiento registral
+Clave para después del intento · B · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+
+C1-T13-044 · Registro y archivo · ¿Qué corresponde a «Índice electrónico»?
+A) relación de documentos que garantiza integridad al remitir un expediente
+B) clasificación secuencial por letras del apellido
+C) anotación individual numerada de un documento
+D) reproducción con identidad de órgano y contenido garantizados conforme a ley
+Clave para después del intento · A · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+
+C1-T13-045 · Registro y archivo · Identifica en este orden los dos elementos.
+1. relación de documentos que garantiza integridad al remitir un expediente
+2. clasificación secuencial por letras del apellido
+A) Índice electrónico · Orden alfabético
+B) Orden alfabético · Índice electrónico
+C) Índice electrónico · Copia auténtica
+D) Asiento registral · Orden alfabético
+Clave para después del intento · A · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente · Orden alfabético → clasificación secuencial por letras del apellido
+
+C1-T13-046 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• relación de documentos que garantiza integridad al remitir un expediente
+• anotación individual numerada de un documento
+A) Metadatos · Asiento registral
+B) Índice electrónico · Orden alfabético
+C) Orden alfabético · Metadatos
+D) Índice electrónico · Asiento registral
+Clave para después del intento · D · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente · Asiento registral → anotación individual numerada de un documento
+
+C1-T13-047 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Asiento registral · Metadatos · Orden alfabético · Índice electrónico
+A) Metadatos → información estructurada que describe un documento
+B) Orden alfabético → clasificación secuencial por letras del apellido
+C) Índice electrónico → reproducción con identidad de órgano y contenido garantizados conforme a ley
+D) Asiento registral → anotación individual numerada de un documento
+Clave para después del intento · C · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+
+C1-T13-048 · Registro y archivo · Selecciona la única correspondencia correcta.
+Asiento registral · Copia auténtica · Orden alfabético · Índice electrónico
+A) Orden alfabético → anotación individual numerada de un documento
+B) Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+C) Asiento registral → reproducción con identidad de órgano y contenido garantizados conforme a ley
+D) Copia auténtica → clasificación secuencial por letras del apellido
+Clave para después del intento · B · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente · Orden alfabético → clasificación secuencial por letras del apellido · Asiento registral → anotación individual numerada de un documento · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+
+C1-T13-049 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+información estructurada que describe un documento
+A) Archivo de oficina
+B) Metadatos
+C) Orden cronológico
+D) Recibo de presentación
+Clave para después del intento · B · Metadatos → información estructurada que describe un documento
+
+C1-T13-050 · Registro y archivo · ¿Qué corresponde a «Metadatos»?
+A) información estructurada que describe un documento
+B) secuencia basada en fechas
+C) acreditación entregada al presentador con fecha, hora y número
+D) conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+Clave para después del intento · A · Metadatos → información estructurada que describe un documento
+
+C1-T13-051 · Registro y archivo · Identifica en este orden los dos elementos.
+1. información estructurada que describe un documento
+2. secuencia basada en fechas
+A) Orden cronológico · Metadatos
+B) Metadatos · Expediente administrativo
+C) Recibo de presentación · Orden cronológico
+D) Metadatos · Orden cronológico
+Clave para después del intento · D · Metadatos → información estructurada que describe un documento · Orden cronológico → secuencia basada en fechas
+
+C1-T13-052 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• información estructurada que describe un documento
+• acreditación entregada al presentador con fecha, hora y número
+A) Archivo de oficina · Recibo de presentación
+B) Metadatos · Orden cronológico
+C) Metadatos · Recibo de presentación
+D) Orden cronológico · Archivo de oficina
+Clave para después del intento · C · Metadatos → información estructurada que describe un documento · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+
+C1-T13-053 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo de oficina · Metadatos · Orden cronológico · Recibo de presentación
+A) Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+B) Orden cronológico → secuencia basada en fechas
+C) Metadatos → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+D) Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+Clave para después del intento · C · Metadatos → información estructurada que describe un documento · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+
+C1-T13-054 · Registro y archivo · Selecciona la única correspondencia correcta.
+Expediente administrativo · Metadatos · Orden cronológico · Recibo de presentación
+A) Orden cronológico → acreditación entregada al presentador con fecha, hora y número
+B) Metadatos → información estructurada que describe un documento
+C) Recibo de presentación → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+D) Expediente administrativo → secuencia basada en fechas
+Clave para después del intento · B · Metadatos → información estructurada que describe un documento · Orden cronológico → secuencia basada en fechas · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+
+C1-T13-055 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+conserva documentación en tramitación o uso frecuente por la unidad productora
+A) Archivo de oficina
+B) Archivo central
+C) Orden numérico
+D) Digitalización
+Clave para después del intento · A · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+
+C1-T13-056 · Registro y archivo · ¿Qué corresponde a «Archivo de oficina»?
+A) secuencia según el número de referencia
+B) conversión de papel a imagen electrónica codificada
+C) relación de documentos que garantiza integridad al remitir un expediente
+D) conserva documentación en tramitación o uso frecuente por la unidad productora
+Clave para después del intento · D · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+
+C1-T13-057 · Registro y archivo · Identifica en este orden los dos elementos.
+1. conserva documentación en tramitación o uso frecuente por la unidad productora
+2. secuencia según el número de referencia
+A) Orden numérico · Archivo de oficina
+B) Archivo de oficina · Índice electrónico
+C) Digitalización · Orden numérico
+D) Archivo de oficina · Orden numérico
+Clave para después del intento · D · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora · Orden numérico → secuencia según el número de referencia
+
+C1-T13-058 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• conserva documentación en tramitación o uso frecuente por la unidad productora
+• conversión de papel a imagen electrónica codificada
+A) Archivo central · Digitalización
+B) Archivo de oficina · Orden numérico
+C) Archivo de oficina · Digitalización
+D) Orden numérico · Archivo central
+Clave para después del intento · C · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora · Digitalización → conversión de papel a imagen electrónica codificada
+
+C1-T13-059 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo central · Archivo de oficina · Digitalización · Orden numérico
+A) Archivo central → recibe transferencias de archivos de gestión del departamento
+B) Archivo de oficina → relación de documentos que garantiza integridad al remitir un expediente
+C) Orden numérico → secuencia según el número de referencia
+D) Digitalización → conversión de papel a imagen electrónica codificada
+Clave para después del intento · B · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+
+C1-T13-060 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo de oficina · Digitalización · Orden numérico · Índice electrónico
+A) Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+B) Orden numérico → conversión de papel a imagen electrónica codificada
+C) Digitalización → relación de documentos que garantiza integridad al remitir un expediente
+D) Índice electrónico → secuencia según el número de referencia
+Clave para después del intento · A · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora · Orden numérico → secuencia según el número de referencia · Digitalización → conversión de papel a imagen electrónica codificada · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+
+C1-T13-061 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+recibe transferencias de archivos de gestión del departamento
+A) Archivo central
+B) Archivo intermedio
+C) Registro de entrada
+D) Copia auténtica
+Clave para después del intento · A · Archivo central → recibe transferencias de archivos de gestión del departamento
+
+C1-T13-062 · Registro y archivo · ¿Qué corresponde a «Archivo central»?
+A) deja constancia de la recepción de un escrito
+B) reproducción con identidad de órgano y contenido garantizados conforme a ley
+C) información estructurada que describe un documento
+D) recibe transferencias de archivos de gestión del departamento
+Clave para después del intento · D · Archivo central → recibe transferencias de archivos de gestión del departamento
+
+C1-T13-063 · Registro y archivo · Identifica en este orden los dos elementos.
+1. recibe transferencias de archivos de gestión del departamento
+2. deja constancia de la recepción de un escrito
+A) Registro de entrada · Archivo central
+B) Archivo central · Metadatos
+C) Archivo central · Registro de entrada
+D) Copia auténtica · Registro de entrada
+Clave para después del intento · C · Archivo central → recibe transferencias de archivos de gestión del departamento · Registro de entrada → deja constancia de la recepción de un escrito
+
+C1-T13-064 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• recibe transferencias de archivos de gestión del departamento
+• reproducción con identidad de órgano y contenido garantizados conforme a ley
+A) Archivo intermedio · Copia auténtica
+B) Archivo central · Copia auténtica
+C) Archivo central · Registro de entrada
+D) Registro de entrada · Archivo intermedio
+Clave para después del intento · B · Archivo central → recibe transferencias de archivos de gestión del departamento · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+
+C1-T13-065 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo central · Archivo intermedio · Copia auténtica · Registro de entrada
+A) Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+B) Archivo central → información estructurada que describe un documento
+C) Registro de entrada → deja constancia de la recepción de un escrito
+D) Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+Clave para después del intento · B · Archivo central → recibe transferencias de archivos de gestión del departamento · Metadatos → información estructurada que describe un documento
+
+C1-T13-066 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo central · Copia auténtica · Metadatos · Registro de entrada
+A) Archivo central → recibe transferencias de archivos de gestión del departamento
+B) Registro de entrada → reproducción con identidad de órgano y contenido garantizados conforme a ley
+C) Copia auténtica → información estructurada que describe un documento
+D) Metadatos → deja constancia de la recepción de un escrito
+Clave para después del intento · A · Archivo central → recibe transferencias de archivos de gestión del departamento · Registro de entrada → deja constancia de la recepción de un escrito · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley · Metadatos → información estructurada que describe un documento
+
+C1-T13-067 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+recibe documentación de archivos centrales para su valoración antes del destino final
+A) Archivo histórico
+B) Registro de salida
+C) Expediente administrativo
+D) Archivo intermedio
+Clave para después del intento · D · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+
+C1-T13-068 · Registro y archivo · ¿Qué corresponde a «Archivo intermedio»?
+A) anota la remisión de una comunicación oficial a otro órgano o particular
+B) conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+C) recibe documentación de archivos centrales para su valoración antes del destino final
+D) conserva documentación en tramitación o uso frecuente por la unidad productora
+Clave para después del intento · C · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+
+C1-T13-069 · Registro y archivo · Identifica en este orden los dos elementos.
+1. recibe documentación de archivos centrales para su valoración antes del destino final
+2. anota la remisión de una comunicación oficial a otro órgano o particular
+A) Registro de salida · Archivo intermedio
+B) Archivo intermedio · Archivo de oficina
+C) Archivo intermedio · Registro de salida
+D) Expediente administrativo · Registro de salida
+Clave para después del intento · C · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+
+C1-T13-070 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• recibe documentación de archivos centrales para su valoración antes del destino final
+• conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+A) Archivo histórico · Expediente administrativo
+B) Archivo intermedio · Expediente administrativo
+C) Archivo intermedio · Registro de salida
+D) Registro de salida · Archivo histórico
+Clave para después del intento · B · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+
+C1-T13-071 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo histórico · Archivo intermedio · Expediente administrativo · Registro de salida
+A) Archivo intermedio → conserva documentación en tramitación o uso frecuente por la unidad productora
+B) Archivo histórico → conservación permanente por valor histórico
+C) Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+D) Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+Clave para después del intento · A · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+
+C1-T13-072 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo de oficina · Archivo intermedio · Expediente administrativo · Registro de salida
+A) Registro de salida → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+B) Expediente administrativo → conserva documentación en tramitación o uso frecuente por la unidad productora
+C) Archivo de oficina → anota la remisión de una comunicación oficial a otro órgano o particular
+D) Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+Clave para después del intento · D · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+
+C1-T13-073 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+conservación permanente por valor histórico
+A) Orden alfabético
+B) Asiento registral
+C) Índice electrónico
+D) Archivo histórico
+Clave para después del intento · D · Archivo histórico → conservación permanente por valor histórico
+
+C1-T13-074 · Registro y archivo · ¿Qué corresponde a «Archivo histórico»?
+A) anotación individual numerada de un documento
+B) relación de documentos que garantiza integridad al remitir un expediente
+C) conservación permanente por valor histórico
+D) recibe transferencias de archivos de gestión del departamento
+Clave para después del intento · C · Archivo histórico → conservación permanente por valor histórico
+
+C1-T13-075 · Registro y archivo · Identifica en este orden los dos elementos.
+1. conservación permanente por valor histórico
+2. anotación individual numerada de un documento
+A) Asiento registral · Archivo histórico
+B) Archivo histórico · Asiento registral
+C) Archivo histórico · Archivo central
+D) Índice electrónico · Asiento registral
+Clave para después del intento · B · Archivo histórico → conservación permanente por valor histórico · Asiento registral → anotación individual numerada de un documento
+
+C1-T13-076 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• conservación permanente por valor histórico
+• relación de documentos que garantiza integridad al remitir un expediente
+A) Archivo histórico · Índice electrónico
+B) Orden alfabético · Índice electrónico
+C) Archivo histórico · Asiento registral
+D) Asiento registral · Orden alfabético
+Clave para después del intento · A · Archivo histórico → conservación permanente por valor histórico · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+
+C1-T13-077 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo histórico · Asiento registral · Orden alfabético · Índice electrónico
+A) Archivo histórico → recibe transferencias de archivos de gestión del departamento
+B) Orden alfabético → clasificación secuencial por letras del apellido
+C) Asiento registral → anotación individual numerada de un documento
+D) Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente
+Clave para después del intento · A · Archivo histórico → conservación permanente por valor histórico · Archivo central → recibe transferencias de archivos de gestión del departamento
+
+C1-T13-078 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo central · Archivo histórico · Asiento registral · Índice electrónico
+A) Asiento registral → relación de documentos que garantiza integridad al remitir un expediente
+B) Índice electrónico → recibe transferencias de archivos de gestión del departamento
+C) Archivo central → anotación individual numerada de un documento
+D) Archivo histórico → conservación permanente por valor histórico
+Clave para después del intento · D · Archivo histórico → conservación permanente por valor histórico · Asiento registral → anotación individual numerada de un documento · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente · Archivo central → recibe transferencias de archivos de gestión del departamento
+
+C1-T13-079 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+clasificación secuencial por letras del apellido
+A) Orden cronológico
+B) Recibo de presentación
+C) Orden alfabético
+D) Metadatos
+Clave para después del intento · C · Orden alfabético → clasificación secuencial por letras del apellido
+
+C1-T13-080 · Registro y archivo · ¿Qué corresponde a «Orden alfabético»?
+A) acreditación entregada al presentador con fecha, hora y número
+B) clasificación secuencial por letras del apellido
+C) información estructurada que describe un documento
+D) recibe documentación de archivos centrales para su valoración antes del destino final
+Clave para después del intento · B · Orden alfabético → clasificación secuencial por letras del apellido
+
+C1-T13-081 · Registro y archivo · Identifica en este orden los dos elementos.
+1. clasificación secuencial por letras del apellido
+2. acreditación entregada al presentador con fecha, hora y número
+A) Recibo de presentación · Orden alfabético
+B) Orden alfabético · Recibo de presentación
+C) Orden alfabético · Archivo intermedio
+D) Metadatos · Recibo de presentación
+Clave para después del intento · B · Orden alfabético → clasificación secuencial por letras del apellido · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+
+C1-T13-082 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• clasificación secuencial por letras del apellido
+• información estructurada que describe un documento
+A) Orden alfabético · Metadatos
+B) Orden cronológico · Metadatos
+C) Orden alfabético · Recibo de presentación
+D) Recibo de presentación · Orden cronológico
+Clave para después del intento · A · Orden alfabético → clasificación secuencial por letras del apellido · Metadatos → información estructurada que describe un documento
+
+C1-T13-083 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Metadatos · Orden alfabético · Orden cronológico · Recibo de presentación
+A) Orden cronológico → secuencia basada en fechas
+B) Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+C) Metadatos → información estructurada que describe un documento
+D) Orden alfabético → recibe documentación de archivos centrales para su valoración antes del destino final
+Clave para después del intento · D · Orden alfabético → clasificación secuencial por letras del apellido · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+
+C1-T13-084 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo intermedio · Metadatos · Orden alfabético · Recibo de presentación
+A) Recibo de presentación → información estructurada que describe un documento
+B) Metadatos → recibe documentación de archivos centrales para su valoración antes del destino final
+C) Orden alfabético → clasificación secuencial por letras del apellido
+D) Archivo intermedio → acreditación entregada al presentador con fecha, hora y número
+Clave para después del intento · C · Orden alfabético → clasificación secuencial por letras del apellido · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número · Metadatos → información estructurada que describe un documento · Archivo intermedio → recibe documentación de archivos centrales para su valoración antes del destino final
+
+C1-T13-085 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+secuencia basada en fechas
+A) Orden numérico
+B) Digitalización
+C) Orden cronológico
+D) Archivo de oficina
+Clave para después del intento · C · Orden cronológico → secuencia basada en fechas
+
+C1-T13-086 · Registro y archivo · ¿Qué corresponde a «Orden cronológico»?
+A) conversión de papel a imagen electrónica codificada
+B) secuencia basada en fechas
+C) conserva documentación en tramitación o uso frecuente por la unidad productora
+D) conservación permanente por valor histórico
+Clave para después del intento · B · Orden cronológico → secuencia basada en fechas
+
+C1-T13-087 · Registro y archivo · Identifica en este orden los dos elementos.
+1. secuencia basada en fechas
+2. conversión de papel a imagen electrónica codificada
+A) Orden cronológico · Digitalización
+B) Digitalización · Orden cronológico
+C) Orden cronológico · Archivo histórico
+D) Archivo de oficina · Digitalización
+Clave para después del intento · A · Orden cronológico → secuencia basada en fechas · Digitalización → conversión de papel a imagen electrónica codificada
+
+C1-T13-088 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• secuencia basada en fechas
+• conserva documentación en tramitación o uso frecuente por la unidad productora
+A) Orden numérico · Archivo de oficina
+B) Orden cronológico · Digitalización
+C) Digitalización · Orden numérico
+D) Orden cronológico · Archivo de oficina
+Clave para después del intento · D · Orden cronológico → secuencia basada en fechas · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+
+C1-T13-089 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo de oficina · Digitalización · Orden cronológico · Orden numérico
+A) Orden numérico → secuencia según el número de referencia
+B) Digitalización → conversión de papel a imagen electrónica codificada
+C) Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora
+D) Orden cronológico → conservación permanente por valor histórico
+Clave para después del intento · D · Orden cronológico → secuencia basada en fechas · Archivo histórico → conservación permanente por valor histórico
+
+C1-T13-090 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo de oficina · Archivo histórico · Digitalización · Orden cronológico
+A) Digitalización → conserva documentación en tramitación o uso frecuente por la unidad productora
+B) Archivo de oficina → conservación permanente por valor histórico
+C) Orden cronológico → secuencia basada en fechas
+D) Archivo histórico → conversión de papel a imagen electrónica codificada
+Clave para después del intento · C · Orden cronológico → secuencia basada en fechas · Digitalización → conversión de papel a imagen electrónica codificada · Archivo de oficina → conserva documentación en tramitación o uso frecuente por la unidad productora · Archivo histórico → conservación permanente por valor histórico
+
+C1-T13-091 · Registro y archivo · ¿Qué opción corresponde a esta descripción?
+secuencia según el número de referencia
+A) Registro de entrada
+B) Orden numérico
+C) Copia auténtica
+D) Archivo central
+Clave para después del intento · B · Orden numérico → secuencia según el número de referencia
+
+C1-T13-092 · Registro y archivo · ¿Qué corresponde a «Orden numérico»?
+A) secuencia según el número de referencia
+B) reproducción con identidad de órgano y contenido garantizados conforme a ley
+C) recibe transferencias de archivos de gestión del departamento
+D) clasificación secuencial por letras del apellido
+Clave para después del intento · A · Orden numérico → secuencia según el número de referencia
+
+C1-T13-093 · Registro y archivo · Identifica en este orden los dos elementos.
+1. secuencia según el número de referencia
+2. reproducción con identidad de órgano y contenido garantizados conforme a ley
+A) Orden numérico · Copia auténtica
+B) Copia auténtica · Orden numérico
+C) Orden numérico · Orden alfabético
+D) Archivo central · Copia auténtica
+Clave para después del intento · A · Orden numérico → secuencia según el número de referencia · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+
+C1-T13-094 · Registro y archivo · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• secuencia según el número de referencia
+• recibe transferencias de archivos de gestión del departamento
+A) Registro de entrada · Archivo central
+B) Orden numérico · Copia auténtica
+C) Copia auténtica · Registro de entrada
+D) Orden numérico · Archivo central
+Clave para después del intento · D · Orden numérico → secuencia según el número de referencia · Archivo central → recibe transferencias de archivos de gestión del departamento
+
+C1-T13-095 · Registro y archivo · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Archivo central · Copia auténtica · Orden numérico · Registro de entrada
+A) Registro de entrada → deja constancia de la recepción de un escrito
+B) Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley
+C) Orden numérico → clasificación secuencial por letras del apellido
+D) Archivo central → recibe transferencias de archivos de gestión del departamento
+Clave para después del intento · C · Orden numérico → secuencia según el número de referencia · Orden alfabético → clasificación secuencial por letras del apellido
+
+C1-T13-096 · Registro y archivo · Selecciona la única correspondencia correcta.
+Archivo central · Copia auténtica · Orden alfabético · Orden numérico
+A) Copia auténtica → recibe transferencias de archivos de gestión del departamento
+B) Orden numérico → secuencia según el número de referencia
+C) Archivo central → clasificación secuencial por letras del apellido
+D) Orden alfabético → reproducción con identidad de órgano y contenido garantizados conforme a ley
+Clave para después del intento · B · Orden numérico → secuencia según el número de referencia · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley · Archivo central → recibe transferencias de archivos de gestión del departamento · Orden alfabético → clasificación secuencial por letras del apellido
+
+C1-T13-097 · Registro y archivo · Ordena los conceptos según estas tres pistas.
+1. conversión de papel a imagen electrónica codificada
+2. conservación permanente por valor histórico
+3. deja constancia de la recepción de un escrito
+A) Registro de entrada · Archivo histórico · Digitalización
+B) Digitalización · Archivo histórico · Registro de entrada
+C) Digitalización · Registro de entrada · Archivo histórico
+D) Digitalización · Metadatos · Registro de entrada
+Clave para después del intento · B · Digitalización → conversión de papel a imagen electrónica codificada · Archivo histórico → conservación permanente por valor histórico · Registro de entrada → deja constancia de la recepción de un escrito
+
+C1-T13-098 · Registro y archivo · Ordena los conceptos según estas tres pistas.
+1. reproducción con identidad de órgano y contenido garantizados conforme a ley
+2. clasificación secuencial por letras del apellido
+3. anota la remisión de una comunicación oficial a otro órgano o particular
+A) Copia auténtica · Orden alfabético · Registro de salida
+B) Registro de salida · Orden alfabético · Copia auténtica
+C) Copia auténtica · Registro de salida · Orden alfabético
+D) Copia auténtica · Archivo de oficina · Registro de salida
+Clave para después del intento · A · Copia auténtica → reproducción con identidad de órgano y contenido garantizados conforme a ley · Orden alfabético → clasificación secuencial por letras del apellido · Registro de salida → anota la remisión de una comunicación oficial a otro órgano o particular
+
+C1-T13-099 · Registro y archivo · Ordena los conceptos según estas tres pistas.
+1. conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución
+2. secuencia basada en fechas
+3. anotación individual numerada de un documento
+A) Asiento registral · Orden cronológico · Expediente administrativo
+B) Expediente administrativo · Asiento registral · Orden cronológico
+C) Expediente administrativo · Archivo central · Asiento registral
+D) Expediente administrativo · Orden cronológico · Asiento registral
+Clave para después del intento · D · Expediente administrativo → conjunto ordenado de actuaciones que fundamentan la resolución y su ejecución · Orden cronológico → secuencia basada en fechas · Asiento registral → anotación individual numerada de un documento
+
+C1-T13-100 · Registro y archivo · Ordena los conceptos según estas tres pistas.
+1. relación de documentos que garantiza integridad al remitir un expediente
+2. secuencia según el número de referencia
+3. acreditación entregada al presentador con fecha, hora y número
+A) Recibo de presentación · Orden numérico · Índice electrónico
+B) Índice electrónico · Recibo de presentación · Orden numérico
+C) Índice electrónico · Orden numérico · Recibo de presentación
+D) Índice electrónico · Archivo intermedio · Recibo de presentación
+Clave para después del intento · C · Índice electrónico → relación de documentos que garantiza integridad al remitir un expediente · Orden numérico → secuencia según el número de referencia · Recibo de presentación → acreditación entregada al presentador con fecha, hora y número
+
+Fuentes del tema
+
+Ley 39/2015 · art. 16 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16
+
+Ley 39/2015 · art. 17 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a17
+
+Ley 39/2015 · art. 26 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26
+
+Ley 39/2015 · art. 27 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27
+
+Ley 39/2015 · art. 70 https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a70
+
+RD 1708/2011 · art. 1 https://www.boe.es/buscar/act.php?id=BOE-A-2011-18541#a1
+
+RD 1708/2011 · art. 2 https://www.boe.es/buscar/act.php?id=BOE-A-2011-18541#a2
+
+RD 1708/2011 · art. 3 https://www.boe.es/buscar/act.php?id=BOE-A-2011-18541#a3
+
+RD 1708/2011 · art. 9 https://www.boe.es/buscar/act.php?id=BOE-A-2011-18541#a9
+
+RD 1708/2011 · art. 10 https://www.boe.es/buscar/act.php?id=BOE-A-2011-18541#a10
+
+RD 1708/2011 · art. 11 https://www.boe.es/buscar/act.php?id=BOE-A-2011-18541#a11
+
+RD 1708/2011 · art. 12 https://www.boe.es/buscar/act.php?id=BOE-A-2011-18541#a12

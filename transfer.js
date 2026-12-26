@@ -35,7 +35,7 @@ async function restoreProgress(input){
  try{
  if(f.size>16000000)throw Error('La copia supera los 16 MB.')
  const progress=readProgress(await f.text())
- if(!confirm('¿Sustituir el progreso de este navegador por la copia? Incluye '+Object.keys(progress.seen).length+' ejercicios practicados.'))return
+ if(!confirm('¿Sustituir el progreso del perfil activo por la copia? Incluye '+Object.keys(progress.seen).length+' ejercicios practicados.'))return
  localStorage.setItem(key,JSON.stringify(progress));location.reload()
  }catch{msg.textContent='No se ha podido importar. Comprueba el archivo y el espacio disponible.'}
 }

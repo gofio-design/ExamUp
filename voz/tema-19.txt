@@ -1,0 +1,900 @@
+Tema 19 · Contratos públicos
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Ley 9/2017 · contratos del sector público
+
+Obras:ejecución de una construcción que cumple una función económica o técnica
+
+Suministro:adquisición ordinaria de bienes muebles de serie
+
+Servicios:prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+Concesión de obras:construcción con derecho de explotación y transferencia de riesgo operacional
+
+Concesión de servicios:gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+
+Contrato mixto:combina prestaciones propias de contratos de distinta clase
+
+Presupuesto base de licitación:límite máximo de gasto comprometible con IVA salvo disposición en contrario
+
+Valor estimado:estimación sin IVA que incorpora eventuales prórrogas y opciones
+
+Precio del contrato:contraprestación cierta que se abona al contratista según prestación realizada
+
+Pliego técnico:define las especificaciones del objeto contratado
+
+Pliego administrativo particular:establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+
+Procedimiento abierto:cualquier empresario interesado presenta oferta sin negociación
+
+Procedimiento restringido:solo candidatos seleccionados por solvencia presentan oferta sin negociación
+
+Mesa de contratación:órgano de asistencia técnica especializada a la contratación
+
+Perfil de contratante:espacio en internet que agrupa información de la actividad contractual
+
+Garantía definitiva:asegura el cumplimiento del adjudicatario en los supuestos previstos
+
+Práctica oral
+
+C1-T19-001 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+ejecución de una construcción que cumple una función económica o técnica
+A) Suministro
+B) Presupuesto base de licitación
+C) Procedimiento abierto
+D) Obras
+Clave para después del intento · D · Obras → ejecución de una construcción que cumple una función económica o técnica
+
+C1-T19-002 · Contratos públicos · ¿Qué corresponde a «Obras»?
+A) límite máximo de gasto comprometible con IVA salvo disposición en contrario
+B) cualquier empresario interesado presenta oferta sin negociación
+C) ejecución de una construcción que cumple una función económica o técnica
+D) espacio en internet que agrupa información de la actividad contractual
+Clave para después del intento · C · Obras → ejecución de una construcción que cumple una función económica o técnica
+
+C1-T19-003 · Contratos públicos · Identifica en este orden los dos elementos.
+1. ejecución de una construcción que cumple una función económica o técnica
+2. límite máximo de gasto comprometible con IVA salvo disposición en contrario
+A) Presupuesto base de licitación · Obras
+B) Obras · Presupuesto base de licitación
+C) Obras · Perfil de contratante
+D) Procedimiento abierto · Presupuesto base de licitación
+Clave para después del intento · B · Obras → ejecución de una construcción que cumple una función económica o técnica · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+
+C1-T19-004 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• ejecución de una construcción que cumple una función económica o técnica
+• cualquier empresario interesado presenta oferta sin negociación
+A) Obras · Procedimiento abierto
+B) Suministro · Procedimiento abierto
+C) Obras · Presupuesto base de licitación
+D) Presupuesto base de licitación · Suministro
+Clave para después del intento · A · Obras → ejecución de una construcción que cumple una función económica o técnica · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+
+C1-T19-005 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Obras · Presupuesto base de licitación · Procedimiento abierto · Suministro
+A) Obras → espacio en internet que agrupa información de la actividad contractual
+B) Suministro → adquisición ordinaria de bienes muebles de serie
+C) Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+D) Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+Clave para después del intento · A · Obras → ejecución de una construcción que cumple una función económica o técnica · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+
+C1-T19-006 · Contratos públicos · Selecciona la única correspondencia correcta.
+Obras · Perfil de contratante · Presupuesto base de licitación · Procedimiento abierto
+A) Presupuesto base de licitación → cualquier empresario interesado presenta oferta sin negociación
+B) Procedimiento abierto → espacio en internet que agrupa información de la actividad contractual
+C) Perfil de contratante → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+D) Obras → ejecución de una construcción que cumple una función económica o técnica
+Clave para después del intento · D · Obras → ejecución de una construcción que cumple una función económica o técnica · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+
+C1-T19-007 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+adquisición ordinaria de bienes muebles de serie
+A) Servicios
+B) Valor estimado
+C) Suministro
+D) Procedimiento restringido
+Clave para después del intento · C · Suministro → adquisición ordinaria de bienes muebles de serie
+
+C1-T19-008 · Contratos públicos · ¿Qué corresponde a «Suministro»?
+A) estimación sin IVA que incorpora eventuales prórrogas y opciones
+B) adquisición ordinaria de bienes muebles de serie
+C) solo candidatos seleccionados por solvencia presentan oferta sin negociación
+D) asegura el cumplimiento del adjudicatario en los supuestos previstos
+Clave para después del intento · B · Suministro → adquisición ordinaria de bienes muebles de serie
+
+C1-T19-009 · Contratos públicos · Identifica en este orden los dos elementos.
+1. adquisición ordinaria de bienes muebles de serie
+2. estimación sin IVA que incorpora eventuales prórrogas y opciones
+A) Valor estimado · Suministro
+B) Suministro · Valor estimado
+C) Suministro · Garantía definitiva
+D) Procedimiento restringido · Valor estimado
+Clave para después del intento · B · Suministro → adquisición ordinaria de bienes muebles de serie · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+
+C1-T19-010 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• adquisición ordinaria de bienes muebles de serie
+• solo candidatos seleccionados por solvencia presentan oferta sin negociación
+A) Suministro · Procedimiento restringido
+B) Servicios · Procedimiento restringido
+C) Suministro · Valor estimado
+D) Valor estimado · Servicios
+Clave para después del intento · A · Suministro → adquisición ordinaria de bienes muebles de serie · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+
+C1-T19-011 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Procedimiento restringido · Servicios · Suministro · Valor estimado
+A) Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+B) Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+C) Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+D) Suministro → asegura el cumplimiento del adjudicatario en los supuestos previstos
+Clave para después del intento · D · Suministro → adquisición ordinaria de bienes muebles de serie · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+
+C1-T19-012 · Contratos públicos · Selecciona la única correspondencia correcta.
+Garantía definitiva · Procedimiento restringido · Suministro · Valor estimado
+A) Valor estimado → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+B) Procedimiento restringido → asegura el cumplimiento del adjudicatario en los supuestos previstos
+C) Suministro → adquisición ordinaria de bienes muebles de serie
+D) Garantía definitiva → estimación sin IVA que incorpora eventuales prórrogas y opciones
+Clave para después del intento · C · Suministro → adquisición ordinaria de bienes muebles de serie · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+
+C1-T19-013 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+A) Concesión de obras
+B) Precio del contrato
+C) Servicios
+D) Mesa de contratación
+Clave para después del intento · C · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+C1-T19-014 · Contratos públicos · ¿Qué corresponde a «Servicios»?
+A) contraprestación cierta que se abona al contratista según prestación realizada
+B) prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+C) órgano de asistencia técnica especializada a la contratación
+D) ejecución de una construcción que cumple una función económica o técnica
+Clave para después del intento · B · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+C1-T19-015 · Contratos públicos · Identifica en este orden los dos elementos.
+1. prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+2. contraprestación cierta que se abona al contratista según prestación realizada
+A) Servicios · Precio del contrato
+B) Precio del contrato · Servicios
+C) Servicios · Obras
+D) Mesa de contratación · Precio del contrato
+Clave para después del intento · A · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+
+C1-T19-016 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+• órgano de asistencia técnica especializada a la contratación
+A) Concesión de obras · Mesa de contratación
+B) Servicios · Precio del contrato
+C) Precio del contrato · Concesión de obras
+D) Servicios · Mesa de contratación
+Clave para después del intento · D · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación · Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+
+C1-T19-017 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión de obras · Mesa de contratación · Precio del contrato · Servicios
+A) Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+B) Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+C) Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+D) Servicios → ejecución de una construcción que cumple una función económica o técnica
+Clave para después del intento · D · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación · Obras → ejecución de una construcción que cumple una función económica o técnica
+
+C1-T19-018 · Contratos públicos · Selecciona la única correspondencia correcta.
+Mesa de contratación · Obras · Precio del contrato · Servicios
+A) Precio del contrato → órgano de asistencia técnica especializada a la contratación
+B) Mesa de contratación → ejecución de una construcción que cumple una función económica o técnica
+C) Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+D) Obras → contraprestación cierta que se abona al contratista según prestación realizada
+Clave para después del intento · C · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada · Mesa de contratación → órgano de asistencia técnica especializada a la contratación · Obras → ejecución de una construcción que cumple una función económica o técnica
+
+C1-T19-019 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+construcción con derecho de explotación y transferencia de riesgo operacional
+A) Concesión de servicios
+B) Concesión de obras
+C) Pliego técnico
+D) Perfil de contratante
+Clave para después del intento · B · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+
+C1-T19-020 · Contratos públicos · ¿Qué corresponde a «Concesión de obras»?
+A) construcción con derecho de explotación y transferencia de riesgo operacional
+B) define las especificaciones del objeto contratado
+C) espacio en internet que agrupa información de la actividad contractual
+D) adquisición ordinaria de bienes muebles de serie
+Clave para después del intento · A · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+
+C1-T19-021 · Contratos públicos · Identifica en este orden los dos elementos.
+1. construcción con derecho de explotación y transferencia de riesgo operacional
+2. define las especificaciones del objeto contratado
+A) Concesión de obras · Pliego técnico
+B) Pliego técnico · Concesión de obras
+C) Concesión de obras · Suministro
+D) Perfil de contratante · Pliego técnico
+Clave para después del intento · A · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional · Pliego técnico → define las especificaciones del objeto contratado
+
+C1-T19-022 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• construcción con derecho de explotación y transferencia de riesgo operacional
+• espacio en internet que agrupa información de la actividad contractual
+A) Concesión de servicios · Perfil de contratante
+B) Concesión de obras · Pliego técnico
+C) Pliego técnico · Concesión de servicios
+D) Concesión de obras · Perfil de contratante
+Clave para después del intento · D · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+
+C1-T19-023 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión de obras · Concesión de servicios · Perfil de contratante · Pliego técnico
+A) Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+B) Pliego técnico → define las especificaciones del objeto contratado
+C) Concesión de obras → adquisición ordinaria de bienes muebles de serie
+D) Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+Clave para después del intento · C · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional · Suministro → adquisición ordinaria de bienes muebles de serie
+
+C1-T19-024 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de obras · Perfil de contratante · Pliego técnico · Suministro
+A) Pliego técnico → espacio en internet que agrupa información de la actividad contractual
+B) Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+C) Perfil de contratante → adquisición ordinaria de bienes muebles de serie
+D) Suministro → define las especificaciones del objeto contratado
+Clave para después del intento · B · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional · Pliego técnico → define las especificaciones del objeto contratado · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual · Suministro → adquisición ordinaria de bienes muebles de serie
+
+C1-T19-025 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+A) Contrato mixto
+B) Concesión de servicios
+C) Pliego administrativo particular
+D) Garantía definitiva
+Clave para después del intento · B · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+
+C1-T19-026 · Contratos públicos · ¿Qué corresponde a «Concesión de servicios»?
+A) gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+B) establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+C) asegura el cumplimiento del adjudicatario en los supuestos previstos
+D) prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+Clave para después del intento · A · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+
+C1-T19-027 · Contratos públicos · Identifica en este orden los dos elementos.
+1. gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+2. establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+A) Pliego administrativo particular · Concesión de servicios
+B) Concesión de servicios · Servicios
+C) Garantía definitiva · Pliego administrativo particular
+D) Concesión de servicios · Pliego administrativo particular
+Clave para después del intento · D · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+
+C1-T19-028 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+• asegura el cumplimiento del adjudicatario en los supuestos previstos
+A) Contrato mixto · Garantía definitiva
+B) Concesión de servicios · Pliego administrativo particular
+C) Concesión de servicios · Garantía definitiva
+D) Pliego administrativo particular · Contrato mixto
+Clave para después del intento · C · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+
+C1-T19-029 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión de servicios · Contrato mixto · Garantía definitiva · Pliego administrativo particular
+A) Contrato mixto → combina prestaciones propias de contratos de distinta clase
+B) Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+C) Concesión de servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+D) Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+Clave para después del intento · C · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+C1-T19-030 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de servicios · Garantía definitiva · Pliego administrativo particular · Servicios
+A) Pliego administrativo particular → asegura el cumplimiento del adjudicatario en los supuestos previstos
+B) Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+C) Garantía definitiva → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+D) Servicios → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+Clave para después del intento · B · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+C1-T19-031 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+combina prestaciones propias de contratos de distinta clase
+A) Contrato mixto
+B) Presupuesto base de licitación
+C) Procedimiento abierto
+D) Obras
+Clave para después del intento · A · Contrato mixto → combina prestaciones propias de contratos de distinta clase
+
+C1-T19-032 · Contratos públicos · ¿Qué corresponde a «Contrato mixto»?
+A) cualquier empresario interesado presenta oferta sin negociación
+B) ejecución de una construcción que cumple una función económica o técnica
+C) construcción con derecho de explotación y transferencia de riesgo operacional
+D) combina prestaciones propias de contratos de distinta clase
+Clave para después del intento · D · Contrato mixto → combina prestaciones propias de contratos de distinta clase
+
+C1-T19-033 · Contratos públicos · Identifica en este orden los dos elementos.
+1. combina prestaciones propias de contratos de distinta clase
+2. cualquier empresario interesado presenta oferta sin negociación
+A) Procedimiento abierto · Contrato mixto
+B) Contrato mixto · Concesión de obras
+C) Obras · Procedimiento abierto
+D) Contrato mixto · Procedimiento abierto
+Clave para después del intento · D · Contrato mixto → combina prestaciones propias de contratos de distinta clase · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+
+C1-T19-034 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• combina prestaciones propias de contratos de distinta clase
+• ejecución de una construcción que cumple una función económica o técnica
+A) Presupuesto base de licitación · Obras
+B) Contrato mixto · Procedimiento abierto
+C) Contrato mixto · Obras
+D) Procedimiento abierto · Presupuesto base de licitación
+Clave para después del intento · C · Contrato mixto → combina prestaciones propias de contratos de distinta clase · Obras → ejecución de una construcción que cumple una función económica o técnica
+
+C1-T19-035 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Contrato mixto · Obras · Presupuesto base de licitación · Procedimiento abierto
+A) Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+B) Contrato mixto → construcción con derecho de explotación y transferencia de riesgo operacional
+C) Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+D) Obras → ejecución de una construcción que cumple una función económica o técnica
+Clave para después del intento · B · Contrato mixto → combina prestaciones propias de contratos de distinta clase · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+
+C1-T19-036 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de obras · Contrato mixto · Obras · Procedimiento abierto
+A) Contrato mixto → combina prestaciones propias de contratos de distinta clase
+B) Procedimiento abierto → ejecución de una construcción que cumple una función económica o técnica
+C) Obras → construcción con derecho de explotación y transferencia de riesgo operacional
+D) Concesión de obras → cualquier empresario interesado presenta oferta sin negociación
+Clave para después del intento · A · Contrato mixto → combina prestaciones propias de contratos de distinta clase · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación · Obras → ejecución de una construcción que cumple una función económica o técnica · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+
+C1-T19-037 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+límite máximo de gasto comprometible con IVA salvo disposición en contrario
+A) Presupuesto base de licitación
+B) Valor estimado
+C) Procedimiento restringido
+D) Suministro
+Clave para después del intento · A · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+
+C1-T19-038 · Contratos públicos · ¿Qué corresponde a «Presupuesto base de licitación»?
+A) solo candidatos seleccionados por solvencia presentan oferta sin negociación
+B) adquisición ordinaria de bienes muebles de serie
+C) gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+D) límite máximo de gasto comprometible con IVA salvo disposición en contrario
+Clave para después del intento · D · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+
+C1-T19-039 · Contratos públicos · Identifica en este orden los dos elementos.
+1. límite máximo de gasto comprometible con IVA salvo disposición en contrario
+2. solo candidatos seleccionados por solvencia presentan oferta sin negociación
+A) Procedimiento restringido · Presupuesto base de licitación
+B) Presupuesto base de licitación · Concesión de servicios
+C) Presupuesto base de licitación · Procedimiento restringido
+D) Suministro · Procedimiento restringido
+Clave para después del intento · C · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+
+C1-T19-040 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• límite máximo de gasto comprometible con IVA salvo disposición en contrario
+• adquisición ordinaria de bienes muebles de serie
+A) Valor estimado · Suministro
+B) Presupuesto base de licitación · Suministro
+C) Presupuesto base de licitación · Procedimiento restringido
+D) Procedimiento restringido · Valor estimado
+Clave para después del intento · B · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario · Suministro → adquisición ordinaria de bienes muebles de serie
+
+C1-T19-041 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Presupuesto base de licitación · Procedimiento restringido · Suministro · Valor estimado
+A) Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+B) Presupuesto base de licitación → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+C) Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+D) Suministro → adquisición ordinaria de bienes muebles de serie
+Clave para después del intento · B · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+
+C1-T19-042 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de servicios · Presupuesto base de licitación · Procedimiento restringido · Suministro
+A) Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+B) Procedimiento restringido → adquisición ordinaria de bienes muebles de serie
+C) Suministro → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+D) Concesión de servicios → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+Clave para después del intento · A · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación · Suministro → adquisición ordinaria de bienes muebles de serie · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+
+C1-T19-043 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+estimación sin IVA que incorpora eventuales prórrogas y opciones
+A) Precio del contrato
+B) Mesa de contratación
+C) Servicios
+D) Valor estimado
+Clave para después del intento · D · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+
+C1-T19-044 · Contratos públicos · ¿Qué corresponde a «Valor estimado»?
+A) órgano de asistencia técnica especializada a la contratación
+B) prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+C) estimación sin IVA que incorpora eventuales prórrogas y opciones
+D) combina prestaciones propias de contratos de distinta clase
+Clave para después del intento · C · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+
+C1-T19-045 · Contratos públicos · Identifica en este orden los dos elementos.
+1. estimación sin IVA que incorpora eventuales prórrogas y opciones
+2. órgano de asistencia técnica especializada a la contratación
+A) Mesa de contratación · Valor estimado
+B) Valor estimado · Contrato mixto
+C) Valor estimado · Mesa de contratación
+D) Servicios · Mesa de contratación
+Clave para después del intento · C · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones · Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+
+C1-T19-046 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• estimación sin IVA que incorpora eventuales prórrogas y opciones
+• prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+A) Precio del contrato · Servicios
+B) Valor estimado · Servicios
+C) Valor estimado · Mesa de contratación
+D) Mesa de contratación · Precio del contrato
+Clave para después del intento · B · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+C1-T19-047 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Mesa de contratación · Precio del contrato · Servicios · Valor estimado
+A) Valor estimado → combina prestaciones propias de contratos de distinta clase
+B) Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+C) Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+D) Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+Clave para después del intento · A · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones · Contrato mixto → combina prestaciones propias de contratos de distinta clase
+
+C1-T19-048 · Contratos públicos · Selecciona la única correspondencia correcta.
+Contrato mixto · Mesa de contratación · Servicios · Valor estimado
+A) Mesa de contratación → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+B) Servicios → combina prestaciones propias de contratos de distinta clase
+C) Contrato mixto → órgano de asistencia técnica especializada a la contratación
+D) Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+Clave para después del intento · D · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones · Mesa de contratación → órgano de asistencia técnica especializada a la contratación · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación · Contrato mixto → combina prestaciones propias de contratos de distinta clase
+
+C1-T19-049 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+contraprestación cierta que se abona al contratista según prestación realizada
+A) Pliego técnico
+B) Perfil de contratante
+C) Concesión de obras
+D) Precio del contrato
+Clave para después del intento · D · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+
+C1-T19-050 · Contratos públicos · ¿Qué corresponde a «Precio del contrato»?
+A) espacio en internet que agrupa información de la actividad contractual
+B) construcción con derecho de explotación y transferencia de riesgo operacional
+C) contraprestación cierta que se abona al contratista según prestación realizada
+D) límite máximo de gasto comprometible con IVA salvo disposición en contrario
+Clave para después del intento · C · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+
+C1-T19-051 · Contratos públicos · Identifica en este orden los dos elementos.
+1. contraprestación cierta que se abona al contratista según prestación realizada
+2. espacio en internet que agrupa información de la actividad contractual
+A) Perfil de contratante · Precio del contrato
+B) Precio del contrato · Perfil de contratante
+C) Precio del contrato · Presupuesto base de licitación
+D) Concesión de obras · Perfil de contratante
+Clave para después del intento · B · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+
+C1-T19-052 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• contraprestación cierta que se abona al contratista según prestación realizada
+• construcción con derecho de explotación y transferencia de riesgo operacional
+A) Precio del contrato · Concesión de obras
+B) Pliego técnico · Concesión de obras
+C) Precio del contrato · Perfil de contratante
+D) Perfil de contratante · Pliego técnico
+Clave para después del intento · A · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+
+C1-T19-053 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión de obras · Perfil de contratante · Pliego técnico · Precio del contrato
+A) Precio del contrato → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+B) Pliego técnico → define las especificaciones del objeto contratado
+C) Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+D) Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+Clave para después del intento · A · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+
+C1-T19-054 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de obras · Perfil de contratante · Precio del contrato · Presupuesto base de licitación
+A) Perfil de contratante → construcción con derecho de explotación y transferencia de riesgo operacional
+B) Concesión de obras → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+C) Presupuesto base de licitación → espacio en internet que agrupa información de la actividad contractual
+D) Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+Clave para después del intento · D · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+
+C1-T19-055 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+define las especificaciones del objeto contratado
+A) Pliego administrativo particular
+B) Garantía definitiva
+C) Pliego técnico
+D) Concesión de servicios
+Clave para después del intento · C · Pliego técnico → define las especificaciones del objeto contratado
+
+C1-T19-056 · Contratos públicos · ¿Qué corresponde a «Pliego técnico»?
+A) asegura el cumplimiento del adjudicatario en los supuestos previstos
+B) define las especificaciones del objeto contratado
+C) gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+D) estimación sin IVA que incorpora eventuales prórrogas y opciones
+Clave para después del intento · B · Pliego técnico → define las especificaciones del objeto contratado
+
+C1-T19-057 · Contratos públicos · Identifica en este orden los dos elementos.
+1. define las especificaciones del objeto contratado
+2. asegura el cumplimiento del adjudicatario en los supuestos previstos
+A) Garantía definitiva · Pliego técnico
+B) Pliego técnico · Garantía definitiva
+C) Pliego técnico · Valor estimado
+D) Concesión de servicios · Garantía definitiva
+Clave para después del intento · B · Pliego técnico → define las especificaciones del objeto contratado · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+
+C1-T19-058 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• define las especificaciones del objeto contratado
+• gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+A) Pliego técnico · Concesión de servicios
+B) Pliego administrativo particular · Concesión de servicios
+C) Pliego técnico · Garantía definitiva
+D) Garantía definitiva · Pliego administrativo particular
+Clave para después del intento · A · Pliego técnico → define las especificaciones del objeto contratado · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+
+C1-T19-059 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión de servicios · Garantía definitiva · Pliego administrativo particular · Pliego técnico
+A) Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+B) Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+C) Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+D) Pliego técnico → estimación sin IVA que incorpora eventuales prórrogas y opciones
+Clave para después del intento · D · Pliego técnico → define las especificaciones del objeto contratado · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+
+C1-T19-060 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de servicios · Garantía definitiva · Pliego técnico · Valor estimado
+A) Garantía definitiva → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+B) Concesión de servicios → estimación sin IVA que incorpora eventuales prórrogas y opciones
+C) Pliego técnico → define las especificaciones del objeto contratado
+D) Valor estimado → asegura el cumplimiento del adjudicatario en los supuestos previstos
+Clave para después del intento · C · Pliego técnico → define las especificaciones del objeto contratado · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+
+C1-T19-061 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+A) Procedimiento abierto
+B) Obras
+C) Pliego administrativo particular
+D) Contrato mixto
+Clave para después del intento · C · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+
+C1-T19-062 · Contratos públicos · ¿Qué corresponde a «Pliego administrativo particular»?
+A) ejecución de una construcción que cumple una función económica o técnica
+B) establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+C) combina prestaciones propias de contratos de distinta clase
+D) contraprestación cierta que se abona al contratista según prestación realizada
+Clave para después del intento · B · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+
+C1-T19-063 · Contratos públicos · Identifica en este orden los dos elementos.
+1. establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+2. ejecución de una construcción que cumple una función económica o técnica
+A) Pliego administrativo particular · Obras
+B) Obras · Pliego administrativo particular
+C) Pliego administrativo particular · Precio del contrato
+D) Contrato mixto · Obras
+Clave para después del intento · A · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación · Obras → ejecución de una construcción que cumple una función económica o técnica
+
+C1-T19-064 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+• combina prestaciones propias de contratos de distinta clase
+A) Procedimiento abierto · Contrato mixto
+B) Pliego administrativo particular · Obras
+C) Obras · Procedimiento abierto
+D) Pliego administrativo particular · Contrato mixto
+Clave para después del intento · D · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación · Contrato mixto → combina prestaciones propias de contratos de distinta clase
+
+C1-T19-065 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Contrato mixto · Obras · Pliego administrativo particular · Procedimiento abierto
+A) Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+B) Obras → ejecución de una construcción que cumple una función económica o técnica
+C) Contrato mixto → combina prestaciones propias de contratos de distinta clase
+D) Pliego administrativo particular → contraprestación cierta que se abona al contratista según prestación realizada
+Clave para después del intento · D · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+
+C1-T19-066 · Contratos públicos · Selecciona la única correspondencia correcta.
+Contrato mixto · Obras · Pliego administrativo particular · Precio del contrato
+A) Obras → combina prestaciones propias de contratos de distinta clase
+B) Contrato mixto → contraprestación cierta que se abona al contratista según prestación realizada
+C) Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+D) Precio del contrato → ejecución de una construcción que cumple una función económica o técnica
+Clave para después del intento · C · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación · Obras → ejecución de una construcción que cumple una función económica o técnica · Contrato mixto → combina prestaciones propias de contratos de distinta clase · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+
+C1-T19-067 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+cualquier empresario interesado presenta oferta sin negociación
+A) Procedimiento restringido
+B) Procedimiento abierto
+C) Suministro
+D) Presupuesto base de licitación
+Clave para después del intento · B · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+
+C1-T19-068 · Contratos públicos · ¿Qué corresponde a «Procedimiento abierto»?
+A) cualquier empresario interesado presenta oferta sin negociación
+B) adquisición ordinaria de bienes muebles de serie
+C) límite máximo de gasto comprometible con IVA salvo disposición en contrario
+D) define las especificaciones del objeto contratado
+Clave para después del intento · A · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+
+C1-T19-069 · Contratos públicos · Identifica en este orden los dos elementos.
+1. cualquier empresario interesado presenta oferta sin negociación
+2. adquisición ordinaria de bienes muebles de serie
+A) Procedimiento abierto · Suministro
+B) Suministro · Procedimiento abierto
+C) Procedimiento abierto · Pliego técnico
+D) Presupuesto base de licitación · Suministro
+Clave para después del intento · A · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación · Suministro → adquisición ordinaria de bienes muebles de serie
+
+C1-T19-070 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cualquier empresario interesado presenta oferta sin negociación
+• límite máximo de gasto comprometible con IVA salvo disposición en contrario
+A) Procedimiento restringido · Presupuesto base de licitación
+B) Procedimiento abierto · Suministro
+C) Suministro · Procedimiento restringido
+D) Procedimiento abierto · Presupuesto base de licitación
+Clave para después del intento · D · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+
+C1-T19-071 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Presupuesto base de licitación · Procedimiento abierto · Procedimiento restringido · Suministro
+A) Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+B) Suministro → adquisición ordinaria de bienes muebles de serie
+C) Procedimiento abierto → define las especificaciones del objeto contratado
+D) Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+Clave para después del intento · C · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación · Pliego técnico → define las especificaciones del objeto contratado
+
+C1-T19-072 · Contratos públicos · Selecciona la única correspondencia correcta.
+Pliego técnico · Presupuesto base de licitación · Procedimiento abierto · Suministro
+A) Suministro → límite máximo de gasto comprometible con IVA salvo disposición en contrario
+B) Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+C) Presupuesto base de licitación → define las especificaciones del objeto contratado
+D) Pliego técnico → adquisición ordinaria de bienes muebles de serie
+Clave para después del intento · B · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación · Suministro → adquisición ordinaria de bienes muebles de serie · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario · Pliego técnico → define las especificaciones del objeto contratado
+
+C1-T19-073 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+solo candidatos seleccionados por solvencia presentan oferta sin negociación
+A) Mesa de contratación
+B) Procedimiento restringido
+C) Servicios
+D) Valor estimado
+Clave para después del intento · B · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+
+C1-T19-074 · Contratos públicos · ¿Qué corresponde a «Procedimiento restringido»?
+A) solo candidatos seleccionados por solvencia presentan oferta sin negociación
+B) prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+C) estimación sin IVA que incorpora eventuales prórrogas y opciones
+D) establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+Clave para después del intento · A · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+
+C1-T19-075 · Contratos públicos · Identifica en este orden los dos elementos.
+1. solo candidatos seleccionados por solvencia presentan oferta sin negociación
+2. prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+A) Servicios · Procedimiento restringido
+B) Procedimiento restringido · Pliego administrativo particular
+C) Valor estimado · Servicios
+D) Procedimiento restringido · Servicios
+Clave para después del intento · D · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+C1-T19-076 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• solo candidatos seleccionados por solvencia presentan oferta sin negociación
+• estimación sin IVA que incorpora eventuales prórrogas y opciones
+A) Mesa de contratación · Valor estimado
+B) Procedimiento restringido · Servicios
+C) Procedimiento restringido · Valor estimado
+D) Servicios · Mesa de contratación
+Clave para después del intento · C · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+
+C1-T19-077 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Mesa de contratación · Procedimiento restringido · Servicios · Valor estimado
+A) Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+B) Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+C) Procedimiento restringido → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+D) Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones
+Clave para después del intento · C · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+
+C1-T19-078 · Contratos públicos · Selecciona la única correspondencia correcta.
+Pliego administrativo particular · Procedimiento restringido · Servicios · Valor estimado
+A) Servicios → estimación sin IVA que incorpora eventuales prórrogas y opciones
+B) Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+C) Valor estimado → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+D) Pliego administrativo particular → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+Clave para después del intento · B · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+
+C1-T19-079 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+órgano de asistencia técnica especializada a la contratación
+A) Mesa de contratación
+B) Perfil de contratante
+C) Concesión de obras
+D) Precio del contrato
+Clave para después del intento · A · Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+
+C1-T19-080 · Contratos públicos · ¿Qué corresponde a «Mesa de contratación»?
+A) construcción con derecho de explotación y transferencia de riesgo operacional
+B) contraprestación cierta que se abona al contratista según prestación realizada
+C) cualquier empresario interesado presenta oferta sin negociación
+D) órgano de asistencia técnica especializada a la contratación
+Clave para después del intento · D · Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+
+C1-T19-081 · Contratos públicos · Identifica en este orden los dos elementos.
+1. órgano de asistencia técnica especializada a la contratación
+2. construcción con derecho de explotación y transferencia de riesgo operacional
+A) Concesión de obras · Mesa de contratación
+B) Mesa de contratación · Procedimiento abierto
+C) Precio del contrato · Concesión de obras
+D) Mesa de contratación · Concesión de obras
+Clave para después del intento · D · Mesa de contratación → órgano de asistencia técnica especializada a la contratación · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+
+C1-T19-082 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• órgano de asistencia técnica especializada a la contratación
+• contraprestación cierta que se abona al contratista según prestación realizada
+A) Perfil de contratante · Precio del contrato
+B) Mesa de contratación · Concesión de obras
+C) Mesa de contratación · Precio del contrato
+D) Concesión de obras · Perfil de contratante
+Clave para después del intento · C · Mesa de contratación → órgano de asistencia técnica especializada a la contratación · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+
+C1-T19-083 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión de obras · Mesa de contratación · Perfil de contratante · Precio del contrato
+A) Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+B) Mesa de contratación → cualquier empresario interesado presenta oferta sin negociación
+C) Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+D) Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada
+Clave para después del intento · B · Mesa de contratación → órgano de asistencia técnica especializada a la contratación · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+
+C1-T19-084 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de obras · Mesa de contratación · Precio del contrato · Procedimiento abierto
+A) Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+B) Concesión de obras → contraprestación cierta que se abona al contratista según prestación realizada
+C) Precio del contrato → cualquier empresario interesado presenta oferta sin negociación
+D) Procedimiento abierto → construcción con derecho de explotación y transferencia de riesgo operacional
+Clave para después del intento · A · Mesa de contratación → órgano de asistencia técnica especializada a la contratación · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional · Precio del contrato → contraprestación cierta que se abona al contratista según prestación realizada · Procedimiento abierto → cualquier empresario interesado presenta oferta sin negociación
+
+C1-T19-085 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+espacio en internet que agrupa información de la actividad contractual
+A) Perfil de contratante
+B) Garantía definitiva
+C) Concesión de servicios
+D) Pliego técnico
+Clave para después del intento · A · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+
+C1-T19-086 · Contratos públicos · ¿Qué corresponde a «Perfil de contratante»?
+A) gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+B) define las especificaciones del objeto contratado
+C) solo candidatos seleccionados por solvencia presentan oferta sin negociación
+D) espacio en internet que agrupa información de la actividad contractual
+Clave para después del intento · D · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+
+C1-T19-087 · Contratos públicos · Identifica en este orden los dos elementos.
+1. espacio en internet que agrupa información de la actividad contractual
+2. gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+A) Concesión de servicios · Perfil de contratante
+B) Perfil de contratante · Procedimiento restringido
+C) Perfil de contratante · Concesión de servicios
+D) Pliego técnico · Concesión de servicios
+Clave para después del intento · C · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+
+C1-T19-088 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• espacio en internet que agrupa información de la actividad contractual
+• define las especificaciones del objeto contratado
+A) Garantía definitiva · Pliego técnico
+B) Perfil de contratante · Pliego técnico
+C) Perfil de contratante · Concesión de servicios
+D) Concesión de servicios · Garantía definitiva
+Clave para después del intento · B · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual · Pliego técnico → define las especificaciones del objeto contratado
+
+C1-T19-089 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión de servicios · Garantía definitiva · Perfil de contratante · Pliego técnico
+A) Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+B) Perfil de contratante → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+C) Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+D) Pliego técnico → define las especificaciones del objeto contratado
+Clave para después del intento · B · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+
+C1-T19-090 · Contratos públicos · Selecciona la única correspondencia correcta.
+Concesión de servicios · Perfil de contratante · Pliego técnico · Procedimiento restringido
+A) Perfil de contratante → espacio en internet que agrupa información de la actividad contractual
+B) Concesión de servicios → define las especificaciones del objeto contratado
+C) Pliego técnico → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+D) Procedimiento restringido → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+Clave para después del intento · A · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional · Pliego técnico → define las especificaciones del objeto contratado · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación
+
+C1-T19-091 · Contratos públicos · ¿Qué opción corresponde a esta descripción?
+asegura el cumplimiento del adjudicatario en los supuestos previstos
+A) Obras
+B) Contrato mixto
+C) Pliego administrativo particular
+D) Garantía definitiva
+Clave para después del intento · D · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+
+C1-T19-092 · Contratos públicos · ¿Qué corresponde a «Garantía definitiva»?
+A) combina prestaciones propias de contratos de distinta clase
+B) establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+C) asegura el cumplimiento del adjudicatario en los supuestos previstos
+D) órgano de asistencia técnica especializada a la contratación
+Clave para después del intento · C · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+
+C1-T19-093 · Contratos públicos · Identifica en este orden los dos elementos.
+1. asegura el cumplimiento del adjudicatario en los supuestos previstos
+2. combina prestaciones propias de contratos de distinta clase
+A) Contrato mixto · Garantía definitiva
+B) Garantía definitiva · Mesa de contratación
+C) Garantía definitiva · Contrato mixto
+D) Pliego administrativo particular · Contrato mixto
+Clave para después del intento · C · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos · Contrato mixto → combina prestaciones propias de contratos de distinta clase
+
+C1-T19-094 · Contratos públicos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• asegura el cumplimiento del adjudicatario en los supuestos previstos
+• establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+A) Obras · Pliego administrativo particular
+B) Garantía definitiva · Pliego administrativo particular
+C) Garantía definitiva · Contrato mixto
+D) Contrato mixto · Obras
+Clave para después del intento · B · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+
+C1-T19-095 · Contratos públicos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Contrato mixto · Garantía definitiva · Obras · Pliego administrativo particular
+A) Garantía definitiva → órgano de asistencia técnica especializada a la contratación
+B) Obras → ejecución de una construcción que cumple una función económica o técnica
+C) Contrato mixto → combina prestaciones propias de contratos de distinta clase
+D) Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+Clave para después del intento · A · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos · Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+
+C1-T19-096 · Contratos públicos · Selecciona la única correspondencia correcta.
+Contrato mixto · Garantía definitiva · Mesa de contratación · Pliego administrativo particular
+A) Contrato mixto → establece derechos y obligaciones específicos de las partes y criterios de adjudicación
+B) Pliego administrativo particular → órgano de asistencia técnica especializada a la contratación
+C) Mesa de contratación → combina prestaciones propias de contratos de distinta clase
+D) Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos
+Clave para después del intento · D · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos · Contrato mixto → combina prestaciones propias de contratos de distinta clase · Pliego administrativo particular → establece derechos y obligaciones específicos de las partes y criterios de adjudicación · Mesa de contratación → órgano de asistencia técnica especializada a la contratación
+
+C1-T19-097 · Contratos públicos · Ordena los conceptos según estas tres pistas.
+1. gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional
+2. solo candidatos seleccionados por solvencia presentan oferta sin negociación
+3. ejecución de una construcción que cumple una función económica o técnica
+A) Obras · Procedimiento restringido · Concesión de servicios
+B) Concesión de servicios · Obras · Procedimiento restringido
+C) Concesión de servicios · Precio del contrato · Obras
+D) Concesión de servicios · Procedimiento restringido · Obras
+Clave para después del intento · D · Concesión de servicios → gestión de servicio de titularidad o competencia pública con transferencia del riesgo operacional · Procedimiento restringido → solo candidatos seleccionados por solvencia presentan oferta sin negociación · Obras → ejecución de una construcción que cumple una función económica o técnica
+
+C1-T19-098 · Contratos públicos · Ordena los conceptos según estas tres pistas.
+1. combina prestaciones propias de contratos de distinta clase
+2. órgano de asistencia técnica especializada a la contratación
+3. adquisición ordinaria de bienes muebles de serie
+A) Suministro · Mesa de contratación · Contrato mixto
+B) Contrato mixto · Suministro · Mesa de contratación
+C) Contrato mixto · Mesa de contratación · Suministro
+D) Contrato mixto · Pliego técnico · Suministro
+Clave para después del intento · C · Contrato mixto → combina prestaciones propias de contratos de distinta clase · Mesa de contratación → órgano de asistencia técnica especializada a la contratación · Suministro → adquisición ordinaria de bienes muebles de serie
+
+C1-T19-099 · Contratos públicos · Ordena los conceptos según estas tres pistas.
+1. límite máximo de gasto comprometible con IVA salvo disposición en contrario
+2. espacio en internet que agrupa información de la actividad contractual
+3. prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+A) Servicios · Perfil de contratante · Presupuesto base de licitación
+B) Presupuesto base de licitación · Perfil de contratante · Servicios
+C) Presupuesto base de licitación · Servicios · Perfil de contratante
+D) Presupuesto base de licitación · Pliego administrativo particular · Servicios
+Clave para después del intento · B · Presupuesto base de licitación → límite máximo de gasto comprometible con IVA salvo disposición en contrario · Perfil de contratante → espacio en internet que agrupa información de la actividad contractual · Servicios → prestación de hacer distinta de obra o suministro sin transferencia de riesgo de explotación
+
+C1-T19-100 · Contratos públicos · Ordena los conceptos según estas tres pistas.
+1. estimación sin IVA que incorpora eventuales prórrogas y opciones
+2. asegura el cumplimiento del adjudicatario en los supuestos previstos
+3. construcción con derecho de explotación y transferencia de riesgo operacional
+A) Valor estimado · Garantía definitiva · Concesión de obras
+B) Concesión de obras · Garantía definitiva · Valor estimado
+C) Valor estimado · Concesión de obras · Garantía definitiva
+D) Valor estimado · Procedimiento abierto · Concesión de obras
+Clave para después del intento · A · Valor estimado → estimación sin IVA que incorpora eventuales prórrogas y opciones · Garantía definitiva → asegura el cumplimiento del adjudicatario en los supuestos previstos · Concesión de obras → construcción con derecho de explotación y transferencia de riesgo operacional
+
+Fuentes del tema
+
+Ley 9/2017 · art. 13 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-5
+
+Ley 9/2017 · art. 14 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-6
+
+Ley 9/2017 · art. 15 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-7
+
+Ley 9/2017 · art. 16 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8
+
+Ley 9/2017 · art. 17 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9
+
+Ley 9/2017 · art. 18 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-10
+
+Ley 9/2017 · art. 63 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a6-5
+
+Ley 9/2017 · art. 100 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-12
+
+Ley 9/2017 · art. 101 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13
+
+Ley 9/2017 · art. 102 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-14
+
+Ley 9/2017 · art. 107 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-19
+
+Ley 9/2017 · art. 122 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-34
+
+Ley 9/2017 · art. 124 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-36
+
+Ley 9/2017 · art. 156 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-68
+
+Ley 9/2017 · art. 160 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-72
+
+Ley 9/2017 · art. 326 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-38

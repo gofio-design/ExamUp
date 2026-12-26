@@ -1,0 +1,930 @@
+Tema 37 · Contratos y subvenciones
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Ley 38/2003 · arts. 11 a 37 y Ley 9/2017 · arts. 100, 101, 198 y 240
+
+Beneficiario:realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+Entidad colaboradora:actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+Bases reguladoras:norma que establece el régimen de concesión de la subvención
+
+Convocatoria de ayudas:acto que inicia de oficio el procedimiento competitivo
+
+Concurrencia competitiva:comparación y prelación de solicitudes según criterios fijados
+
+Concesión directa:procedimiento posible para subvenciones nominativas presupuestarias
+
+Justificación:acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+
+Cuenta justificativa:modalidad de rendición que acredita actividades y gastos realizados
+
+Reintegro:devolución por incumplimiento con intereses en los casos legales
+
+Pago anticipado de subvención:entrega de fondos previa a justificar para financiar actuaciones
+
+Pago a cuenta de subvención:abono fraccionado conforme al ritmo de ejecución y justificación parcial
+
+Subcontratación de actividad subvencionada:concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+
+Valor estimado de contrato:cálculo sin IVA que contempla prórrogas y opciones
+
+Presupuesto base de licitación:límite de gasto de la licitación con IVA salvo excepción
+
+Certificación de obra:acredita obra ejecutada para abono a cuenta
+
+Factura del contratista:documento de facturación por la prestación efectuada
+
+Práctica oral
+
+C1-T37-001 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+realiza la actividad o se encuentra en la situación que legitima la ayuda
+A) Entidad colaboradora
+B) Beneficiario
+C) Justificación
+D) Subcontratación de actividad subvencionada
+Clave para después del intento · B · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+C1-T37-002 · Contratos y subvenciones · ¿Qué corresponde a «Beneficiario»?
+A) realiza la actividad o se encuentra en la situación que legitima la ayuda
+B) acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+C) concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+D) acredita obra ejecutada para abono a cuenta
+Clave para después del intento · A · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+C1-T37-003 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. realiza la actividad o se encuentra en la situación que legitima la ayuda
+2. acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+A) Justificación · Beneficiario
+B) Beneficiario · Certificación de obra
+C) Subcontratación de actividad subvencionada · Justificación
+D) Beneficiario · Justificación
+Clave para después del intento · D · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+
+C1-T37-004 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• realiza la actividad o se encuentra en la situación que legitima la ayuda
+• concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+A) Entidad colaboradora · Subcontratación de actividad subvencionada
+B) Beneficiario · Justificación
+C) Beneficiario · Subcontratación de actividad subvencionada
+D) Justificación · Entidad colaboradora
+Clave para después del intento · C · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+
+C1-T37-005 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Beneficiario · Entidad colaboradora · Justificación · Subcontratación de actividad subvencionada
+A) Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+B) Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+C) Beneficiario → acredita obra ejecutada para abono a cuenta
+D) Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+Clave para después del intento · C · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda · Certificación de obra → acredita obra ejecutada para abono a cuenta
+
+C1-T37-006 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Beneficiario · Certificación de obra · Justificación · Subcontratación de actividad subvencionada
+A) Justificación → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+B) Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+C) Subcontratación de actividad subvencionada → acredita obra ejecutada para abono a cuenta
+D) Certificación de obra → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+Clave para después del intento · B · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos · Certificación de obra → acredita obra ejecutada para abono a cuenta
+
+C1-T37-007 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+actúa por cuenta del órgano concedente en la gestión de la ayuda
+A) Entidad colaboradora
+B) Bases reguladoras
+C) Cuenta justificativa
+D) Valor estimado de contrato
+Clave para después del intento · A · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+C1-T37-008 · Contratos y subvenciones · ¿Qué corresponde a «Entidad colaboradora»?
+A) modalidad de rendición que acredita actividades y gastos realizados
+B) cálculo sin IVA que contempla prórrogas y opciones
+C) documento de facturación por la prestación efectuada
+D) actúa por cuenta del órgano concedente en la gestión de la ayuda
+Clave para después del intento · D · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+C1-T37-009 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. actúa por cuenta del órgano concedente en la gestión de la ayuda
+2. modalidad de rendición que acredita actividades y gastos realizados
+A) Cuenta justificativa · Entidad colaboradora
+B) Entidad colaboradora · Factura del contratista
+C) Valor estimado de contrato · Cuenta justificativa
+D) Entidad colaboradora · Cuenta justificativa
+Clave para después del intento · D · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+
+C1-T37-010 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• actúa por cuenta del órgano concedente en la gestión de la ayuda
+• cálculo sin IVA que contempla prórrogas y opciones
+A) Bases reguladoras · Valor estimado de contrato
+B) Entidad colaboradora · Cuenta justificativa
+C) Entidad colaboradora · Valor estimado de contrato
+D) Cuenta justificativa · Bases reguladoras
+Clave para después del intento · C · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+
+C1-T37-011 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bases reguladoras · Cuenta justificativa · Entidad colaboradora · Valor estimado de contrato
+A) Bases reguladoras → norma que establece el régimen de concesión de la subvención
+B) Entidad colaboradora → documento de facturación por la prestación efectuada
+C) Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+D) Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+Clave para después del intento · B · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda · Factura del contratista → documento de facturación por la prestación efectuada
+
+C1-T37-012 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Cuenta justificativa · Entidad colaboradora · Factura del contratista · Valor estimado de contrato
+A) Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+B) Cuenta justificativa → cálculo sin IVA que contempla prórrogas y opciones
+C) Valor estimado de contrato → documento de facturación por la prestación efectuada
+D) Factura del contratista → modalidad de rendición que acredita actividades y gastos realizados
+Clave para después del intento · A · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones · Factura del contratista → documento de facturación por la prestación efectuada
+
+C1-T37-013 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+norma que establece el régimen de concesión de la subvención
+A) Bases reguladoras
+B) Convocatoria de ayudas
+C) Reintegro
+D) Presupuesto base de licitación
+Clave para después del intento · A · Bases reguladoras → norma que establece el régimen de concesión de la subvención
+
+C1-T37-014 · Contratos y subvenciones · ¿Qué corresponde a «Bases reguladoras»?
+A) devolución por incumplimiento con intereses en los casos legales
+B) límite de gasto de la licitación con IVA salvo excepción
+C) realiza la actividad o se encuentra en la situación que legitima la ayuda
+D) norma que establece el régimen de concesión de la subvención
+Clave para después del intento · D · Bases reguladoras → norma que establece el régimen de concesión de la subvención
+
+C1-T37-015 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. norma que establece el régimen de concesión de la subvención
+2. devolución por incumplimiento con intereses en los casos legales
+A) Reintegro · Bases reguladoras
+B) Bases reguladoras · Beneficiario
+C) Bases reguladoras · Reintegro
+D) Presupuesto base de licitación · Reintegro
+Clave para después del intento · C · Bases reguladoras → norma que establece el régimen de concesión de la subvención · Reintegro → devolución por incumplimiento con intereses en los casos legales
+
+C1-T37-016 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• norma que establece el régimen de concesión de la subvención
+• límite de gasto de la licitación con IVA salvo excepción
+A) Convocatoria de ayudas · Presupuesto base de licitación
+B) Bases reguladoras · Presupuesto base de licitación
+C) Bases reguladoras · Reintegro
+D) Reintegro · Convocatoria de ayudas
+Clave para después del intento · B · Bases reguladoras → norma que establece el régimen de concesión de la subvención · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+
+C1-T37-017 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bases reguladoras · Convocatoria de ayudas · Presupuesto base de licitación · Reintegro
+A) Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+B) Bases reguladoras → realiza la actividad o se encuentra en la situación que legitima la ayuda
+C) Reintegro → devolución por incumplimiento con intereses en los casos legales
+D) Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+Clave para después del intento · B · Bases reguladoras → norma que establece el régimen de concesión de la subvención · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+C1-T37-018 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Bases reguladoras · Beneficiario · Presupuesto base de licitación · Reintegro
+A) Bases reguladoras → norma que establece el régimen de concesión de la subvención
+B) Reintegro → límite de gasto de la licitación con IVA salvo excepción
+C) Presupuesto base de licitación → realiza la actividad o se encuentra en la situación que legitima la ayuda
+D) Beneficiario → devolución por incumplimiento con intereses en los casos legales
+Clave para después del intento · A · Bases reguladoras → norma que establece el régimen de concesión de la subvención · Reintegro → devolución por incumplimiento con intereses en los casos legales · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+C1-T37-019 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+acto que inicia de oficio el procedimiento competitivo
+A) Concurrencia competitiva
+B) Pago anticipado de subvención
+C) Certificación de obra
+D) Convocatoria de ayudas
+Clave para después del intento · D · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+
+C1-T37-020 · Contratos y subvenciones · ¿Qué corresponde a «Convocatoria de ayudas»?
+A) entrega de fondos previa a justificar para financiar actuaciones
+B) acredita obra ejecutada para abono a cuenta
+C) acto que inicia de oficio el procedimiento competitivo
+D) actúa por cuenta del órgano concedente en la gestión de la ayuda
+Clave para después del intento · C · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+
+C1-T37-021 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. acto que inicia de oficio el procedimiento competitivo
+2. entrega de fondos previa a justificar para financiar actuaciones
+A) Pago anticipado de subvención · Convocatoria de ayudas
+B) Convocatoria de ayudas · Entidad colaboradora
+C) Convocatoria de ayudas · Pago anticipado de subvención
+D) Certificación de obra · Pago anticipado de subvención
+Clave para después del intento · C · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+
+C1-T37-022 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• acto que inicia de oficio el procedimiento competitivo
+• acredita obra ejecutada para abono a cuenta
+A) Concurrencia competitiva · Certificación de obra
+B) Convocatoria de ayudas · Certificación de obra
+C) Convocatoria de ayudas · Pago anticipado de subvención
+D) Pago anticipado de subvención · Concurrencia competitiva
+Clave para después del intento · B · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo · Certificación de obra → acredita obra ejecutada para abono a cuenta
+
+C1-T37-023 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Certificación de obra · Concurrencia competitiva · Convocatoria de ayudas · Pago anticipado de subvención
+A) Convocatoria de ayudas → actúa por cuenta del órgano concedente en la gestión de la ayuda
+B) Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+C) Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+D) Certificación de obra → acredita obra ejecutada para abono a cuenta
+Clave para después del intento · A · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+C1-T37-024 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Certificación de obra · Convocatoria de ayudas · Entidad colaboradora · Pago anticipado de subvención
+A) Pago anticipado de subvención → acredita obra ejecutada para abono a cuenta
+B) Certificación de obra → actúa por cuenta del órgano concedente en la gestión de la ayuda
+C) Entidad colaboradora → entrega de fondos previa a justificar para financiar actuaciones
+D) Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+Clave para después del intento · D · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones · Certificación de obra → acredita obra ejecutada para abono a cuenta · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+C1-T37-025 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+comparación y prelación de solicitudes según criterios fijados
+A) Concesión directa
+B) Pago a cuenta de subvención
+C) Factura del contratista
+D) Concurrencia competitiva
+Clave para después del intento · D · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+
+C1-T37-026 · Contratos y subvenciones · ¿Qué corresponde a «Concurrencia competitiva»?
+A) abono fraccionado conforme al ritmo de ejecución y justificación parcial
+B) documento de facturación por la prestación efectuada
+C) comparación y prelación de solicitudes según criterios fijados
+D) norma que establece el régimen de concesión de la subvención
+Clave para después del intento · C · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+
+C1-T37-027 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. comparación y prelación de solicitudes según criterios fijados
+2. abono fraccionado conforme al ritmo de ejecución y justificación parcial
+A) Pago a cuenta de subvención · Concurrencia competitiva
+B) Concurrencia competitiva · Pago a cuenta de subvención
+C) Concurrencia competitiva · Bases reguladoras
+D) Factura del contratista · Pago a cuenta de subvención
+Clave para después del intento · B · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+
+C1-T37-028 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• comparación y prelación de solicitudes según criterios fijados
+• documento de facturación por la prestación efectuada
+A) Concurrencia competitiva · Factura del contratista
+B) Concesión directa · Factura del contratista
+C) Concurrencia competitiva · Pago a cuenta de subvención
+D) Pago a cuenta de subvención · Concesión directa
+Clave para después del intento · A · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados · Factura del contratista → documento de facturación por la prestación efectuada
+
+C1-T37-029 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concesión directa · Concurrencia competitiva · Factura del contratista · Pago a cuenta de subvención
+A) Concurrencia competitiva → norma que establece el régimen de concesión de la subvención
+B) Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+C) Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+D) Factura del contratista → documento de facturación por la prestación efectuada
+Clave para después del intento · A · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados · Bases reguladoras → norma que establece el régimen de concesión de la subvención
+
+C1-T37-030 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Bases reguladoras · Concurrencia competitiva · Factura del contratista · Pago a cuenta de subvención
+A) Pago a cuenta de subvención → documento de facturación por la prestación efectuada
+B) Factura del contratista → norma que establece el régimen de concesión de la subvención
+C) Bases reguladoras → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+D) Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+Clave para después del intento · D · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial · Factura del contratista → documento de facturación por la prestación efectuada · Bases reguladoras → norma que establece el régimen de concesión de la subvención
+
+C1-T37-031 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+procedimiento posible para subvenciones nominativas presupuestarias
+A) Justificación
+B) Subcontratación de actividad subvencionada
+C) Concesión directa
+D) Beneficiario
+Clave para después del intento · C · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+
+C1-T37-032 · Contratos y subvenciones · ¿Qué corresponde a «Concesión directa»?
+A) concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+B) procedimiento posible para subvenciones nominativas presupuestarias
+C) realiza la actividad o se encuentra en la situación que legitima la ayuda
+D) acto que inicia de oficio el procedimiento competitivo
+Clave para después del intento · B · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+
+C1-T37-033 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. procedimiento posible para subvenciones nominativas presupuestarias
+2. concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+A) Subcontratación de actividad subvencionada · Concesión directa
+B) Concesión directa · Subcontratación de actividad subvencionada
+C) Concesión directa · Convocatoria de ayudas
+D) Beneficiario · Subcontratación de actividad subvencionada
+Clave para después del intento · B · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+
+C1-T37-034 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• procedimiento posible para subvenciones nominativas presupuestarias
+• realiza la actividad o se encuentra en la situación que legitima la ayuda
+A) Concesión directa · Beneficiario
+B) Justificación · Beneficiario
+C) Concesión directa · Subcontratación de actividad subvencionada
+D) Subcontratación de actividad subvencionada · Justificación
+Clave para después del intento · A · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+C1-T37-035 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Beneficiario · Concesión directa · Justificación · Subcontratación de actividad subvencionada
+A) Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+B) Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+C) Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+D) Concesión directa → acto que inicia de oficio el procedimiento competitivo
+Clave para después del intento · D · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+
+C1-T37-036 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Beneficiario · Concesión directa · Convocatoria de ayudas · Subcontratación de actividad subvencionada
+A) Subcontratación de actividad subvencionada → realiza la actividad o se encuentra en la situación que legitima la ayuda
+B) Beneficiario → acto que inicia de oficio el procedimiento competitivo
+C) Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+D) Convocatoria de ayudas → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+Clave para después del intento · C · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+
+C1-T37-037 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+A) Cuenta justificativa
+B) Valor estimado de contrato
+C) Justificación
+D) Entidad colaboradora
+Clave para después del intento · C · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+
+C1-T37-038 · Contratos y subvenciones · ¿Qué corresponde a «Justificación»?
+A) cálculo sin IVA que contempla prórrogas y opciones
+B) acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+C) actúa por cuenta del órgano concedente en la gestión de la ayuda
+D) comparación y prelación de solicitudes según criterios fijados
+Clave para después del intento · B · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+
+C1-T37-039 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+2. cálculo sin IVA que contempla prórrogas y opciones
+A) Justificación · Valor estimado de contrato
+B) Valor estimado de contrato · Justificación
+C) Justificación · Concurrencia competitiva
+D) Entidad colaboradora · Valor estimado de contrato
+Clave para después del intento · A · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+
+C1-T37-040 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+• actúa por cuenta del órgano concedente en la gestión de la ayuda
+A) Cuenta justificativa · Entidad colaboradora
+B) Justificación · Valor estimado de contrato
+C) Valor estimado de contrato · Cuenta justificativa
+D) Justificación · Entidad colaboradora
+Clave para después del intento · D · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+C1-T37-041 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cuenta justificativa · Entidad colaboradora · Justificación · Valor estimado de contrato
+A) Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+B) Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+C) Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+D) Justificación → comparación y prelación de solicitudes según criterios fijados
+Clave para después del intento · D · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+
+C1-T37-042 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Concurrencia competitiva · Entidad colaboradora · Justificación · Valor estimado de contrato
+A) Valor estimado de contrato → actúa por cuenta del órgano concedente en la gestión de la ayuda
+B) Entidad colaboradora → comparación y prelación de solicitudes según criterios fijados
+C) Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+D) Concurrencia competitiva → cálculo sin IVA que contempla prórrogas y opciones
+Clave para después del intento · C · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+
+C1-T37-043 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+modalidad de rendición que acredita actividades y gastos realizados
+A) Reintegro
+B) Cuenta justificativa
+C) Presupuesto base de licitación
+D) Bases reguladoras
+Clave para después del intento · B · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+
+C1-T37-044 · Contratos y subvenciones · ¿Qué corresponde a «Cuenta justificativa»?
+A) modalidad de rendición que acredita actividades y gastos realizados
+B) límite de gasto de la licitación con IVA salvo excepción
+C) norma que establece el régimen de concesión de la subvención
+D) procedimiento posible para subvenciones nominativas presupuestarias
+Clave para después del intento · A · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+
+C1-T37-045 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. modalidad de rendición que acredita actividades y gastos realizados
+2. límite de gasto de la licitación con IVA salvo excepción
+A) Cuenta justificativa · Presupuesto base de licitación
+B) Presupuesto base de licitación · Cuenta justificativa
+C) Cuenta justificativa · Concesión directa
+D) Bases reguladoras · Presupuesto base de licitación
+Clave para después del intento · A · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+
+C1-T37-046 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• modalidad de rendición que acredita actividades y gastos realizados
+• norma que establece el régimen de concesión de la subvención
+A) Reintegro · Bases reguladoras
+B) Cuenta justificativa · Presupuesto base de licitación
+C) Presupuesto base de licitación · Reintegro
+D) Cuenta justificativa · Bases reguladoras
+Clave para después del intento · D · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados · Bases reguladoras → norma que establece el régimen de concesión de la subvención
+
+C1-T37-047 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bases reguladoras · Cuenta justificativa · Presupuesto base de licitación · Reintegro
+A) Reintegro → devolución por incumplimiento con intereses en los casos legales
+B) Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+C) Cuenta justificativa → procedimiento posible para subvenciones nominativas presupuestarias
+D) Bases reguladoras → norma que establece el régimen de concesión de la subvención
+Clave para después del intento · C · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+
+C1-T37-048 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Bases reguladoras · Concesión directa · Cuenta justificativa · Presupuesto base de licitación
+A) Presupuesto base de licitación → norma que establece el régimen de concesión de la subvención
+B) Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+C) Bases reguladoras → procedimiento posible para subvenciones nominativas presupuestarias
+D) Concesión directa → límite de gasto de la licitación con IVA salvo excepción
+Clave para después del intento · B · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción · Bases reguladoras → norma que establece el régimen de concesión de la subvención · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+
+C1-T37-049 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+devolución por incumplimiento con intereses en los casos legales
+A) Pago anticipado de subvención
+B) Reintegro
+C) Certificación de obra
+D) Convocatoria de ayudas
+Clave para después del intento · B · Reintegro → devolución por incumplimiento con intereses en los casos legales
+
+C1-T37-050 · Contratos y subvenciones · ¿Qué corresponde a «Reintegro»?
+A) devolución por incumplimiento con intereses en los casos legales
+B) acredita obra ejecutada para abono a cuenta
+C) acto que inicia de oficio el procedimiento competitivo
+D) acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+Clave para después del intento · A · Reintegro → devolución por incumplimiento con intereses en los casos legales
+
+C1-T37-051 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. devolución por incumplimiento con intereses en los casos legales
+2. acredita obra ejecutada para abono a cuenta
+A) Certificación de obra · Reintegro
+B) Reintegro · Justificación
+C) Convocatoria de ayudas · Certificación de obra
+D) Reintegro · Certificación de obra
+Clave para después del intento · D · Reintegro → devolución por incumplimiento con intereses en los casos legales · Certificación de obra → acredita obra ejecutada para abono a cuenta
+
+C1-T37-052 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• devolución por incumplimiento con intereses en los casos legales
+• acto que inicia de oficio el procedimiento competitivo
+A) Pago anticipado de subvención · Convocatoria de ayudas
+B) Reintegro · Certificación de obra
+C) Reintegro · Convocatoria de ayudas
+D) Certificación de obra · Pago anticipado de subvención
+Clave para después del intento · C · Reintegro → devolución por incumplimiento con intereses en los casos legales · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+
+C1-T37-053 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Certificación de obra · Convocatoria de ayudas · Pago anticipado de subvención · Reintegro
+A) Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+B) Certificación de obra → acredita obra ejecutada para abono a cuenta
+C) Reintegro → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+D) Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+Clave para después del intento · C · Reintegro → devolución por incumplimiento con intereses en los casos legales · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+
+C1-T37-054 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Certificación de obra · Convocatoria de ayudas · Justificación · Reintegro
+A) Certificación de obra → acto que inicia de oficio el procedimiento competitivo
+B) Reintegro → devolución por incumplimiento con intereses en los casos legales
+C) Convocatoria de ayudas → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+D) Justificación → acredita obra ejecutada para abono a cuenta
+Clave para después del intento · B · Reintegro → devolución por incumplimiento con intereses en los casos legales · Certificación de obra → acredita obra ejecutada para abono a cuenta · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+
+C1-T37-055 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+entrega de fondos previa a justificar para financiar actuaciones
+A) Pago anticipado de subvención
+B) Pago a cuenta de subvención
+C) Factura del contratista
+D) Concurrencia competitiva
+Clave para después del intento · A · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+
+C1-T37-056 · Contratos y subvenciones · ¿Qué corresponde a «Pago anticipado de subvención»?
+A) documento de facturación por la prestación efectuada
+B) comparación y prelación de solicitudes según criterios fijados
+C) modalidad de rendición que acredita actividades y gastos realizados
+D) entrega de fondos previa a justificar para financiar actuaciones
+Clave para después del intento · D · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+
+C1-T37-057 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. entrega de fondos previa a justificar para financiar actuaciones
+2. documento de facturación por la prestación efectuada
+A) Factura del contratista · Pago anticipado de subvención
+B) Pago anticipado de subvención · Cuenta justificativa
+C) Concurrencia competitiva · Factura del contratista
+D) Pago anticipado de subvención · Factura del contratista
+Clave para después del intento · D · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones · Factura del contratista → documento de facturación por la prestación efectuada
+
+C1-T37-058 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• entrega de fondos previa a justificar para financiar actuaciones
+• comparación y prelación de solicitudes según criterios fijados
+A) Pago a cuenta de subvención · Concurrencia competitiva
+B) Pago anticipado de subvención · Factura del contratista
+C) Pago anticipado de subvención · Concurrencia competitiva
+D) Factura del contratista · Pago a cuenta de subvención
+Clave para después del intento · C · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+
+C1-T37-059 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Concurrencia competitiva · Factura del contratista · Pago a cuenta de subvención · Pago anticipado de subvención
+A) Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+B) Pago anticipado de subvención → modalidad de rendición que acredita actividades y gastos realizados
+C) Factura del contratista → documento de facturación por la prestación efectuada
+D) Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+Clave para después del intento · B · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+
+C1-T37-060 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Concurrencia competitiva · Cuenta justificativa · Factura del contratista · Pago anticipado de subvención
+A) Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+B) Factura del contratista → comparación y prelación de solicitudes según criterios fijados
+C) Concurrencia competitiva → modalidad de rendición que acredita actividades y gastos realizados
+D) Cuenta justificativa → documento de facturación por la prestación efectuada
+Clave para después del intento · A · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones · Factura del contratista → documento de facturación por la prestación efectuada · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+
+C1-T37-061 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+abono fraccionado conforme al ritmo de ejecución y justificación parcial
+A) Pago a cuenta de subvención
+B) Subcontratación de actividad subvencionada
+C) Beneficiario
+D) Concesión directa
+Clave para después del intento · A · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+
+C1-T37-062 · Contratos y subvenciones · ¿Qué corresponde a «Pago a cuenta de subvención»?
+A) realiza la actividad o se encuentra en la situación que legitima la ayuda
+B) procedimiento posible para subvenciones nominativas presupuestarias
+C) devolución por incumplimiento con intereses en los casos legales
+D) abono fraccionado conforme al ritmo de ejecución y justificación parcial
+Clave para después del intento · D · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+
+C1-T37-063 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. abono fraccionado conforme al ritmo de ejecución y justificación parcial
+2. realiza la actividad o se encuentra en la situación que legitima la ayuda
+A) Beneficiario · Pago a cuenta de subvención
+B) Pago a cuenta de subvención · Reintegro
+C) Pago a cuenta de subvención · Beneficiario
+D) Concesión directa · Beneficiario
+Clave para después del intento · C · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+C1-T37-064 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• abono fraccionado conforme al ritmo de ejecución y justificación parcial
+• procedimiento posible para subvenciones nominativas presupuestarias
+A) Subcontratación de actividad subvencionada · Concesión directa
+B) Pago a cuenta de subvención · Concesión directa
+C) Pago a cuenta de subvención · Beneficiario
+D) Beneficiario · Subcontratación de actividad subvencionada
+Clave para después del intento · B · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+
+C1-T37-065 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Beneficiario · Concesión directa · Pago a cuenta de subvención · Subcontratación de actividad subvencionada
+A) Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+B) Pago a cuenta de subvención → devolución por incumplimiento con intereses en los casos legales
+C) Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+D) Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+Clave para después del intento · B · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial · Reintegro → devolución por incumplimiento con intereses en los casos legales
+
+C1-T37-066 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Beneficiario · Concesión directa · Pago a cuenta de subvención · Reintegro
+A) Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+B) Beneficiario → procedimiento posible para subvenciones nominativas presupuestarias
+C) Concesión directa → devolución por incumplimiento con intereses en los casos legales
+D) Reintegro → realiza la actividad o se encuentra en la situación que legitima la ayuda
+Clave para después del intento · A · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias · Reintegro → devolución por incumplimiento con intereses en los casos legales
+
+C1-T37-067 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+A) Valor estimado de contrato
+B) Entidad colaboradora
+C) Justificación
+D) Subcontratación de actividad subvencionada
+Clave para después del intento · D · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+
+C1-T37-068 · Contratos y subvenciones · ¿Qué corresponde a «Subcontratación de actividad subvencionada»?
+A) actúa por cuenta del órgano concedente en la gestión de la ayuda
+B) acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+C) concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+D) entrega de fondos previa a justificar para financiar actuaciones
+Clave para después del intento · C · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+
+C1-T37-069 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+2. actúa por cuenta del órgano concedente en la gestión de la ayuda
+A) Entidad colaboradora · Subcontratación de actividad subvencionada
+B) Subcontratación de actividad subvencionada · Pago anticipado de subvención
+C) Subcontratación de actividad subvencionada · Entidad colaboradora
+D) Justificación · Entidad colaboradora
+Clave para después del intento · C · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+C1-T37-070 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+• acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+A) Valor estimado de contrato · Justificación
+B) Subcontratación de actividad subvencionada · Justificación
+C) Subcontratación de actividad subvencionada · Entidad colaboradora
+D) Entidad colaboradora · Valor estimado de contrato
+Clave para después del intento · B · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+
+C1-T37-071 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Entidad colaboradora · Justificación · Subcontratación de actividad subvencionada · Valor estimado de contrato
+A) Subcontratación de actividad subvencionada → entrega de fondos previa a justificar para financiar actuaciones
+B) Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+C) Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+D) Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+Clave para después del intento · A · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+
+C1-T37-072 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Entidad colaboradora · Justificación · Pago anticipado de subvención · Subcontratación de actividad subvencionada
+A) Entidad colaboradora → acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+B) Justificación → entrega de fondos previa a justificar para financiar actuaciones
+C) Pago anticipado de subvención → actúa por cuenta del órgano concedente en la gestión de la ayuda
+D) Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+Clave para después del intento · D · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+
+C1-T37-073 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+cálculo sin IVA que contempla prórrogas y opciones
+A) Presupuesto base de licitación
+B) Bases reguladoras
+C) Cuenta justificativa
+D) Valor estimado de contrato
+Clave para después del intento · D · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+
+C1-T37-074 · Contratos y subvenciones · ¿Qué corresponde a «Valor estimado de contrato»?
+A) norma que establece el régimen de concesión de la subvención
+B) modalidad de rendición que acredita actividades y gastos realizados
+C) cálculo sin IVA que contempla prórrogas y opciones
+D) abono fraccionado conforme al ritmo de ejecución y justificación parcial
+Clave para después del intento · C · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+
+C1-T37-075 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. cálculo sin IVA que contempla prórrogas y opciones
+2. norma que establece el régimen de concesión de la subvención
+A) Bases reguladoras · Valor estimado de contrato
+B) Valor estimado de contrato · Bases reguladoras
+C) Valor estimado de contrato · Pago a cuenta de subvención
+D) Cuenta justificativa · Bases reguladoras
+Clave para después del intento · B · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones · Bases reguladoras → norma que establece el régimen de concesión de la subvención
+
+C1-T37-076 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cálculo sin IVA que contempla prórrogas y opciones
+• modalidad de rendición que acredita actividades y gastos realizados
+A) Valor estimado de contrato · Cuenta justificativa
+B) Presupuesto base de licitación · Cuenta justificativa
+C) Valor estimado de contrato · Bases reguladoras
+D) Bases reguladoras · Presupuesto base de licitación
+Clave para después del intento · A · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+
+C1-T37-077 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bases reguladoras · Cuenta justificativa · Presupuesto base de licitación · Valor estimado de contrato
+A) Valor estimado de contrato → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+B) Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+C) Bases reguladoras → norma que establece el régimen de concesión de la subvención
+D) Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados
+Clave para después del intento · A · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+
+C1-T37-078 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Bases reguladoras · Cuenta justificativa · Pago a cuenta de subvención · Valor estimado de contrato
+A) Bases reguladoras → modalidad de rendición que acredita actividades y gastos realizados
+B) Cuenta justificativa → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+C) Pago a cuenta de subvención → norma que establece el régimen de concesión de la subvención
+D) Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+Clave para después del intento · D · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones · Bases reguladoras → norma que establece el régimen de concesión de la subvención · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+
+C1-T37-079 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+límite de gasto de la licitación con IVA salvo excepción
+A) Certificación de obra
+B) Convocatoria de ayudas
+C) Presupuesto base de licitación
+D) Reintegro
+Clave para después del intento · C · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+
+C1-T37-080 · Contratos y subvenciones · ¿Qué corresponde a «Presupuesto base de licitación»?
+A) acto que inicia de oficio el procedimiento competitivo
+B) límite de gasto de la licitación con IVA salvo excepción
+C) devolución por incumplimiento con intereses en los casos legales
+D) concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+Clave para después del intento · B · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+
+C1-T37-081 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. límite de gasto de la licitación con IVA salvo excepción
+2. acto que inicia de oficio el procedimiento competitivo
+A) Convocatoria de ayudas · Presupuesto base de licitación
+B) Presupuesto base de licitación · Convocatoria de ayudas
+C) Presupuesto base de licitación · Subcontratación de actividad subvencionada
+D) Reintegro · Convocatoria de ayudas
+Clave para después del intento · B · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+
+C1-T37-082 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• límite de gasto de la licitación con IVA salvo excepción
+• devolución por incumplimiento con intereses en los casos legales
+A) Presupuesto base de licitación · Reintegro
+B) Certificación de obra · Reintegro
+C) Presupuesto base de licitación · Convocatoria de ayudas
+D) Convocatoria de ayudas · Certificación de obra
+Clave para después del intento · A · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción · Reintegro → devolución por incumplimiento con intereses en los casos legales
+
+C1-T37-083 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Certificación de obra · Convocatoria de ayudas · Presupuesto base de licitación · Reintegro
+A) Certificación de obra → acredita obra ejecutada para abono a cuenta
+B) Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+C) Reintegro → devolución por incumplimiento con intereses en los casos legales
+D) Presupuesto base de licitación → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+Clave para después del intento · D · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+
+C1-T37-084 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Convocatoria de ayudas · Presupuesto base de licitación · Reintegro · Subcontratación de actividad subvencionada
+A) Convocatoria de ayudas → devolución por incumplimiento con intereses en los casos legales
+B) Reintegro → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+C) Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+D) Subcontratación de actividad subvencionada → acto que inicia de oficio el procedimiento competitivo
+Clave para después del intento · C · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo · Reintegro → devolución por incumplimiento con intereses en los casos legales · Subcontratación de actividad subvencionada → concertación con terceros de la ejecución parcial o total del objeto en los términos permitidos
+
+C1-T37-085 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+acredita obra ejecutada para abono a cuenta
+A) Factura del contratista
+B) Concurrencia competitiva
+C) Certificación de obra
+D) Pago anticipado de subvención
+Clave para después del intento · C · Certificación de obra → acredita obra ejecutada para abono a cuenta
+
+C1-T37-086 · Contratos y subvenciones · ¿Qué corresponde a «Certificación de obra»?
+A) comparación y prelación de solicitudes según criterios fijados
+B) acredita obra ejecutada para abono a cuenta
+C) entrega de fondos previa a justificar para financiar actuaciones
+D) cálculo sin IVA que contempla prórrogas y opciones
+Clave para después del intento · B · Certificación de obra → acredita obra ejecutada para abono a cuenta
+
+C1-T37-087 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. acredita obra ejecutada para abono a cuenta
+2. comparación y prelación de solicitudes según criterios fijados
+A) Certificación de obra · Concurrencia competitiva
+B) Concurrencia competitiva · Certificación de obra
+C) Certificación de obra · Valor estimado de contrato
+D) Pago anticipado de subvención · Concurrencia competitiva
+Clave para después del intento · A · Certificación de obra → acredita obra ejecutada para abono a cuenta · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+
+C1-T37-088 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• acredita obra ejecutada para abono a cuenta
+• entrega de fondos previa a justificar para financiar actuaciones
+A) Factura del contratista · Pago anticipado de subvención
+B) Certificación de obra · Concurrencia competitiva
+C) Concurrencia competitiva · Factura del contratista
+D) Certificación de obra · Pago anticipado de subvención
+Clave para después del intento · D · Certificación de obra → acredita obra ejecutada para abono a cuenta · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+
+C1-T37-089 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Certificación de obra · Concurrencia competitiva · Factura del contratista · Pago anticipado de subvención
+A) Factura del contratista → documento de facturación por la prestación efectuada
+B) Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados
+C) Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones
+D) Certificación de obra → cálculo sin IVA que contempla prórrogas y opciones
+Clave para después del intento · D · Certificación de obra → acredita obra ejecutada para abono a cuenta · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+
+C1-T37-090 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Certificación de obra · Concurrencia competitiva · Pago anticipado de subvención · Valor estimado de contrato
+A) Concurrencia competitiva → entrega de fondos previa a justificar para financiar actuaciones
+B) Pago anticipado de subvención → cálculo sin IVA que contempla prórrogas y opciones
+C) Certificación de obra → acredita obra ejecutada para abono a cuenta
+D) Valor estimado de contrato → comparación y prelación de solicitudes según criterios fijados
+Clave para después del intento · C · Certificación de obra → acredita obra ejecutada para abono a cuenta · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados · Pago anticipado de subvención → entrega de fondos previa a justificar para financiar actuaciones · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones
+
+C1-T37-091 · Contratos y subvenciones · ¿Qué opción corresponde a esta descripción?
+documento de facturación por la prestación efectuada
+A) Beneficiario
+B) Factura del contratista
+C) Concesión directa
+D) Pago a cuenta de subvención
+Clave para después del intento · B · Factura del contratista → documento de facturación por la prestación efectuada
+
+C1-T37-092 · Contratos y subvenciones · ¿Qué corresponde a «Factura del contratista»?
+A) documento de facturación por la prestación efectuada
+B) procedimiento posible para subvenciones nominativas presupuestarias
+C) abono fraccionado conforme al ritmo de ejecución y justificación parcial
+D) límite de gasto de la licitación con IVA salvo excepción
+Clave para después del intento · A · Factura del contratista → documento de facturación por la prestación efectuada
+
+C1-T37-093 · Contratos y subvenciones · Identifica en este orden los dos elementos.
+1. documento de facturación por la prestación efectuada
+2. procedimiento posible para subvenciones nominativas presupuestarias
+A) Factura del contratista · Concesión directa
+B) Concesión directa · Factura del contratista
+C) Factura del contratista · Presupuesto base de licitación
+D) Pago a cuenta de subvención · Concesión directa
+Clave para después del intento · A · Factura del contratista → documento de facturación por la prestación efectuada · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+
+C1-T37-094 · Contratos y subvenciones · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• documento de facturación por la prestación efectuada
+• abono fraccionado conforme al ritmo de ejecución y justificación parcial
+A) Beneficiario · Pago a cuenta de subvención
+B) Factura del contratista · Concesión directa
+C) Concesión directa · Beneficiario
+D) Factura del contratista · Pago a cuenta de subvención
+Clave para después del intento · D · Factura del contratista → documento de facturación por la prestación efectuada · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+
+C1-T37-095 · Contratos y subvenciones · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Beneficiario · Concesión directa · Factura del contratista · Pago a cuenta de subvención
+A) Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+B) Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias
+C) Factura del contratista → límite de gasto de la licitación con IVA salvo excepción
+D) Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+Clave para después del intento · C · Factura del contratista → documento de facturación por la prestación efectuada · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+
+C1-T37-096 · Contratos y subvenciones · Selecciona la única correspondencia correcta.
+Concesión directa · Factura del contratista · Pago a cuenta de subvención · Presupuesto base de licitación
+A) Concesión directa → abono fraccionado conforme al ritmo de ejecución y justificación parcial
+B) Factura del contratista → documento de facturación por la prestación efectuada
+C) Pago a cuenta de subvención → límite de gasto de la licitación con IVA salvo excepción
+D) Presupuesto base de licitación → procedimiento posible para subvenciones nominativas presupuestarias
+Clave para después del intento · B · Factura del contratista → documento de facturación por la prestación efectuada · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias · Pago a cuenta de subvención → abono fraccionado conforme al ritmo de ejecución y justificación parcial · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción
+
+C1-T37-097 · Contratos y subvenciones · Ordena los conceptos según estas tres pistas.
+1. comparación y prelación de solicitudes según criterios fijados
+2. cálculo sin IVA que contempla prórrogas y opciones
+3. realiza la actividad o se encuentra en la situación que legitima la ayuda
+A) Beneficiario · Valor estimado de contrato · Concurrencia competitiva
+B) Concurrencia competitiva · Valor estimado de contrato · Beneficiario
+C) Concurrencia competitiva · Beneficiario · Valor estimado de contrato
+D) Concurrencia competitiva · Reintegro · Beneficiario
+Clave para después del intento · B · Concurrencia competitiva → comparación y prelación de solicitudes según criterios fijados · Valor estimado de contrato → cálculo sin IVA que contempla prórrogas y opciones · Beneficiario → realiza la actividad o se encuentra en la situación que legitima la ayuda
+
+C1-T37-098 · Contratos y subvenciones · Ordena los conceptos según estas tres pistas.
+1. procedimiento posible para subvenciones nominativas presupuestarias
+2. límite de gasto de la licitación con IVA salvo excepción
+3. actúa por cuenta del órgano concedente en la gestión de la ayuda
+A) Concesión directa · Presupuesto base de licitación · Entidad colaboradora
+B) Entidad colaboradora · Presupuesto base de licitación · Concesión directa
+C) Concesión directa · Entidad colaboradora · Presupuesto base de licitación
+D) Concesión directa · Pago anticipado de subvención · Entidad colaboradora
+Clave para después del intento · A · Concesión directa → procedimiento posible para subvenciones nominativas presupuestarias · Presupuesto base de licitación → límite de gasto de la licitación con IVA salvo excepción · Entidad colaboradora → actúa por cuenta del órgano concedente en la gestión de la ayuda
+
+C1-T37-099 · Contratos y subvenciones · Ordena los conceptos según estas tres pistas.
+1. acreditación del cumplimiento de la finalidad y condiciones de la ayuda
+2. acredita obra ejecutada para abono a cuenta
+3. norma que establece el régimen de concesión de la subvención
+A) Bases reguladoras · Certificación de obra · Justificación
+B) Justificación · Bases reguladoras · Certificación de obra
+C) Justificación · Pago a cuenta de subvención · Bases reguladoras
+D) Justificación · Certificación de obra · Bases reguladoras
+Clave para después del intento · D · Justificación → acreditación del cumplimiento de la finalidad y condiciones de la ayuda · Certificación de obra → acredita obra ejecutada para abono a cuenta · Bases reguladoras → norma que establece el régimen de concesión de la subvención
+
+C1-T37-100 · Contratos y subvenciones · Ordena los conceptos según estas tres pistas.
+1. modalidad de rendición que acredita actividades y gastos realizados
+2. documento de facturación por la prestación efectuada
+3. acto que inicia de oficio el procedimiento competitivo
+A) Convocatoria de ayudas · Factura del contratista · Cuenta justificativa
+B) Cuenta justificativa · Convocatoria de ayudas · Factura del contratista
+C) Cuenta justificativa · Factura del contratista · Convocatoria de ayudas
+D) Cuenta justificativa · Subcontratación de actividad subvencionada · Convocatoria de ayudas
+Clave para después del intento · C · Cuenta justificativa → modalidad de rendición que acredita actividades y gastos realizados · Factura del contratista → documento de facturación por la prestación efectuada · Convocatoria de ayudas → acto que inicia de oficio el procedimiento competitivo
+
+Fuentes del tema
+
+Ley 38/2003 · art. 11 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a11
+
+Ley 38/2003 · art. 12 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a12
+
+Ley 38/2003 · art. 13 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a13
+
+Ley 38/2003 · art. 14 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a14
+
+Ley 38/2003 · art. 15 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a15
+
+Ley 38/2003 · art. 16 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a16
+
+Ley 38/2003 · art. 17 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a17
+
+Ley 38/2003 · art. 18 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a18
+
+Ley 38/2003 · art. 19 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a19
+
+Ley 38/2003 · art. 20 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a20
+
+Ley 38/2003 · art. 21 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a21
+
+Ley 38/2003 · art. 22 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a22
+
+Ley 38/2003 · art. 23 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a23
+
+Ley 38/2003 · art. 24 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a24
+
+Ley 38/2003 · art. 25 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a25
+
+Ley 38/2003 · art. 26 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a26
+
+Ley 38/2003 · art. 27 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a27
+
+Ley 38/2003 · art. 28 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a28
+
+Ley 38/2003 · art. 29 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a29
+
+Ley 38/2003 · art. 30 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a30
+
+Ley 38/2003 · art. 31 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a31
+
+Ley 38/2003 · art. 32 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a32
+
+Ley 38/2003 · art. 33 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a33
+
+Ley 38/2003 · art. 34 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a34
+
+Ley 38/2003 · art. 35 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a35
+
+Ley 38/2003 · art. 36 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a36
+
+Ley 38/2003 · art. 37 https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a37
+
+Ley 9/2017 · art. 100 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-12
+
+Ley 9/2017 · art. 101 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-13
+
+Ley 9/2017 · art. 198 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-110
+
+Ley 9/2017 · art. 240 https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-52

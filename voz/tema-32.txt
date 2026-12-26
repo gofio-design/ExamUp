@@ -1,0 +1,888 @@
+Tema 32 · Ciclo presupuestario
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Constitución · arts. 134 a 136 y Ley 47/2003
+
+Gobierno:elaboración de los Presupuestos Generales del Estado
+
+Cortes Generales:examen, enmienda y aprobación del presupuesto estatal
+
+Anualidad:vigencia presupuestaria ordinaria limitada a un ejercicio
+
+Universalidad:inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+Unidad presupuestaria:integración en un marco presupuestario conjunto
+
+Especialidad cualitativa:vinculación a la finalidad autorizada
+
+Especialidad cuantitativa:límite de importe que no se puede exceder sin modificación legal
+
+Especialidad temporal:imputación de obligaciones al ejercicio correspondiente según las reglas legales
+
+Prórroga automática:continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+
+Tres meses:antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+
+Programa de gasto:agrupación de créditos orientada a objetivos definidos
+
+Indicador:medida del grado de cumplimiento de un objetivo
+
+Eficiencia:relación entre resultados y recursos empleados
+
+Eficacia:grado de logro de objetivos propuestos
+
+Liquidación:cierre que refleja resultados de ejecución del ejercicio
+
+Tribunal de Cuentas:fiscalización externa suprema de la gestión económica pública
+
+Práctica oral
+
+C1-T32-001 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+elaboración de los Presupuestos Generales del Estado
+A) Gobierno
+B) Anualidad
+C) Especialidad temporal
+D) Indicador
+Clave para después del intento · A · Gobierno → elaboración de los Presupuestos Generales del Estado
+
+C1-T32-002 · Ciclo presupuestario · ¿Qué corresponde a «Gobierno»?
+A) imputación de obligaciones al ejercicio correspondiente según las reglas legales
+B) medida del grado de cumplimiento de un objetivo
+C) cierre que refleja resultados de ejecución del ejercicio
+D) elaboración de los Presupuestos Generales del Estado
+Clave para después del intento · D · Gobierno → elaboración de los Presupuestos Generales del Estado
+
+C1-T32-003 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. elaboración de los Presupuestos Generales del Estado
+2. imputación de obligaciones al ejercicio correspondiente según las reglas legales
+A) Especialidad temporal · Gobierno
+B) Gobierno · Liquidación
+C) Gobierno · Especialidad temporal
+D) Indicador · Especialidad temporal
+Clave para después del intento · C · Gobierno → elaboración de los Presupuestos Generales del Estado · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+
+C1-T32-004 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• elaboración de los Presupuestos Generales del Estado
+• medida del grado de cumplimiento de un objetivo
+A) Anualidad · Indicador
+B) Gobierno · Indicador
+C) Gobierno · Especialidad temporal
+D) Especialidad temporal · Anualidad
+Clave para después del intento · B · Gobierno → elaboración de los Presupuestos Generales del Estado · Indicador → medida del grado de cumplimiento de un objetivo
+
+C1-T32-005 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anualidad · Especialidad temporal · Gobierno · Indicador
+A) Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+B) Gobierno → cierre que refleja resultados de ejecución del ejercicio
+C) Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+D) Indicador → medida del grado de cumplimiento de un objetivo
+Clave para después del intento · B · Gobierno → elaboración de los Presupuestos Generales del Estado · Liquidación → cierre que refleja resultados de ejecución del ejercicio
+
+C1-T32-006 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Especialidad temporal · Gobierno · Indicador · Liquidación
+A) Gobierno → elaboración de los Presupuestos Generales del Estado
+B) Especialidad temporal → medida del grado de cumplimiento de un objetivo
+C) Indicador → cierre que refleja resultados de ejecución del ejercicio
+D) Liquidación → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+Clave para después del intento · A · Gobierno → elaboración de los Presupuestos Generales del Estado · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales · Indicador → medida del grado de cumplimiento de un objetivo · Liquidación → cierre que refleja resultados de ejecución del ejercicio
+
+C1-T32-007 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+examen, enmienda y aprobación del presupuesto estatal
+A) Universalidad
+B) Prórroga automática
+C) Eficiencia
+D) Cortes Generales
+Clave para después del intento · D · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+
+C1-T32-008 · Ciclo presupuestario · ¿Qué corresponde a «Cortes Generales»?
+A) continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+B) relación entre resultados y recursos empleados
+C) examen, enmienda y aprobación del presupuesto estatal
+D) fiscalización externa suprema de la gestión económica pública
+Clave para después del intento · C · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+
+C1-T32-009 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. examen, enmienda y aprobación del presupuesto estatal
+2. continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+A) Prórroga automática · Cortes Generales
+B) Cortes Generales · Tribunal de Cuentas
+C) Cortes Generales · Prórroga automática
+D) Eficiencia · Prórroga automática
+Clave para después del intento · C · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+
+C1-T32-010 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• examen, enmienda y aprobación del presupuesto estatal
+• relación entre resultados y recursos empleados
+A) Universalidad · Eficiencia
+B) Cortes Generales · Eficiencia
+C) Cortes Generales · Prórroga automática
+D) Prórroga automática · Universalidad
+Clave para después del intento · B · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal · Eficiencia → relación entre resultados y recursos empleados
+
+C1-T32-011 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cortes Generales · Eficiencia · Prórroga automática · Universalidad
+A) Cortes Generales → fiscalización externa suprema de la gestión económica pública
+B) Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+C) Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+D) Eficiencia → relación entre resultados y recursos empleados
+Clave para después del intento · A · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+
+C1-T32-012 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Cortes Generales · Eficiencia · Prórroga automática · Tribunal de Cuentas
+A) Prórroga automática → relación entre resultados y recursos empleados
+B) Eficiencia → fiscalización externa suprema de la gestión económica pública
+C) Tribunal de Cuentas → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+D) Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+Clave para después del intento · D · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio · Eficiencia → relación entre resultados y recursos empleados · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+
+C1-T32-013 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+vigencia presupuestaria ordinaria limitada a un ejercicio
+A) Unidad presupuestaria
+B) Tres meses
+C) Eficacia
+D) Anualidad
+Clave para después del intento · D · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+
+C1-T32-014 · Ciclo presupuestario · ¿Qué corresponde a «Anualidad»?
+A) antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+B) grado de logro de objetivos propuestos
+C) vigencia presupuestaria ordinaria limitada a un ejercicio
+D) elaboración de los Presupuestos Generales del Estado
+Clave para después del intento · C · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+
+C1-T32-015 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. vigencia presupuestaria ordinaria limitada a un ejercicio
+2. antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+A) Tres meses · Anualidad
+B) Anualidad · Tres meses
+C) Anualidad · Gobierno
+D) Eficacia · Tres meses
+Clave para después del intento · B · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+
+C1-T32-016 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• vigencia presupuestaria ordinaria limitada a un ejercicio
+• grado de logro de objetivos propuestos
+A) Anualidad · Eficacia
+B) Unidad presupuestaria · Eficacia
+C) Anualidad · Tres meses
+D) Tres meses · Unidad presupuestaria
+Clave para después del intento · A · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio · Eficacia → grado de logro de objetivos propuestos
+
+C1-T32-017 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anualidad · Eficacia · Tres meses · Unidad presupuestaria
+A) Anualidad → elaboración de los Presupuestos Generales del Estado
+B) Unidad presupuestaria → integración en un marco presupuestario conjunto
+C) Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+D) Eficacia → grado de logro de objetivos propuestos
+Clave para después del intento · A · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio · Gobierno → elaboración de los Presupuestos Generales del Estado
+
+C1-T32-018 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Anualidad · Eficacia · Gobierno · Tres meses
+A) Tres meses → grado de logro de objetivos propuestos
+B) Eficacia → elaboración de los Presupuestos Generales del Estado
+C) Gobierno → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+D) Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+Clave para después del intento · D · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso · Eficacia → grado de logro de objetivos propuestos · Gobierno → elaboración de los Presupuestos Generales del Estado
+
+C1-T32-019 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+inclusión de la totalidad de gastos e ingresos del sector público estatal
+A) Especialidad cualitativa
+B) Programa de gasto
+C) Universalidad
+D) Liquidación
+Clave para después del intento · C · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+C1-T32-020 · Ciclo presupuestario · ¿Qué corresponde a «Universalidad»?
+A) agrupación de créditos orientada a objetivos definidos
+B) inclusión de la totalidad de gastos e ingresos del sector público estatal
+C) cierre que refleja resultados de ejecución del ejercicio
+D) examen, enmienda y aprobación del presupuesto estatal
+Clave para después del intento · B · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+C1-T32-021 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. inclusión de la totalidad de gastos e ingresos del sector público estatal
+2. agrupación de créditos orientada a objetivos definidos
+A) Programa de gasto · Universalidad
+B) Universalidad · Programa de gasto
+C) Universalidad · Cortes Generales
+D) Liquidación · Programa de gasto
+Clave para después del intento · B · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal · Programa de gasto → agrupación de créditos orientada a objetivos definidos
+
+C1-T32-022 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• inclusión de la totalidad de gastos e ingresos del sector público estatal
+• cierre que refleja resultados de ejecución del ejercicio
+A) Universalidad · Liquidación
+B) Especialidad cualitativa · Liquidación
+C) Universalidad · Programa de gasto
+D) Programa de gasto · Especialidad cualitativa
+Clave para después del intento · A · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal · Liquidación → cierre que refleja resultados de ejecución del ejercicio
+
+C1-T32-023 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Especialidad cualitativa · Liquidación · Programa de gasto · Universalidad
+A) Especialidad cualitativa → vinculación a la finalidad autorizada
+B) Programa de gasto → agrupación de créditos orientada a objetivos definidos
+C) Liquidación → cierre que refleja resultados de ejecución del ejercicio
+D) Universalidad → examen, enmienda y aprobación del presupuesto estatal
+Clave para después del intento · D · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+
+C1-T32-024 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Cortes Generales · Liquidación · Programa de gasto · Universalidad
+A) Programa de gasto → cierre que refleja resultados de ejecución del ejercicio
+B) Liquidación → examen, enmienda y aprobación del presupuesto estatal
+C) Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+D) Cortes Generales → agrupación de créditos orientada a objetivos definidos
+Clave para después del intento · C · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal · Programa de gasto → agrupación de créditos orientada a objetivos definidos · Liquidación → cierre que refleja resultados de ejecución del ejercicio · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+
+C1-T32-025 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+integración en un marco presupuestario conjunto
+A) Especialidad cuantitativa
+B) Indicador
+C) Unidad presupuestaria
+D) Tribunal de Cuentas
+Clave para después del intento · C · Unidad presupuestaria → integración en un marco presupuestario conjunto
+
+C1-T32-026 · Ciclo presupuestario · ¿Qué corresponde a «Unidad presupuestaria»?
+A) medida del grado de cumplimiento de un objetivo
+B) integración en un marco presupuestario conjunto
+C) fiscalización externa suprema de la gestión económica pública
+D) vigencia presupuestaria ordinaria limitada a un ejercicio
+Clave para después del intento · B · Unidad presupuestaria → integración en un marco presupuestario conjunto
+
+C1-T32-027 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. integración en un marco presupuestario conjunto
+2. medida del grado de cumplimiento de un objetivo
+A) Unidad presupuestaria · Indicador
+B) Indicador · Unidad presupuestaria
+C) Unidad presupuestaria · Anualidad
+D) Tribunal de Cuentas · Indicador
+Clave para después del intento · A · Unidad presupuestaria → integración en un marco presupuestario conjunto · Indicador → medida del grado de cumplimiento de un objetivo
+
+C1-T32-028 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• integración en un marco presupuestario conjunto
+• fiscalización externa suprema de la gestión económica pública
+A) Especialidad cuantitativa · Tribunal de Cuentas
+B) Unidad presupuestaria · Indicador
+C) Indicador · Especialidad cuantitativa
+D) Unidad presupuestaria · Tribunal de Cuentas
+Clave para después del intento · D · Unidad presupuestaria → integración en un marco presupuestario conjunto · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+
+C1-T32-029 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Especialidad cuantitativa · Indicador · Tribunal de Cuentas · Unidad presupuestaria
+A) Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+B) Indicador → medida del grado de cumplimiento de un objetivo
+C) Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+D) Unidad presupuestaria → vigencia presupuestaria ordinaria limitada a un ejercicio
+Clave para después del intento · D · Unidad presupuestaria → integración en un marco presupuestario conjunto · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+
+C1-T32-030 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Anualidad · Indicador · Tribunal de Cuentas · Unidad presupuestaria
+A) Indicador → fiscalización externa suprema de la gestión económica pública
+B) Tribunal de Cuentas → vigencia presupuestaria ordinaria limitada a un ejercicio
+C) Unidad presupuestaria → integración en un marco presupuestario conjunto
+D) Anualidad → medida del grado de cumplimiento de un objetivo
+Clave para después del intento · C · Unidad presupuestaria → integración en un marco presupuestario conjunto · Indicador → medida del grado de cumplimiento de un objetivo · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+
+C1-T32-031 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+vinculación a la finalidad autorizada
+A) Especialidad temporal
+B) Especialidad cualitativa
+C) Eficiencia
+D) Gobierno
+Clave para después del intento · B · Especialidad cualitativa → vinculación a la finalidad autorizada
+
+C1-T32-032 · Ciclo presupuestario · ¿Qué corresponde a «Especialidad cualitativa»?
+A) vinculación a la finalidad autorizada
+B) relación entre resultados y recursos empleados
+C) elaboración de los Presupuestos Generales del Estado
+D) inclusión de la totalidad de gastos e ingresos del sector público estatal
+Clave para después del intento · A · Especialidad cualitativa → vinculación a la finalidad autorizada
+
+C1-T32-033 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. vinculación a la finalidad autorizada
+2. relación entre resultados y recursos empleados
+A) Especialidad cualitativa · Eficiencia
+B) Eficiencia · Especialidad cualitativa
+C) Especialidad cualitativa · Universalidad
+D) Gobierno · Eficiencia
+Clave para después del intento · A · Especialidad cualitativa → vinculación a la finalidad autorizada · Eficiencia → relación entre resultados y recursos empleados
+
+C1-T32-034 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• vinculación a la finalidad autorizada
+• elaboración de los Presupuestos Generales del Estado
+A) Especialidad temporal · Gobierno
+B) Especialidad cualitativa · Eficiencia
+C) Eficiencia · Especialidad temporal
+D) Especialidad cualitativa · Gobierno
+Clave para después del intento · D · Especialidad cualitativa → vinculación a la finalidad autorizada · Gobierno → elaboración de los Presupuestos Generales del Estado
+
+C1-T32-035 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Eficiencia · Especialidad cualitativa · Especialidad temporal · Gobierno
+A) Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+B) Eficiencia → relación entre resultados y recursos empleados
+C) Especialidad cualitativa → inclusión de la totalidad de gastos e ingresos del sector público estatal
+D) Gobierno → elaboración de los Presupuestos Generales del Estado
+Clave para después del intento · C · Especialidad cualitativa → vinculación a la finalidad autorizada · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+C1-T32-036 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Eficiencia · Especialidad cualitativa · Gobierno · Universalidad
+A) Eficiencia → elaboración de los Presupuestos Generales del Estado
+B) Especialidad cualitativa → vinculación a la finalidad autorizada
+C) Gobierno → inclusión de la totalidad de gastos e ingresos del sector público estatal
+D) Universalidad → relación entre resultados y recursos empleados
+Clave para después del intento · B · Especialidad cualitativa → vinculación a la finalidad autorizada · Eficiencia → relación entre resultados y recursos empleados · Gobierno → elaboración de los Presupuestos Generales del Estado · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+C1-T32-037 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+límite de importe que no se puede exceder sin modificación legal
+A) Prórroga automática
+B) Especialidad cuantitativa
+C) Eficacia
+D) Cortes Generales
+Clave para después del intento · B · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+
+C1-T32-038 · Ciclo presupuestario · ¿Qué corresponde a «Especialidad cuantitativa»?
+A) límite de importe que no se puede exceder sin modificación legal
+B) grado de logro de objetivos propuestos
+C) examen, enmienda y aprobación del presupuesto estatal
+D) integración en un marco presupuestario conjunto
+Clave para después del intento · A · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+
+C1-T32-039 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. límite de importe que no se puede exceder sin modificación legal
+2. grado de logro de objetivos propuestos
+A) Eficacia · Especialidad cuantitativa
+B) Especialidad cuantitativa · Unidad presupuestaria
+C) Cortes Generales · Eficacia
+D) Especialidad cuantitativa · Eficacia
+Clave para después del intento · D · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal · Eficacia → grado de logro de objetivos propuestos
+
+C1-T32-040 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• límite de importe que no se puede exceder sin modificación legal
+• examen, enmienda y aprobación del presupuesto estatal
+A) Prórroga automática · Cortes Generales
+B) Especialidad cuantitativa · Eficacia
+C) Especialidad cuantitativa · Cortes Generales
+D) Eficacia · Prórroga automática
+Clave para después del intento · C · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+
+C1-T32-041 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cortes Generales · Eficacia · Especialidad cuantitativa · Prórroga automática
+A) Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+B) Eficacia → grado de logro de objetivos propuestos
+C) Especialidad cuantitativa → integración en un marco presupuestario conjunto
+D) Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+Clave para después del intento · C · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal · Unidad presupuestaria → integración en un marco presupuestario conjunto
+
+C1-T32-042 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Cortes Generales · Eficacia · Especialidad cuantitativa · Unidad presupuestaria
+A) Eficacia → examen, enmienda y aprobación del presupuesto estatal
+B) Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+C) Cortes Generales → integración en un marco presupuestario conjunto
+D) Unidad presupuestaria → grado de logro de objetivos propuestos
+Clave para después del intento · B · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal · Eficacia → grado de logro de objetivos propuestos · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal · Unidad presupuestaria → integración en un marco presupuestario conjunto
+
+C1-T32-043 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+imputación de obligaciones al ejercicio correspondiente según las reglas legales
+A) Especialidad temporal
+B) Tres meses
+C) Liquidación
+D) Anualidad
+Clave para después del intento · A · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+
+C1-T32-044 · Ciclo presupuestario · ¿Qué corresponde a «Especialidad temporal»?
+A) cierre que refleja resultados de ejecución del ejercicio
+B) vigencia presupuestaria ordinaria limitada a un ejercicio
+C) vinculación a la finalidad autorizada
+D) imputación de obligaciones al ejercicio correspondiente según las reglas legales
+Clave para después del intento · D · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+
+C1-T32-045 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. imputación de obligaciones al ejercicio correspondiente según las reglas legales
+2. cierre que refleja resultados de ejecución del ejercicio
+A) Liquidación · Especialidad temporal
+B) Especialidad temporal · Especialidad cualitativa
+C) Anualidad · Liquidación
+D) Especialidad temporal · Liquidación
+Clave para después del intento · D · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales · Liquidación → cierre que refleja resultados de ejecución del ejercicio
+
+C1-T32-046 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• imputación de obligaciones al ejercicio correspondiente según las reglas legales
+• vigencia presupuestaria ordinaria limitada a un ejercicio
+A) Tres meses · Anualidad
+B) Especialidad temporal · Liquidación
+C) Especialidad temporal · Anualidad
+D) Liquidación · Tres meses
+Clave para después del intento · C · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+
+C1-T32-047 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anualidad · Especialidad temporal · Liquidación · Tres meses
+A) Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+B) Especialidad temporal → vinculación a la finalidad autorizada
+C) Liquidación → cierre que refleja resultados de ejecución del ejercicio
+D) Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+Clave para después del intento · B · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales · Especialidad cualitativa → vinculación a la finalidad autorizada
+
+C1-T32-048 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Anualidad · Especialidad cualitativa · Especialidad temporal · Liquidación
+A) Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+B) Liquidación → vigencia presupuestaria ordinaria limitada a un ejercicio
+C) Anualidad → vinculación a la finalidad autorizada
+D) Especialidad cualitativa → cierre que refleja resultados de ejecución del ejercicio
+Clave para después del intento · A · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales · Liquidación → cierre que refleja resultados de ejecución del ejercicio · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio · Especialidad cualitativa → vinculación a la finalidad autorizada
+
+C1-T32-049 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+A) Prórroga automática
+B) Programa de gasto
+C) Tribunal de Cuentas
+D) Universalidad
+Clave para después del intento · A · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+
+C1-T32-050 · Ciclo presupuestario · ¿Qué corresponde a «Prórroga automática»?
+A) fiscalización externa suprema de la gestión económica pública
+B) inclusión de la totalidad de gastos e ingresos del sector público estatal
+C) límite de importe que no se puede exceder sin modificación legal
+D) continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+Clave para después del intento · D · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+
+C1-T32-051 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+2. fiscalización externa suprema de la gestión económica pública
+A) Tribunal de Cuentas · Prórroga automática
+B) Prórroga automática · Especialidad cuantitativa
+C) Prórroga automática · Tribunal de Cuentas
+D) Universalidad · Tribunal de Cuentas
+Clave para después del intento · C · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+
+C1-T32-052 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+• inclusión de la totalidad de gastos e ingresos del sector público estatal
+A) Programa de gasto · Universalidad
+B) Prórroga automática · Universalidad
+C) Prórroga automática · Tribunal de Cuentas
+D) Tribunal de Cuentas · Programa de gasto
+Clave para después del intento · B · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+C1-T32-053 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Programa de gasto · Prórroga automática · Tribunal de Cuentas · Universalidad
+A) Programa de gasto → agrupación de créditos orientada a objetivos definidos
+B) Prórroga automática → límite de importe que no se puede exceder sin modificación legal
+C) Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+D) Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+Clave para después del intento · B · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+
+C1-T32-054 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Especialidad cuantitativa · Prórroga automática · Tribunal de Cuentas · Universalidad
+A) Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+B) Tribunal de Cuentas → inclusión de la totalidad de gastos e ingresos del sector público estatal
+C) Universalidad → límite de importe que no se puede exceder sin modificación legal
+D) Especialidad cuantitativa → fiscalización externa suprema de la gestión económica pública
+Clave para después del intento · A · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+
+C1-T32-055 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+A) Indicador
+B) Gobierno
+C) Unidad presupuestaria
+D) Tres meses
+Clave para después del intento · D · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+
+C1-T32-056 · Ciclo presupuestario · ¿Qué corresponde a «Tres meses»?
+A) elaboración de los Presupuestos Generales del Estado
+B) integración en un marco presupuestario conjunto
+C) antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+D) imputación de obligaciones al ejercicio correspondiente según las reglas legales
+Clave para después del intento · C · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+
+C1-T32-057 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+2. elaboración de los Presupuestos Generales del Estado
+A) Gobierno · Tres meses
+B) Tres meses · Especialidad temporal
+C) Tres meses · Gobierno
+D) Unidad presupuestaria · Gobierno
+Clave para después del intento · C · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso · Gobierno → elaboración de los Presupuestos Generales del Estado
+
+C1-T32-058 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+• integración en un marco presupuestario conjunto
+A) Indicador · Unidad presupuestaria
+B) Tres meses · Unidad presupuestaria
+C) Tres meses · Gobierno
+D) Gobierno · Indicador
+Clave para después del intento · B · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso · Unidad presupuestaria → integración en un marco presupuestario conjunto
+
+C1-T32-059 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Gobierno · Indicador · Tres meses · Unidad presupuestaria
+A) Tres meses → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+B) Indicador → medida del grado de cumplimiento de un objetivo
+C) Gobierno → elaboración de los Presupuestos Generales del Estado
+D) Unidad presupuestaria → integración en un marco presupuestario conjunto
+Clave para después del intento · A · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+
+C1-T32-060 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Especialidad temporal · Gobierno · Tres meses · Unidad presupuestaria
+A) Gobierno → integración en un marco presupuestario conjunto
+B) Unidad presupuestaria → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+C) Especialidad temporal → elaboración de los Presupuestos Generales del Estado
+D) Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+Clave para después del intento · D · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso · Gobierno → elaboración de los Presupuestos Generales del Estado · Unidad presupuestaria → integración en un marco presupuestario conjunto · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+
+C1-T32-061 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+agrupación de créditos orientada a objetivos definidos
+A) Eficiencia
+B) Cortes Generales
+C) Especialidad cualitativa
+D) Programa de gasto
+Clave para después del intento · D · Programa de gasto → agrupación de créditos orientada a objetivos definidos
+
+C1-T32-062 · Ciclo presupuestario · ¿Qué corresponde a «Programa de gasto»?
+A) examen, enmienda y aprobación del presupuesto estatal
+B) vinculación a la finalidad autorizada
+C) agrupación de créditos orientada a objetivos definidos
+D) continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+Clave para después del intento · C · Programa de gasto → agrupación de créditos orientada a objetivos definidos
+
+C1-T32-063 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. agrupación de créditos orientada a objetivos definidos
+2. examen, enmienda y aprobación del presupuesto estatal
+A) Cortes Generales · Programa de gasto
+B) Programa de gasto · Cortes Generales
+C) Programa de gasto · Prórroga automática
+D) Especialidad cualitativa · Cortes Generales
+Clave para después del intento · B · Programa de gasto → agrupación de créditos orientada a objetivos definidos · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+
+C1-T32-064 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• agrupación de créditos orientada a objetivos definidos
+• vinculación a la finalidad autorizada
+A) Programa de gasto · Especialidad cualitativa
+B) Eficiencia · Especialidad cualitativa
+C) Programa de gasto · Cortes Generales
+D) Cortes Generales · Eficiencia
+Clave para después del intento · A · Programa de gasto → agrupación de créditos orientada a objetivos definidos · Especialidad cualitativa → vinculación a la finalidad autorizada
+
+C1-T32-065 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cortes Generales · Eficiencia · Especialidad cualitativa · Programa de gasto
+A) Programa de gasto → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+B) Eficiencia → relación entre resultados y recursos empleados
+C) Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+D) Especialidad cualitativa → vinculación a la finalidad autorizada
+Clave para después del intento · A · Programa de gasto → agrupación de créditos orientada a objetivos definidos · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+
+C1-T32-066 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Cortes Generales · Especialidad cualitativa · Programa de gasto · Prórroga automática
+A) Cortes Generales → vinculación a la finalidad autorizada
+B) Especialidad cualitativa → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+C) Prórroga automática → examen, enmienda y aprobación del presupuesto estatal
+D) Programa de gasto → agrupación de créditos orientada a objetivos definidos
+Clave para después del intento · D · Programa de gasto → agrupación de créditos orientada a objetivos definidos · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal · Especialidad cualitativa → vinculación a la finalidad autorizada · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+
+C1-T32-067 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+medida del grado de cumplimiento de un objetivo
+A) Eficacia
+B) Anualidad
+C) Indicador
+D) Especialidad cuantitativa
+Clave para después del intento · C · Indicador → medida del grado de cumplimiento de un objetivo
+
+C1-T32-068 · Ciclo presupuestario · ¿Qué corresponde a «Indicador»?
+A) vigencia presupuestaria ordinaria limitada a un ejercicio
+B) medida del grado de cumplimiento de un objetivo
+C) límite de importe que no se puede exceder sin modificación legal
+D) antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+Clave para después del intento · B · Indicador → medida del grado de cumplimiento de un objetivo
+
+C1-T32-069 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. medida del grado de cumplimiento de un objetivo
+2. vigencia presupuestaria ordinaria limitada a un ejercicio
+A) Anualidad · Indicador
+B) Indicador · Anualidad
+C) Indicador · Tres meses
+D) Especialidad cuantitativa · Anualidad
+Clave para después del intento · B · Indicador → medida del grado de cumplimiento de un objetivo · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+
+C1-T32-070 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• medida del grado de cumplimiento de un objetivo
+• límite de importe que no se puede exceder sin modificación legal
+A) Indicador · Especialidad cuantitativa
+B) Eficacia · Especialidad cuantitativa
+C) Indicador · Anualidad
+D) Anualidad · Eficacia
+Clave para después del intento · A · Indicador → medida del grado de cumplimiento de un objetivo · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+
+C1-T32-071 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anualidad · Eficacia · Especialidad cuantitativa · Indicador
+A) Eficacia → grado de logro de objetivos propuestos
+B) Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+C) Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+D) Indicador → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+Clave para después del intento · D · Indicador → medida del grado de cumplimiento de un objetivo · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+
+C1-T32-072 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Anualidad · Especialidad cuantitativa · Indicador · Tres meses
+A) Anualidad → límite de importe que no se puede exceder sin modificación legal
+B) Especialidad cuantitativa → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+C) Indicador → medida del grado de cumplimiento de un objetivo
+D) Tres meses → vigencia presupuestaria ordinaria limitada a un ejercicio
+Clave para después del intento · C · Indicador → medida del grado de cumplimiento de un objetivo · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+
+C1-T32-073 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+relación entre resultados y recursos empleados
+A) Liquidación
+B) Universalidad
+C) Eficiencia
+D) Especialidad temporal
+Clave para después del intento · C · Eficiencia → relación entre resultados y recursos empleados
+
+C1-T32-074 · Ciclo presupuestario · ¿Qué corresponde a «Eficiencia»?
+A) inclusión de la totalidad de gastos e ingresos del sector público estatal
+B) relación entre resultados y recursos empleados
+C) imputación de obligaciones al ejercicio correspondiente según las reglas legales
+D) agrupación de créditos orientada a objetivos definidos
+Clave para después del intento · B · Eficiencia → relación entre resultados y recursos empleados
+
+C1-T32-075 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. relación entre resultados y recursos empleados
+2. inclusión de la totalidad de gastos e ingresos del sector público estatal
+A) Eficiencia · Universalidad
+B) Universalidad · Eficiencia
+C) Eficiencia · Programa de gasto
+D) Especialidad temporal · Universalidad
+Clave para después del intento · A · Eficiencia → relación entre resultados y recursos empleados · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+C1-T32-076 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• relación entre resultados y recursos empleados
+• imputación de obligaciones al ejercicio correspondiente según las reglas legales
+A) Liquidación · Especialidad temporal
+B) Eficiencia · Universalidad
+C) Universalidad · Liquidación
+D) Eficiencia · Especialidad temporal
+Clave para después del intento · D · Eficiencia → relación entre resultados y recursos empleados · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+
+C1-T32-077 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Eficiencia · Especialidad temporal · Liquidación · Universalidad
+A) Liquidación → cierre que refleja resultados de ejecución del ejercicio
+B) Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+C) Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+D) Eficiencia → agrupación de créditos orientada a objetivos definidos
+Clave para después del intento · D · Eficiencia → relación entre resultados y recursos empleados · Programa de gasto → agrupación de créditos orientada a objetivos definidos
+
+C1-T32-078 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Eficiencia · Especialidad temporal · Programa de gasto · Universalidad
+A) Universalidad → imputación de obligaciones al ejercicio correspondiente según las reglas legales
+B) Especialidad temporal → agrupación de créditos orientada a objetivos definidos
+C) Eficiencia → relación entre resultados y recursos empleados
+D) Programa de gasto → inclusión de la totalidad de gastos e ingresos del sector público estatal
+Clave para después del intento · C · Eficiencia → relación entre resultados y recursos empleados · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales · Programa de gasto → agrupación de créditos orientada a objetivos definidos
+
+C1-T32-079 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+grado de logro de objetivos propuestos
+A) Tribunal de Cuentas
+B) Eficacia
+C) Unidad presupuestaria
+D) Prórroga automática
+Clave para después del intento · B · Eficacia → grado de logro de objetivos propuestos
+
+C1-T32-080 · Ciclo presupuestario · ¿Qué corresponde a «Eficacia»?
+A) grado de logro de objetivos propuestos
+B) integración en un marco presupuestario conjunto
+C) continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+D) medida del grado de cumplimiento de un objetivo
+Clave para después del intento · A · Eficacia → grado de logro de objetivos propuestos
+
+C1-T32-081 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. grado de logro de objetivos propuestos
+2. integración en un marco presupuestario conjunto
+A) Eficacia · Unidad presupuestaria
+B) Unidad presupuestaria · Eficacia
+C) Eficacia · Indicador
+D) Prórroga automática · Unidad presupuestaria
+Clave para después del intento · A · Eficacia → grado de logro de objetivos propuestos · Unidad presupuestaria → integración en un marco presupuestario conjunto
+
+C1-T32-082 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• grado de logro de objetivos propuestos
+• continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+A) Tribunal de Cuentas · Prórroga automática
+B) Eficacia · Unidad presupuestaria
+C) Unidad presupuestaria · Tribunal de Cuentas
+D) Eficacia · Prórroga automática
+Clave para después del intento · D · Eficacia → grado de logro de objetivos propuestos · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+
+C1-T32-083 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Eficacia · Prórroga automática · Tribunal de Cuentas · Unidad presupuestaria
+A) Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+B) Unidad presupuestaria → integración en un marco presupuestario conjunto
+C) Eficacia → medida del grado de cumplimiento de un objetivo
+D) Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+Clave para después del intento · C · Eficacia → grado de logro de objetivos propuestos · Indicador → medida del grado de cumplimiento de un objetivo
+
+C1-T32-084 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Eficacia · Indicador · Prórroga automática · Unidad presupuestaria
+A) Unidad presupuestaria → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio
+B) Eficacia → grado de logro de objetivos propuestos
+C) Prórroga automática → medida del grado de cumplimiento de un objetivo
+D) Indicador → integración en un marco presupuestario conjunto
+Clave para después del intento · B · Eficacia → grado de logro de objetivos propuestos · Unidad presupuestaria → integración en un marco presupuestario conjunto · Prórroga automática → continuidad del presupuesto anterior si falta el nuevo al inicio del ejercicio · Indicador → medida del grado de cumplimiento de un objetivo
+
+C1-T32-085 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+cierre que refleja resultados de ejecución del ejercicio
+A) Gobierno
+B) Liquidación
+C) Especialidad cualitativa
+D) Tres meses
+Clave para después del intento · B · Liquidación → cierre que refleja resultados de ejecución del ejercicio
+
+C1-T32-086 · Ciclo presupuestario · ¿Qué corresponde a «Liquidación»?
+A) cierre que refleja resultados de ejecución del ejercicio
+B) vinculación a la finalidad autorizada
+C) antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+D) relación entre resultados y recursos empleados
+Clave para después del intento · A · Liquidación → cierre que refleja resultados de ejecución del ejercicio
+
+C1-T32-087 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. cierre que refleja resultados de ejecución del ejercicio
+2. vinculación a la finalidad autorizada
+A) Especialidad cualitativa · Liquidación
+B) Liquidación · Eficiencia
+C) Tres meses · Especialidad cualitativa
+D) Liquidación · Especialidad cualitativa
+Clave para después del intento · D · Liquidación → cierre que refleja resultados de ejecución del ejercicio · Especialidad cualitativa → vinculación a la finalidad autorizada
+
+C1-T32-088 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cierre que refleja resultados de ejecución del ejercicio
+• antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+A) Gobierno · Tres meses
+B) Liquidación · Especialidad cualitativa
+C) Liquidación · Tres meses
+D) Especialidad cualitativa · Gobierno
+Clave para después del intento · C · Liquidación → cierre que refleja resultados de ejecución del ejercicio · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+
+C1-T32-089 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Especialidad cualitativa · Gobierno · Liquidación · Tres meses
+A) Gobierno → elaboración de los Presupuestos Generales del Estado
+B) Especialidad cualitativa → vinculación a la finalidad autorizada
+C) Liquidación → relación entre resultados y recursos empleados
+D) Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+Clave para después del intento · C · Liquidación → cierre que refleja resultados de ejecución del ejercicio · Eficiencia → relación entre resultados y recursos empleados
+
+C1-T32-090 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Eficiencia · Especialidad cualitativa · Liquidación · Tres meses
+A) Especialidad cualitativa → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso
+B) Liquidación → cierre que refleja resultados de ejecución del ejercicio
+C) Tres meses → relación entre resultados y recursos empleados
+D) Eficiencia → vinculación a la finalidad autorizada
+Clave para después del intento · B · Liquidación → cierre que refleja resultados de ejecución del ejercicio · Especialidad cualitativa → vinculación a la finalidad autorizada · Tres meses → antelación mínima constitucional al vencimiento para presentar el proyecto al Congreso · Eficiencia → relación entre resultados y recursos empleados
+
+C1-T32-091 · Ciclo presupuestario · ¿Qué opción corresponde a esta descripción?
+fiscalización externa suprema de la gestión económica pública
+A) Tribunal de Cuentas
+B) Cortes Generales
+C) Especialidad cuantitativa
+D) Programa de gasto
+Clave para después del intento · A · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+
+C1-T32-092 · Ciclo presupuestario · ¿Qué corresponde a «Tribunal de Cuentas»?
+A) límite de importe que no se puede exceder sin modificación legal
+B) agrupación de créditos orientada a objetivos definidos
+C) grado de logro de objetivos propuestos
+D) fiscalización externa suprema de la gestión económica pública
+Clave para después del intento · D · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+
+C1-T32-093 · Ciclo presupuestario · Identifica en este orden los dos elementos.
+1. fiscalización externa suprema de la gestión económica pública
+2. límite de importe que no se puede exceder sin modificación legal
+A) Especialidad cuantitativa · Tribunal de Cuentas
+B) Tribunal de Cuentas · Eficacia
+C) Programa de gasto · Especialidad cuantitativa
+D) Tribunal de Cuentas · Especialidad cuantitativa
+Clave para después del intento · D · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+
+C1-T32-094 · Ciclo presupuestario · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• fiscalización externa suprema de la gestión económica pública
+• agrupación de créditos orientada a objetivos definidos
+A) Cortes Generales · Programa de gasto
+B) Tribunal de Cuentas · Especialidad cuantitativa
+C) Tribunal de Cuentas · Programa de gasto
+D) Especialidad cuantitativa · Cortes Generales
+Clave para después del intento · C · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública · Programa de gasto → agrupación de créditos orientada a objetivos definidos
+
+C1-T32-095 · Ciclo presupuestario · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cortes Generales · Especialidad cuantitativa · Programa de gasto · Tribunal de Cuentas
+A) Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+B) Tribunal de Cuentas → grado de logro de objetivos propuestos
+C) Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal
+D) Programa de gasto → agrupación de créditos orientada a objetivos definidos
+Clave para después del intento · B · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública · Eficacia → grado de logro de objetivos propuestos
+
+C1-T32-096 · Ciclo presupuestario · Selecciona la única correspondencia correcta.
+Eficacia · Especialidad cuantitativa · Programa de gasto · Tribunal de Cuentas
+A) Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública
+B) Especialidad cuantitativa → agrupación de créditos orientada a objetivos definidos
+C) Programa de gasto → grado de logro de objetivos propuestos
+D) Eficacia → límite de importe que no se puede exceder sin modificación legal
+Clave para después del intento · A · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal · Programa de gasto → agrupación de créditos orientada a objetivos definidos · Eficacia → grado de logro de objetivos propuestos
+
+C1-T32-097 · Ciclo presupuestario · Ordena los conceptos según estas tres pistas.
+1. integración en un marco presupuestario conjunto
+2. relación entre resultados y recursos empleados
+3. elaboración de los Presupuestos Generales del Estado
+A) Unidad presupuestaria · Eficiencia · Gobierno
+B) Gobierno · Eficiencia · Unidad presupuestaria
+C) Unidad presupuestaria · Gobierno · Eficiencia
+D) Unidad presupuestaria · Prórroga automática · Gobierno
+Clave para después del intento · A · Unidad presupuestaria → integración en un marco presupuestario conjunto · Eficiencia → relación entre resultados y recursos empleados · Gobierno → elaboración de los Presupuestos Generales del Estado
+
+C1-T32-098 · Ciclo presupuestario · Ordena los conceptos según estas tres pistas.
+1. vinculación a la finalidad autorizada
+2. grado de logro de objetivos propuestos
+3. examen, enmienda y aprobación del presupuesto estatal
+A) Cortes Generales · Eficacia · Especialidad cualitativa
+B) Especialidad cualitativa · Cortes Generales · Eficacia
+C) Especialidad cualitativa · Tres meses · Cortes Generales
+D) Especialidad cualitativa · Eficacia · Cortes Generales
+Clave para después del intento · D · Especialidad cualitativa → vinculación a la finalidad autorizada · Eficacia → grado de logro de objetivos propuestos · Cortes Generales → examen, enmienda y aprobación del presupuesto estatal
+
+C1-T32-099 · Ciclo presupuestario · Ordena los conceptos según estas tres pistas.
+1. límite de importe que no se puede exceder sin modificación legal
+2. cierre que refleja resultados de ejecución del ejercicio
+3. vigencia presupuestaria ordinaria limitada a un ejercicio
+A) Anualidad · Liquidación · Especialidad cuantitativa
+B) Especialidad cuantitativa · Anualidad · Liquidación
+C) Especialidad cuantitativa · Liquidación · Anualidad
+D) Especialidad cuantitativa · Programa de gasto · Anualidad
+Clave para después del intento · C · Especialidad cuantitativa → límite de importe que no se puede exceder sin modificación legal · Liquidación → cierre que refleja resultados de ejecución del ejercicio · Anualidad → vigencia presupuestaria ordinaria limitada a un ejercicio
+
+C1-T32-100 · Ciclo presupuestario · Ordena los conceptos según estas tres pistas.
+1. imputación de obligaciones al ejercicio correspondiente según las reglas legales
+2. fiscalización externa suprema de la gestión económica pública
+3. inclusión de la totalidad de gastos e ingresos del sector público estatal
+A) Universalidad · Tribunal de Cuentas · Especialidad temporal
+B) Especialidad temporal · Tribunal de Cuentas · Universalidad
+C) Especialidad temporal · Universalidad · Tribunal de Cuentas
+D) Especialidad temporal · Indicador · Universalidad
+Clave para después del intento · B · Especialidad temporal → imputación de obligaciones al ejercicio correspondiente según las reglas legales · Tribunal de Cuentas → fiscalización externa suprema de la gestión económica pública · Universalidad → inclusión de la totalidad de gastos e ingresos del sector público estatal
+
+Fuentes del tema
+
+Constitución · art. 134 https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134
+
+Constitución · art. 135 https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135
+
+Constitución · art. 136 https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136
+
+Ley 47/2003 · art. 26 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a26
+
+Ley 47/2003 · art. 27 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27
+
+Ley 47/2003 · art. 32 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a32
+
+Ley 47/2003 · art. 34 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34
+
+Ley 47/2003 · art. 42 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a42
+
+Ley 47/2003 · art. 46 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a46
+
+Ley 47/2003 · art. 49 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a49

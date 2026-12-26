@@ -1,0 +1,870 @@
+Tema 43 · Access 365
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Access 365 · bases de datos
+
+Tabla:almacena datos en registros y campos
+
+Registro:fila con datos de una instancia de la entidad
+
+Campo:columna que almacena un atributo
+
+Clave principal:identificador único designado para los registros de la tabla
+
+Clave externa:campo o conjunto que referencia la clave de otra tabla
+
+Integridad referencial:impide referencias huérfanas en relaciones configuradas
+
+Relación uno a varios:un cliente tiene varias facturas y cada factura pertenece a un cliente
+
+Tabla intermedia:resuelve una relación de varios a varios con dos relaciones de uno a varios
+
+Consulta de selección:recupera registros según criterios sin modificar los originales
+
+Consulta de actualización:cambia valores de campos en registros ya existentes
+
+Consulta de eliminación:suprime registros que cumplen una condición
+
+Consulta de datos anexados:agrega registros a una tabla existente a partir de otra fuente
+
+Consulta de creación de tabla:genera una tabla nueva con los resultados obtenidos
+
+Formulario:interfaz personalizable para introducir y editar registros
+
+Informe:diseño para agrupar, presentar e imprimir datos
+
+Autonumeración:tipo de campo que genera automáticamente un valor para cada nuevo registro
+
+Práctica oral
+
+C1-T43-001 · ¿Qué opción corresponde a esta descripción?
+almacena datos en registros y campos
+A) Registro
+B) Relación uno a varios
+C) Consulta de datos anexados
+D) Tabla
+Clave para después del intento · D · Tabla → almacena datos en registros y campos
+
+C1-T43-002 · Access 365 · ¿Qué corresponde a «Tabla»?
+A) un cliente tiene varias facturas y cada factura pertenece a un cliente
+B) agrega registros a una tabla existente a partir de otra fuente
+C) almacena datos en registros y campos
+D) diseño para agrupar, presentar e imprimir datos
+Clave para después del intento · C · Tabla → almacena datos en registros y campos
+
+C1-T43-003 · Identifica en este orden los dos elementos.
+1. almacena datos en registros y campos
+2. un cliente tiene varias facturas y cada factura pertenece a un cliente
+A) Relación uno a varios · Tabla
+B) Tabla · Relación uno a varios
+C) Tabla · Informe
+D) Consulta de datos anexados · Relación uno a varios
+Clave para después del intento · B · Tabla → almacena datos en registros y campos · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+
+C1-T43-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• almacena datos en registros y campos
+• agrega registros a una tabla existente a partir de otra fuente
+A) Tabla · Consulta de datos anexados
+B) Registro · Consulta de datos anexados
+C) Tabla · Relación uno a varios
+D) Relación uno a varios · Registro
+Clave para después del intento · A · Tabla → almacena datos en registros y campos · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+
+C1-T43-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consulta de datos anexados · Registro · Relación uno a varios · Tabla
+A) Tabla → diseño para agrupar, presentar e imprimir datos
+B) Registro → fila con datos de una instancia de la entidad
+C) Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+D) Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+Clave para después del intento · A · Tabla → almacena datos en registros y campos · Informe → diseño para agrupar, presentar e imprimir datos
+
+C1-T43-006 · Selecciona la única correspondencia correcta.
+Consulta de datos anexados · Informe · Relación uno a varios · Tabla
+A) Relación uno a varios → agrega registros a una tabla existente a partir de otra fuente
+B) Consulta de datos anexados → diseño para agrupar, presentar e imprimir datos
+C) Informe → un cliente tiene varias facturas y cada factura pertenece a un cliente
+D) Tabla → almacena datos en registros y campos
+Clave para después del intento · D · Tabla → almacena datos en registros y campos · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente · Informe → diseño para agrupar, presentar e imprimir datos
+
+C1-T43-007 · ¿Qué opción corresponde a esta descripción?
+fila con datos de una instancia de la entidad
+A) Campo
+B) Tabla intermedia
+C) Registro
+D) Consulta de creación de tabla
+Clave para después del intento · C · Registro → fila con datos de una instancia de la entidad
+
+C1-T43-008 · Access 365 · ¿Qué corresponde a «Registro»?
+A) resuelve una relación de varios a varios con dos relaciones de uno a varios
+B) fila con datos de una instancia de la entidad
+C) genera una tabla nueva con los resultados obtenidos
+D) tipo de campo que genera automáticamente un valor para cada nuevo registro
+Clave para después del intento · B · Registro → fila con datos de una instancia de la entidad
+
+C1-T43-009 · Identifica en este orden los dos elementos.
+1. fila con datos de una instancia de la entidad
+2. resuelve una relación de varios a varios con dos relaciones de uno a varios
+A) Tabla intermedia · Registro
+B) Registro · Tabla intermedia
+C) Registro · Autonumeración
+D) Consulta de creación de tabla · Tabla intermedia
+Clave para después del intento · B · Registro → fila con datos de una instancia de la entidad · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+
+C1-T43-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• fila con datos de una instancia de la entidad
+• genera una tabla nueva con los resultados obtenidos
+A) Registro · Consulta de creación de tabla
+B) Campo · Consulta de creación de tabla
+C) Registro · Tabla intermedia
+D) Tabla intermedia · Campo
+Clave para después del intento · A · Registro → fila con datos de una instancia de la entidad · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+
+C1-T43-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Campo · Consulta de creación de tabla · Registro · Tabla intermedia
+A) Campo → columna que almacena un atributo
+B) Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+C) Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+D) Registro → tipo de campo que genera automáticamente un valor para cada nuevo registro
+Clave para después del intento · D · Registro → fila con datos de una instancia de la entidad · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+
+C1-T43-012 · Selecciona la única correspondencia correcta.
+Autonumeración · Consulta de creación de tabla · Registro · Tabla intermedia
+A) Tabla intermedia → genera una tabla nueva con los resultados obtenidos
+B) Consulta de creación de tabla → tipo de campo que genera automáticamente un valor para cada nuevo registro
+C) Registro → fila con datos de una instancia de la entidad
+D) Autonumeración → resuelve una relación de varios a varios con dos relaciones de uno a varios
+Clave para después del intento · C · Registro → fila con datos de una instancia de la entidad · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+
+C1-T43-013 · ¿Qué opción corresponde a esta descripción?
+columna que almacena un atributo
+A) Clave principal
+B) Consulta de selección
+C) Campo
+D) Formulario
+Clave para después del intento · C · Campo → columna que almacena un atributo
+
+C1-T43-014 · Access 365 · ¿Qué corresponde a «Campo»?
+A) recupera registros según criterios sin modificar los originales
+B) columna que almacena un atributo
+C) interfaz personalizable para introducir y editar registros
+D) almacena datos en registros y campos
+Clave para después del intento · B · Campo → columna que almacena un atributo
+
+C1-T43-015 · Identifica en este orden los dos elementos.
+1. columna que almacena un atributo
+2. recupera registros según criterios sin modificar los originales
+A) Campo · Consulta de selección
+B) Consulta de selección · Campo
+C) Campo · Tabla
+D) Formulario · Consulta de selección
+Clave para después del intento · A · Campo → columna que almacena un atributo · Consulta de selección → recupera registros según criterios sin modificar los originales
+
+C1-T43-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• columna que almacena un atributo
+• interfaz personalizable para introducir y editar registros
+A) Clave principal · Formulario
+B) Campo · Consulta de selección
+C) Consulta de selección · Clave principal
+D) Campo · Formulario
+Clave para después del intento · D · Campo → columna que almacena un atributo · Formulario → interfaz personalizable para introducir y editar registros
+
+C1-T43-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Campo · Clave principal · Consulta de selección · Formulario
+A) Clave principal → identificador único designado para los registros de la tabla
+B) Consulta de selección → recupera registros según criterios sin modificar los originales
+C) Formulario → interfaz personalizable para introducir y editar registros
+D) Campo → almacena datos en registros y campos
+Clave para después del intento · D · Campo → columna que almacena un atributo · Tabla → almacena datos en registros y campos
+
+C1-T43-018 · Selecciona la única correspondencia correcta.
+Campo · Consulta de selección · Formulario · Tabla
+A) Consulta de selección → interfaz personalizable para introducir y editar registros
+B) Formulario → almacena datos en registros y campos
+C) Campo → columna que almacena un atributo
+D) Tabla → recupera registros según criterios sin modificar los originales
+Clave para después del intento · C · Campo → columna que almacena un atributo · Consulta de selección → recupera registros según criterios sin modificar los originales · Formulario → interfaz personalizable para introducir y editar registros · Tabla → almacena datos en registros y campos
+
+C1-T43-019 · ¿Qué opción corresponde a esta descripción?
+identificador único designado para los registros de la tabla
+A) Clave externa
+B) Clave principal
+C) Consulta de actualización
+D) Informe
+Clave para después del intento · B · Clave principal → identificador único designado para los registros de la tabla
+
+C1-T43-020 · Access 365 · ¿Qué corresponde a «Clave principal»?
+A) identificador único designado para los registros de la tabla
+B) cambia valores de campos en registros ya existentes
+C) diseño para agrupar, presentar e imprimir datos
+D) fila con datos de una instancia de la entidad
+Clave para después del intento · A · Clave principal → identificador único designado para los registros de la tabla
+
+C1-T43-021 · Identifica en este orden los dos elementos.
+1. identificador único designado para los registros de la tabla
+2. cambia valores de campos en registros ya existentes
+A) Clave principal · Consulta de actualización
+B) Consulta de actualización · Clave principal
+C) Clave principal · Registro
+D) Informe · Consulta de actualización
+Clave para después del intento · A · Clave principal → identificador único designado para los registros de la tabla · Consulta de actualización → cambia valores de campos en registros ya existentes
+
+C1-T43-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• identificador único designado para los registros de la tabla
+• diseño para agrupar, presentar e imprimir datos
+A) Clave externa · Informe
+B) Clave principal · Consulta de actualización
+C) Consulta de actualización · Clave externa
+D) Clave principal · Informe
+Clave para después del intento · D · Clave principal → identificador único designado para los registros de la tabla · Informe → diseño para agrupar, presentar e imprimir datos
+
+C1-T43-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clave externa · Clave principal · Consulta de actualización · Informe
+A) Clave externa → campo o conjunto que referencia la clave de otra tabla
+B) Consulta de actualización → cambia valores de campos en registros ya existentes
+C) Clave principal → fila con datos de una instancia de la entidad
+D) Informe → diseño para agrupar, presentar e imprimir datos
+Clave para después del intento · C · Clave principal → identificador único designado para los registros de la tabla · Registro → fila con datos de una instancia de la entidad
+
+C1-T43-024 · Selecciona la única correspondencia correcta.
+Clave principal · Consulta de actualización · Informe · Registro
+A) Consulta de actualización → diseño para agrupar, presentar e imprimir datos
+B) Clave principal → identificador único designado para los registros de la tabla
+C) Informe → fila con datos de una instancia de la entidad
+D) Registro → cambia valores de campos en registros ya existentes
+Clave para después del intento · B · Clave principal → identificador único designado para los registros de la tabla · Consulta de actualización → cambia valores de campos en registros ya existentes · Informe → diseño para agrupar, presentar e imprimir datos · Registro → fila con datos de una instancia de la entidad
+
+C1-T43-025 · ¿Qué opción corresponde a esta descripción?
+campo o conjunto que referencia la clave de otra tabla
+A) Integridad referencial
+B) Clave externa
+C) Consulta de eliminación
+D) Autonumeración
+Clave para después del intento · B · Clave externa → campo o conjunto que referencia la clave de otra tabla
+
+C1-T43-026 · Access 365 · ¿Qué corresponde a «Clave externa»?
+A) campo o conjunto que referencia la clave de otra tabla
+B) suprime registros que cumplen una condición
+C) tipo de campo que genera automáticamente un valor para cada nuevo registro
+D) columna que almacena un atributo
+Clave para después del intento · A · Clave externa → campo o conjunto que referencia la clave de otra tabla
+
+C1-T43-027 · Identifica en este orden los dos elementos.
+1. campo o conjunto que referencia la clave de otra tabla
+2. suprime registros que cumplen una condición
+A) Consulta de eliminación · Clave externa
+B) Clave externa · Campo
+C) Autonumeración · Consulta de eliminación
+D) Clave externa · Consulta de eliminación
+Clave para después del intento · D · Clave externa → campo o conjunto que referencia la clave de otra tabla · Consulta de eliminación → suprime registros que cumplen una condición
+
+C1-T43-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• campo o conjunto que referencia la clave de otra tabla
+• tipo de campo que genera automáticamente un valor para cada nuevo registro
+A) Integridad referencial · Autonumeración
+B) Clave externa · Consulta de eliminación
+C) Clave externa · Autonumeración
+D) Consulta de eliminación · Integridad referencial
+Clave para después del intento · C · Clave externa → campo o conjunto que referencia la clave de otra tabla · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+
+C1-T43-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Autonumeración · Clave externa · Consulta de eliminación · Integridad referencial
+A) Integridad referencial → impide referencias huérfanas en relaciones configuradas
+B) Consulta de eliminación → suprime registros que cumplen una condición
+C) Clave externa → columna que almacena un atributo
+D) Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+Clave para después del intento · C · Clave externa → campo o conjunto que referencia la clave de otra tabla · Campo → columna que almacena un atributo
+
+C1-T43-030 · Selecciona la única correspondencia correcta.
+Autonumeración · Campo · Clave externa · Consulta de eliminación
+A) Consulta de eliminación → tipo de campo que genera automáticamente un valor para cada nuevo registro
+B) Clave externa → campo o conjunto que referencia la clave de otra tabla
+C) Autonumeración → columna que almacena un atributo
+D) Campo → suprime registros que cumplen una condición
+Clave para después del intento · B · Clave externa → campo o conjunto que referencia la clave de otra tabla · Consulta de eliminación → suprime registros que cumplen una condición · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro · Campo → columna que almacena un atributo
+
+C1-T43-031 · ¿Qué opción corresponde a esta descripción?
+impide referencias huérfanas en relaciones configuradas
+A) Integridad referencial
+B) Relación uno a varios
+C) Consulta de datos anexados
+D) Tabla
+Clave para después del intento · A · Integridad referencial → impide referencias huérfanas en relaciones configuradas
+
+C1-T43-032 · Access 365 · ¿Qué corresponde a «Integridad referencial»?
+A) agrega registros a una tabla existente a partir de otra fuente
+B) almacena datos en registros y campos
+C) identificador único designado para los registros de la tabla
+D) impide referencias huérfanas en relaciones configuradas
+Clave para después del intento · D · Integridad referencial → impide referencias huérfanas en relaciones configuradas
+
+C1-T43-033 · Identifica en este orden los dos elementos.
+1. impide referencias huérfanas en relaciones configuradas
+2. agrega registros a una tabla existente a partir de otra fuente
+A) Consulta de datos anexados · Integridad referencial
+B) Integridad referencial · Clave principal
+C) Tabla · Consulta de datos anexados
+D) Integridad referencial · Consulta de datos anexados
+Clave para después del intento · D · Integridad referencial → impide referencias huérfanas en relaciones configuradas · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+
+C1-T43-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• impide referencias huérfanas en relaciones configuradas
+• almacena datos en registros y campos
+A) Relación uno a varios · Tabla
+B) Integridad referencial · Consulta de datos anexados
+C) Integridad referencial · Tabla
+D) Consulta de datos anexados · Relación uno a varios
+Clave para después del intento · C · Integridad referencial → impide referencias huérfanas en relaciones configuradas · Tabla → almacena datos en registros y campos
+
+C1-T43-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consulta de datos anexados · Integridad referencial · Relación uno a varios · Tabla
+A) Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+B) Integridad referencial → identificador único designado para los registros de la tabla
+C) Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+D) Tabla → almacena datos en registros y campos
+Clave para después del intento · B · Integridad referencial → impide referencias huérfanas en relaciones configuradas · Clave principal → identificador único designado para los registros de la tabla
+
+C1-T43-036 · Selecciona la única correspondencia correcta.
+Clave principal · Consulta de datos anexados · Integridad referencial · Tabla
+A) Integridad referencial → impide referencias huérfanas en relaciones configuradas
+B) Consulta de datos anexados → almacena datos en registros y campos
+C) Tabla → identificador único designado para los registros de la tabla
+D) Clave principal → agrega registros a una tabla existente a partir de otra fuente
+Clave para después del intento · A · Integridad referencial → impide referencias huérfanas en relaciones configuradas · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente · Tabla → almacena datos en registros y campos · Clave principal → identificador único designado para los registros de la tabla
+
+C1-T43-037 · ¿Qué opción corresponde a esta descripción?
+un cliente tiene varias facturas y cada factura pertenece a un cliente
+A) Relación uno a varios
+B) Tabla intermedia
+C) Consulta de creación de tabla
+D) Registro
+Clave para después del intento · A · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+
+C1-T43-038 · Access 365 · ¿Qué corresponde a «Relación uno a varios»?
+A) genera una tabla nueva con los resultados obtenidos
+B) fila con datos de una instancia de la entidad
+C) campo o conjunto que referencia la clave de otra tabla
+D) un cliente tiene varias facturas y cada factura pertenece a un cliente
+Clave para después del intento · D · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+
+C1-T43-039 · Identifica en este orden los dos elementos.
+1. un cliente tiene varias facturas y cada factura pertenece a un cliente
+2. genera una tabla nueva con los resultados obtenidos
+A) Consulta de creación de tabla · Relación uno a varios
+B) Relación uno a varios · Clave externa
+C) Relación uno a varios · Consulta de creación de tabla
+D) Registro · Consulta de creación de tabla
+Clave para después del intento · C · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+
+C1-T43-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• un cliente tiene varias facturas y cada factura pertenece a un cliente
+• fila con datos de una instancia de la entidad
+A) Tabla intermedia · Registro
+B) Relación uno a varios · Registro
+C) Relación uno a varios · Consulta de creación de tabla
+D) Consulta de creación de tabla · Tabla intermedia
+Clave para después del intento · B · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente · Registro → fila con datos de una instancia de la entidad
+
+C1-T43-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consulta de creación de tabla · Registro · Relación uno a varios · Tabla intermedia
+A) Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+B) Relación uno a varios → campo o conjunto que referencia la clave de otra tabla
+C) Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+D) Registro → fila con datos de una instancia de la entidad
+Clave para después del intento · B · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente · Clave externa → campo o conjunto que referencia la clave de otra tabla
+
+C1-T43-042 · Selecciona la única correspondencia correcta.
+Clave externa · Consulta de creación de tabla · Registro · Relación uno a varios
+A) Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+B) Consulta de creación de tabla → fila con datos de una instancia de la entidad
+C) Registro → campo o conjunto que referencia la clave de otra tabla
+D) Clave externa → genera una tabla nueva con los resultados obtenidos
+Clave para después del intento · A · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos · Registro → fila con datos de una instancia de la entidad · Clave externa → campo o conjunto que referencia la clave de otra tabla
+
+C1-T43-043 · ¿Qué opción corresponde a esta descripción?
+resuelve una relación de varios a varios con dos relaciones de uno a varios
+A) Consulta de selección
+B) Formulario
+C) Campo
+D) Tabla intermedia
+Clave para después del intento · D · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+
+C1-T43-044 · Access 365 · ¿Qué corresponde a «Tabla intermedia»?
+A) interfaz personalizable para introducir y editar registros
+B) columna que almacena un atributo
+C) resuelve una relación de varios a varios con dos relaciones de uno a varios
+D) impide referencias huérfanas en relaciones configuradas
+Clave para después del intento · C · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+
+C1-T43-045 · Identifica en este orden los dos elementos.
+1. resuelve una relación de varios a varios con dos relaciones de uno a varios
+2. interfaz personalizable para introducir y editar registros
+A) Formulario · Tabla intermedia
+B) Tabla intermedia · Integridad referencial
+C) Tabla intermedia · Formulario
+D) Campo · Formulario
+Clave para después del intento · C · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios · Formulario → interfaz personalizable para introducir y editar registros
+
+C1-T43-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• resuelve una relación de varios a varios con dos relaciones de uno a varios
+• columna que almacena un atributo
+A) Consulta de selección · Campo
+B) Tabla intermedia · Campo
+C) Tabla intermedia · Formulario
+D) Formulario · Consulta de selección
+Clave para después del intento · B · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios · Campo → columna que almacena un atributo
+
+C1-T43-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Campo · Consulta de selección · Formulario · Tabla intermedia
+A) Tabla intermedia → impide referencias huérfanas en relaciones configuradas
+B) Consulta de selección → recupera registros según criterios sin modificar los originales
+C) Formulario → interfaz personalizable para introducir y editar registros
+D) Campo → columna que almacena un atributo
+Clave para después del intento · A · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios · Integridad referencial → impide referencias huérfanas en relaciones configuradas
+
+C1-T43-048 · Selecciona la única correspondencia correcta.
+Campo · Formulario · Integridad referencial · Tabla intermedia
+A) Formulario → columna que almacena un atributo
+B) Campo → impide referencias huérfanas en relaciones configuradas
+C) Integridad referencial → interfaz personalizable para introducir y editar registros
+D) Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+Clave para después del intento · D · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios · Formulario → interfaz personalizable para introducir y editar registros · Campo → columna que almacena un atributo · Integridad referencial → impide referencias huérfanas en relaciones configuradas
+
+C1-T43-049 · ¿Qué opción corresponde a esta descripción?
+recupera registros según criterios sin modificar los originales
+A) Consulta de actualización
+B) Informe
+C) Clave principal
+D) Consulta de selección
+Clave para después del intento · D · Consulta de selección → recupera registros según criterios sin modificar los originales
+
+C1-T43-050 · Access 365 · ¿Qué corresponde a «Consulta de selección»?
+A) diseño para agrupar, presentar e imprimir datos
+B) identificador único designado para los registros de la tabla
+C) recupera registros según criterios sin modificar los originales
+D) un cliente tiene varias facturas y cada factura pertenece a un cliente
+Clave para después del intento · C · Consulta de selección → recupera registros según criterios sin modificar los originales
+
+C1-T43-051 · Identifica en este orden los dos elementos.
+1. recupera registros según criterios sin modificar los originales
+2. diseño para agrupar, presentar e imprimir datos
+A) Informe · Consulta de selección
+B) Consulta de selección · Informe
+C) Consulta de selección · Relación uno a varios
+D) Clave principal · Informe
+Clave para después del intento · B · Consulta de selección → recupera registros según criterios sin modificar los originales · Informe → diseño para agrupar, presentar e imprimir datos
+
+C1-T43-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• recupera registros según criterios sin modificar los originales
+• identificador único designado para los registros de la tabla
+A) Consulta de selección · Clave principal
+B) Consulta de actualización · Clave principal
+C) Consulta de selección · Informe
+D) Informe · Consulta de actualización
+Clave para después del intento · A · Consulta de selección → recupera registros según criterios sin modificar los originales · Clave principal → identificador único designado para los registros de la tabla
+
+C1-T43-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clave principal · Consulta de actualización · Consulta de selección · Informe
+A) Consulta de selección → un cliente tiene varias facturas y cada factura pertenece a un cliente
+B) Consulta de actualización → cambia valores de campos en registros ya existentes
+C) Informe → diseño para agrupar, presentar e imprimir datos
+D) Clave principal → identificador único designado para los registros de la tabla
+Clave para después del intento · A · Consulta de selección → recupera registros según criterios sin modificar los originales · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+
+C1-T43-054 · Selecciona la única correspondencia correcta.
+Clave principal · Consulta de selección · Informe · Relación uno a varios
+A) Informe → identificador único designado para los registros de la tabla
+B) Clave principal → un cliente tiene varias facturas y cada factura pertenece a un cliente
+C) Relación uno a varios → diseño para agrupar, presentar e imprimir datos
+D) Consulta de selección → recupera registros según criterios sin modificar los originales
+Clave para después del intento · D · Consulta de selección → recupera registros según criterios sin modificar los originales · Informe → diseño para agrupar, presentar e imprimir datos · Clave principal → identificador único designado para los registros de la tabla · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+
+C1-T43-055 · ¿Qué opción corresponde a esta descripción?
+cambia valores de campos en registros ya existentes
+A) Consulta de eliminación
+B) Autonumeración
+C) Consulta de actualización
+D) Clave externa
+Clave para después del intento · C · Consulta de actualización → cambia valores de campos en registros ya existentes
+
+C1-T43-056 · Access 365 · ¿Qué corresponde a «Consulta de actualización»?
+A) tipo de campo que genera automáticamente un valor para cada nuevo registro
+B) cambia valores de campos en registros ya existentes
+C) campo o conjunto que referencia la clave de otra tabla
+D) resuelve una relación de varios a varios con dos relaciones de uno a varios
+Clave para después del intento · B · Consulta de actualización → cambia valores de campos en registros ya existentes
+
+C1-T43-057 · Identifica en este orden los dos elementos.
+1. cambia valores de campos en registros ya existentes
+2. tipo de campo que genera automáticamente un valor para cada nuevo registro
+A) Autonumeración · Consulta de actualización
+B) Consulta de actualización · Autonumeración
+C) Consulta de actualización · Tabla intermedia
+D) Clave externa · Autonumeración
+Clave para después del intento · B · Consulta de actualización → cambia valores de campos en registros ya existentes · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+
+C1-T43-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cambia valores de campos en registros ya existentes
+• campo o conjunto que referencia la clave de otra tabla
+A) Consulta de actualización · Clave externa
+B) Consulta de eliminación · Clave externa
+C) Consulta de actualización · Autonumeración
+D) Autonumeración · Consulta de eliminación
+Clave para después del intento · A · Consulta de actualización → cambia valores de campos en registros ya existentes · Clave externa → campo o conjunto que referencia la clave de otra tabla
+
+C1-T43-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Autonumeración · Clave externa · Consulta de actualización · Consulta de eliminación
+A) Consulta de eliminación → suprime registros que cumplen una condición
+B) Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+C) Clave externa → campo o conjunto que referencia la clave de otra tabla
+D) Consulta de actualización → resuelve una relación de varios a varios con dos relaciones de uno a varios
+Clave para después del intento · D · Consulta de actualización → cambia valores de campos en registros ya existentes · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+
+C1-T43-060 · Selecciona la única correspondencia correcta.
+Autonumeración · Clave externa · Consulta de actualización · Tabla intermedia
+A) Autonumeración → campo o conjunto que referencia la clave de otra tabla
+B) Clave externa → resuelve una relación de varios a varios con dos relaciones de uno a varios
+C) Consulta de actualización → cambia valores de campos en registros ya existentes
+D) Tabla intermedia → tipo de campo que genera automáticamente un valor para cada nuevo registro
+Clave para después del intento · C · Consulta de actualización → cambia valores de campos en registros ya existentes · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro · Clave externa → campo o conjunto que referencia la clave de otra tabla · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+
+C1-T43-061 · ¿Qué opción corresponde a esta descripción?
+suprime registros que cumplen una condición
+A) Consulta de datos anexados
+B) Tabla
+C) Consulta de eliminación
+D) Integridad referencial
+Clave para después del intento · C · Consulta de eliminación → suprime registros que cumplen una condición
+
+C1-T43-062 · Access 365 · ¿Qué corresponde a «Consulta de eliminación»?
+A) almacena datos en registros y campos
+B) suprime registros que cumplen una condición
+C) impide referencias huérfanas en relaciones configuradas
+D) recupera registros según criterios sin modificar los originales
+Clave para después del intento · B · Consulta de eliminación → suprime registros que cumplen una condición
+
+C1-T43-063 · Identifica en este orden los dos elementos.
+1. suprime registros que cumplen una condición
+2. almacena datos en registros y campos
+A) Consulta de eliminación · Tabla
+B) Tabla · Consulta de eliminación
+C) Consulta de eliminación · Consulta de selección
+D) Integridad referencial · Tabla
+Clave para después del intento · A · Consulta de eliminación → suprime registros que cumplen una condición · Tabla → almacena datos en registros y campos
+
+C1-T43-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• suprime registros que cumplen una condición
+• impide referencias huérfanas en relaciones configuradas
+A) Consulta de datos anexados · Integridad referencial
+B) Consulta de eliminación · Tabla
+C) Tabla · Consulta de datos anexados
+D) Consulta de eliminación · Integridad referencial
+Clave para después del intento · D · Consulta de eliminación → suprime registros que cumplen una condición · Integridad referencial → impide referencias huérfanas en relaciones configuradas
+
+C1-T43-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consulta de datos anexados · Consulta de eliminación · Integridad referencial · Tabla
+A) Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+B) Tabla → almacena datos en registros y campos
+C) Integridad referencial → impide referencias huérfanas en relaciones configuradas
+D) Consulta de eliminación → recupera registros según criterios sin modificar los originales
+Clave para después del intento · D · Consulta de eliminación → suprime registros que cumplen una condición · Consulta de selección → recupera registros según criterios sin modificar los originales
+
+C1-T43-066 · Selecciona la única correspondencia correcta.
+Consulta de eliminación · Consulta de selección · Integridad referencial · Tabla
+A) Tabla → impide referencias huérfanas en relaciones configuradas
+B) Integridad referencial → recupera registros según criterios sin modificar los originales
+C) Consulta de eliminación → suprime registros que cumplen una condición
+D) Consulta de selección → almacena datos en registros y campos
+Clave para después del intento · C · Consulta de eliminación → suprime registros que cumplen una condición · Tabla → almacena datos en registros y campos · Integridad referencial → impide referencias huérfanas en relaciones configuradas · Consulta de selección → recupera registros según criterios sin modificar los originales
+
+C1-T43-067 · ¿Qué opción corresponde a esta descripción?
+agrega registros a una tabla existente a partir de otra fuente
+A) Consulta de creación de tabla
+B) Consulta de datos anexados
+C) Registro
+D) Relación uno a varios
+Clave para después del intento · B · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+
+C1-T43-068 · Access 365 · ¿Qué corresponde a «Consulta de datos anexados»?
+A) agrega registros a una tabla existente a partir de otra fuente
+B) fila con datos de una instancia de la entidad
+C) un cliente tiene varias facturas y cada factura pertenece a un cliente
+D) cambia valores de campos en registros ya existentes
+Clave para después del intento · A · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+
+C1-T43-069 · Identifica en este orden los dos elementos.
+1. agrega registros a una tabla existente a partir de otra fuente
+2. fila con datos de una instancia de la entidad
+A) Consulta de datos anexados · Registro
+B) Registro · Consulta de datos anexados
+C) Consulta de datos anexados · Consulta de actualización
+D) Relación uno a varios · Registro
+Clave para después del intento · A · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente · Registro → fila con datos de una instancia de la entidad
+
+C1-T43-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• agrega registros a una tabla existente a partir de otra fuente
+• un cliente tiene varias facturas y cada factura pertenece a un cliente
+A) Consulta de creación de tabla · Relación uno a varios
+B) Consulta de datos anexados · Registro
+C) Registro · Consulta de creación de tabla
+D) Consulta de datos anexados · Relación uno a varios
+Clave para después del intento · D · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+
+C1-T43-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consulta de creación de tabla · Consulta de datos anexados · Registro · Relación uno a varios
+A) Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+B) Registro → fila con datos de una instancia de la entidad
+C) Consulta de datos anexados → cambia valores de campos en registros ya existentes
+D) Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente
+Clave para después del intento · C · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente · Consulta de actualización → cambia valores de campos en registros ya existentes
+
+C1-T43-072 · Selecciona la única correspondencia correcta.
+Consulta de actualización · Consulta de datos anexados · Registro · Relación uno a varios
+A) Registro → un cliente tiene varias facturas y cada factura pertenece a un cliente
+B) Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+C) Relación uno a varios → cambia valores de campos en registros ya existentes
+D) Consulta de actualización → fila con datos de una instancia de la entidad
+Clave para después del intento · B · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente · Registro → fila con datos de una instancia de la entidad · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente · Consulta de actualización → cambia valores de campos en registros ya existentes
+
+C1-T43-073 · ¿Qué opción corresponde a esta descripción?
+genera una tabla nueva con los resultados obtenidos
+A) Formulario
+B) Consulta de creación de tabla
+C) Campo
+D) Tabla intermedia
+Clave para después del intento · B · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+
+C1-T43-074 · Access 365 · ¿Qué corresponde a «Consulta de creación de tabla»?
+A) genera una tabla nueva con los resultados obtenidos
+B) columna que almacena un atributo
+C) resuelve una relación de varios a varios con dos relaciones de uno a varios
+D) suprime registros que cumplen una condición
+Clave para después del intento · A · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+
+C1-T43-075 · Identifica en este orden los dos elementos.
+1. genera una tabla nueva con los resultados obtenidos
+2. columna que almacena un atributo
+A) Campo · Consulta de creación de tabla
+B) Consulta de creación de tabla · Consulta de eliminación
+C) Tabla intermedia · Campo
+D) Consulta de creación de tabla · Campo
+Clave para después del intento · D · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos · Campo → columna que almacena un atributo
+
+C1-T43-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• genera una tabla nueva con los resultados obtenidos
+• resuelve una relación de varios a varios con dos relaciones de uno a varios
+A) Formulario · Tabla intermedia
+B) Consulta de creación de tabla · Campo
+C) Consulta de creación de tabla · Tabla intermedia
+D) Campo · Formulario
+Clave para después del intento · C · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+
+C1-T43-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Campo · Consulta de creación de tabla · Formulario · Tabla intermedia
+A) Formulario → interfaz personalizable para introducir y editar registros
+B) Campo → columna que almacena un atributo
+C) Consulta de creación de tabla → suprime registros que cumplen una condición
+D) Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios
+Clave para después del intento · C · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos · Consulta de eliminación → suprime registros que cumplen una condición
+
+C1-T43-078 · Selecciona la única correspondencia correcta.
+Campo · Consulta de creación de tabla · Consulta de eliminación · Tabla intermedia
+A) Campo → resuelve una relación de varios a varios con dos relaciones de uno a varios
+B) Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+C) Tabla intermedia → suprime registros que cumplen una condición
+D) Consulta de eliminación → columna que almacena un atributo
+Clave para después del intento · B · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos · Campo → columna que almacena un atributo · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios · Consulta de eliminación → suprime registros que cumplen una condición
+
+C1-T43-079 · ¿Qué opción corresponde a esta descripción?
+interfaz personalizable para introducir y editar registros
+A) Formulario
+B) Informe
+C) Clave principal
+D) Consulta de selección
+Clave para después del intento · A · Formulario → interfaz personalizable para introducir y editar registros
+
+C1-T43-080 · Access 365 · ¿Qué corresponde a «Formulario»?
+A) identificador único designado para los registros de la tabla
+B) recupera registros según criterios sin modificar los originales
+C) agrega registros a una tabla existente a partir de otra fuente
+D) interfaz personalizable para introducir y editar registros
+Clave para después del intento · D · Formulario → interfaz personalizable para introducir y editar registros
+
+C1-T43-081 · Identifica en este orden los dos elementos.
+1. interfaz personalizable para introducir y editar registros
+2. identificador único designado para los registros de la tabla
+A) Clave principal · Formulario
+B) Formulario · Consulta de datos anexados
+C) Consulta de selección · Clave principal
+D) Formulario · Clave principal
+Clave para después del intento · D · Formulario → interfaz personalizable para introducir y editar registros · Clave principal → identificador único designado para los registros de la tabla
+
+C1-T43-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• interfaz personalizable para introducir y editar registros
+• recupera registros según criterios sin modificar los originales
+A) Informe · Consulta de selección
+B) Formulario · Clave principal
+C) Formulario · Consulta de selección
+D) Clave principal · Informe
+Clave para después del intento · C · Formulario → interfaz personalizable para introducir y editar registros · Consulta de selección → recupera registros según criterios sin modificar los originales
+
+C1-T43-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clave principal · Consulta de selección · Formulario · Informe
+A) Informe → diseño para agrupar, presentar e imprimir datos
+B) Formulario → agrega registros a una tabla existente a partir de otra fuente
+C) Clave principal → identificador único designado para los registros de la tabla
+D) Consulta de selección → recupera registros según criterios sin modificar los originales
+Clave para después del intento · B · Formulario → interfaz personalizable para introducir y editar registros · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+
+C1-T43-084 · Selecciona la única correspondencia correcta.
+Clave principal · Consulta de datos anexados · Consulta de selección · Formulario
+A) Formulario → interfaz personalizable para introducir y editar registros
+B) Clave principal → recupera registros según criterios sin modificar los originales
+C) Consulta de selección → agrega registros a una tabla existente a partir de otra fuente
+D) Consulta de datos anexados → identificador único designado para los registros de la tabla
+Clave para después del intento · A · Formulario → interfaz personalizable para introducir y editar registros · Clave principal → identificador único designado para los registros de la tabla · Consulta de selección → recupera registros según criterios sin modificar los originales · Consulta de datos anexados → agrega registros a una tabla existente a partir de otra fuente
+
+C1-T43-085 · ¿Qué opción corresponde a esta descripción?
+diseño para agrupar, presentar e imprimir datos
+A) Informe
+B) Autonumeración
+C) Clave externa
+D) Consulta de actualización
+Clave para después del intento · A · Informe → diseño para agrupar, presentar e imprimir datos
+
+C1-T43-086 · Access 365 · ¿Qué corresponde a «Informe»?
+A) campo o conjunto que referencia la clave de otra tabla
+B) cambia valores de campos en registros ya existentes
+C) genera una tabla nueva con los resultados obtenidos
+D) diseño para agrupar, presentar e imprimir datos
+Clave para después del intento · D · Informe → diseño para agrupar, presentar e imprimir datos
+
+C1-T43-087 · Identifica en este orden los dos elementos.
+1. diseño para agrupar, presentar e imprimir datos
+2. campo o conjunto que referencia la clave de otra tabla
+A) Clave externa · Informe
+B) Informe · Consulta de creación de tabla
+C) Informe · Clave externa
+D) Consulta de actualización · Clave externa
+Clave para después del intento · C · Informe → diseño para agrupar, presentar e imprimir datos · Clave externa → campo o conjunto que referencia la clave de otra tabla
+
+C1-T43-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• diseño para agrupar, presentar e imprimir datos
+• cambia valores de campos en registros ya existentes
+A) Autonumeración · Consulta de actualización
+B) Informe · Consulta de actualización
+C) Informe · Clave externa
+D) Clave externa · Autonumeración
+Clave para después del intento · B · Informe → diseño para agrupar, presentar e imprimir datos · Consulta de actualización → cambia valores de campos en registros ya existentes
+
+C1-T43-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Autonumeración · Clave externa · Consulta de actualización · Informe
+A) Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+B) Informe → genera una tabla nueva con los resultados obtenidos
+C) Clave externa → campo o conjunto que referencia la clave de otra tabla
+D) Consulta de actualización → cambia valores de campos en registros ya existentes
+Clave para después del intento · B · Informe → diseño para agrupar, presentar e imprimir datos · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+
+C1-T43-090 · Selecciona la única correspondencia correcta.
+Clave externa · Consulta de actualización · Consulta de creación de tabla · Informe
+A) Informe → diseño para agrupar, presentar e imprimir datos
+B) Clave externa → cambia valores de campos en registros ya existentes
+C) Consulta de actualización → genera una tabla nueva con los resultados obtenidos
+D) Consulta de creación de tabla → campo o conjunto que referencia la clave de otra tabla
+Clave para después del intento · A · Informe → diseño para agrupar, presentar e imprimir datos · Clave externa → campo o conjunto que referencia la clave de otra tabla · Consulta de actualización → cambia valores de campos en registros ya existentes · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos
+
+C1-T43-091 · ¿Qué opción corresponde a esta descripción?
+tipo de campo que genera automáticamente un valor para cada nuevo registro
+A) Tabla
+B) Integridad referencial
+C) Consulta de eliminación
+D) Autonumeración
+Clave para después del intento · D · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+
+C1-T43-092 · Access 365 · ¿Qué corresponde a «Autonumeración»?
+A) impide referencias huérfanas en relaciones configuradas
+B) suprime registros que cumplen una condición
+C) tipo de campo que genera automáticamente un valor para cada nuevo registro
+D) interfaz personalizable para introducir y editar registros
+Clave para después del intento · C · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+
+C1-T43-093 · Identifica en este orden los dos elementos.
+1. tipo de campo que genera automáticamente un valor para cada nuevo registro
+2. impide referencias huérfanas en relaciones configuradas
+A) Integridad referencial · Autonumeración
+B) Autonumeración · Formulario
+C) Autonumeración · Integridad referencial
+D) Consulta de eliminación · Integridad referencial
+Clave para después del intento · C · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro · Integridad referencial → impide referencias huérfanas en relaciones configuradas
+
+C1-T43-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• tipo de campo que genera automáticamente un valor para cada nuevo registro
+• suprime registros que cumplen una condición
+A) Tabla · Consulta de eliminación
+B) Autonumeración · Consulta de eliminación
+C) Autonumeración · Integridad referencial
+D) Integridad referencial · Tabla
+Clave para después del intento · B · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro · Consulta de eliminación → suprime registros que cumplen una condición
+
+C1-T43-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Autonumeración · Consulta de eliminación · Integridad referencial · Tabla
+A) Autonumeración → interfaz personalizable para introducir y editar registros
+B) Tabla → almacena datos en registros y campos
+C) Integridad referencial → impide referencias huérfanas en relaciones configuradas
+D) Consulta de eliminación → suprime registros que cumplen una condición
+Clave para después del intento · A · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro · Formulario → interfaz personalizable para introducir y editar registros
+
+C1-T43-096 · Selecciona la única correspondencia correcta.
+Autonumeración · Consulta de eliminación · Formulario · Integridad referencial
+A) Integridad referencial → suprime registros que cumplen una condición
+B) Consulta de eliminación → interfaz personalizable para introducir y editar registros
+C) Formulario → impide referencias huérfanas en relaciones configuradas
+D) Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro
+Clave para después del intento · D · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro · Integridad referencial → impide referencias huérfanas en relaciones configuradas · Consulta de eliminación → suprime registros que cumplen una condición · Formulario → interfaz personalizable para introducir y editar registros
+
+C1-T43-097 · Ordena los conceptos según estas tres pistas.
+1. campo o conjunto que referencia la clave de otra tabla
+2. genera una tabla nueva con los resultados obtenidos
+3. almacena datos en registros y campos
+A) Tabla · Consulta de creación de tabla · Clave externa
+B) Clave externa · Tabla · Consulta de creación de tabla
+C) Clave externa · Consulta de selección · Tabla
+D) Clave externa · Consulta de creación de tabla · Tabla
+Clave para después del intento · D · Clave externa → campo o conjunto que referencia la clave de otra tabla · Consulta de creación de tabla → genera una tabla nueva con los resultados obtenidos · Tabla → almacena datos en registros y campos
+
+C1-T43-098 · Ordena los conceptos según estas tres pistas.
+1. impide referencias huérfanas en relaciones configuradas
+2. interfaz personalizable para introducir y editar registros
+3. fila con datos de una instancia de la entidad
+A) Registro · Formulario · Integridad referencial
+B) Integridad referencial · Registro · Formulario
+C) Integridad referencial · Formulario · Registro
+D) Integridad referencial · Consulta de actualización · Registro
+Clave para después del intento · C · Integridad referencial → impide referencias huérfanas en relaciones configuradas · Formulario → interfaz personalizable para introducir y editar registros · Registro → fila con datos de una instancia de la entidad
+
+C1-T43-099 · Ordena los conceptos según estas tres pistas.
+1. un cliente tiene varias facturas y cada factura pertenece a un cliente
+2. diseño para agrupar, presentar e imprimir datos
+3. columna que almacena un atributo
+A) Campo · Informe · Relación uno a varios
+B) Relación uno a varios · Informe · Campo
+C) Relación uno a varios · Campo · Informe
+D) Relación uno a varios · Consulta de eliminación · Campo
+Clave para después del intento · B · Relación uno a varios → un cliente tiene varias facturas y cada factura pertenece a un cliente · Informe → diseño para agrupar, presentar e imprimir datos · Campo → columna que almacena un atributo
+
+C1-T43-100 · Ordena los conceptos según estas tres pistas.
+1. resuelve una relación de varios a varios con dos relaciones de uno a varios
+2. tipo de campo que genera automáticamente un valor para cada nuevo registro
+3. identificador único designado para los registros de la tabla
+A) Tabla intermedia · Autonumeración · Clave principal
+B) Clave principal · Autonumeración · Tabla intermedia
+C) Tabla intermedia · Clave principal · Autonumeración
+D) Tabla intermedia · Consulta de datos anexados · Clave principal
+Clave para después del intento · A · Tabla intermedia → resuelve una relación de varios a varios con dos relaciones de uno a varios · Autonumeración → tipo de campo que genera automáticamente un valor para cada nuevo registro · Clave principal → identificador único designado para los registros de la tabla
+
+Fuentes del tema
+
+Microsoft · access https://support.microsoft.com/es-es/access

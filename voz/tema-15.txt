@@ -1,0 +1,896 @@
+Tema 15 · Protección de datos
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+RGPD · arts. 4, 5, 15 a 22, 37 a 39 y 51
+
+Responsable:determina fines y medios del tratamiento
+
+Encargado:trata datos por cuenta del responsable
+
+Delegado de protección de datos:asesora sobre cumplimiento y coopera con la autoridad de control
+
+Interesado:persona física identificada o identificable a quien corresponden los datos
+
+Consentimiento:manifestación libre, específica, informada e inequívoca de voluntad
+
+Seudonimización:impide atribuir los datos sin información adicional conservada por separado
+
+Minimización:exige datos adecuados, pertinentes y limitados a lo necesario
+
+Exactitud:exige mantener datos correctos y actualizados cuando sea necesario
+
+Limitación del plazo de conservación:restringe el tiempo de identificación al necesario salvo excepciones
+
+Integridad y confidencialidad:protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+
+Acceso:permite conocer si se tratan los datos propios y obtener copia
+
+Rectificación:corrección de datos inexactos y complemento de incompletos
+
+Supresión:borrado de datos en los supuestos del artículo 17
+
+Limitación del tratamiento:restricción de operaciones sin exigir siempre el borrado
+
+Portabilidad:recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+
+Oposición:permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+
+Práctica oral
+
+C1-T15-001 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+determina fines y medios del tratamiento
+A) Interesado
+B) Minimización
+C) Rectificación
+D) Responsable
+Clave para después del intento · D · Responsable → determina fines y medios del tratamiento
+
+C1-T15-002 · Protección de datos · ¿Qué corresponde a «Responsable»?
+A) exige datos adecuados, pertinentes y limitados a lo necesario
+B) corrección de datos inexactos y complemento de incompletos
+C) determina fines y medios del tratamiento
+D) recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+Clave para después del intento · C · Responsable → determina fines y medios del tratamiento
+
+C1-T15-003 · Protección de datos · Identifica en este orden los dos elementos.
+1. determina fines y medios del tratamiento
+2. exige datos adecuados, pertinentes y limitados a lo necesario
+A) Minimización · Responsable
+B) Responsable · Minimización
+C) Responsable · Portabilidad
+D) Rectificación · Minimización
+Clave para después del intento · B · Responsable → determina fines y medios del tratamiento · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+
+C1-T15-004 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• determina fines y medios del tratamiento
+• corrección de datos inexactos y complemento de incompletos
+A) Responsable · Rectificación
+B) Interesado · Rectificación
+C) Responsable · Minimización
+D) Minimización · Interesado
+Clave para después del intento · A · Responsable → determina fines y medios del tratamiento · Rectificación → corrección de datos inexactos y complemento de incompletos
+
+C1-T15-005 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Interesado · Minimización · Rectificación · Responsable
+A) Responsable → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+B) Interesado → persona física identificada o identificable a quien corresponden los datos
+C) Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+D) Rectificación → corrección de datos inexactos y complemento de incompletos
+Clave para después del intento · A · Responsable → determina fines y medios del tratamiento · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+
+C1-T15-006 · Protección de datos · Selecciona la única correspondencia correcta.
+Minimización · Portabilidad · Rectificación · Responsable
+A) Minimización → corrección de datos inexactos y complemento de incompletos
+B) Rectificación → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+C) Portabilidad → exige datos adecuados, pertinentes y limitados a lo necesario
+D) Responsable → determina fines y medios del tratamiento
+Clave para después del intento · D · Responsable → determina fines y medios del tratamiento · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario · Rectificación → corrección de datos inexactos y complemento de incompletos · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+
+C1-T15-007 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+trata datos por cuenta del responsable
+A) Consentimiento
+B) Exactitud
+C) Encargado
+D) Supresión
+Clave para después del intento · C · Encargado → trata datos por cuenta del responsable
+
+C1-T15-008 · Protección de datos · ¿Qué corresponde a «Encargado»?
+A) exige mantener datos correctos y actualizados cuando sea necesario
+B) trata datos por cuenta del responsable
+C) borrado de datos en los supuestos del artículo 17
+D) permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+Clave para después del intento · B · Encargado → trata datos por cuenta del responsable
+
+C1-T15-009 · Protección de datos · Identifica en este orden los dos elementos.
+1. trata datos por cuenta del responsable
+2. exige mantener datos correctos y actualizados cuando sea necesario
+A) Exactitud · Encargado
+B) Encargado · Exactitud
+C) Encargado · Oposición
+D) Supresión · Exactitud
+Clave para después del intento · B · Encargado → trata datos por cuenta del responsable · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+
+C1-T15-010 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• trata datos por cuenta del responsable
+• borrado de datos en los supuestos del artículo 17
+A) Encargado · Supresión
+B) Consentimiento · Supresión
+C) Encargado · Exactitud
+D) Exactitud · Consentimiento
+Clave para después del intento · A · Encargado → trata datos por cuenta del responsable · Supresión → borrado de datos en los supuestos del artículo 17
+
+C1-T15-011 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consentimiento · Encargado · Exactitud · Supresión
+A) Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+B) Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+C) Supresión → borrado de datos en los supuestos del artículo 17
+D) Encargado → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+Clave para después del intento · D · Encargado → trata datos por cuenta del responsable · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+
+C1-T15-012 · Protección de datos · Selecciona la única correspondencia correcta.
+Encargado · Exactitud · Oposición · Supresión
+A) Exactitud → borrado de datos en los supuestos del artículo 17
+B) Supresión → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+C) Encargado → trata datos por cuenta del responsable
+D) Oposición → exige mantener datos correctos y actualizados cuando sea necesario
+Clave para después del intento · C · Encargado → trata datos por cuenta del responsable · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario · Supresión → borrado de datos en los supuestos del artículo 17 · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+
+C1-T15-013 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+asesora sobre cumplimiento y coopera con la autoridad de control
+A) Seudonimización
+B) Limitación del plazo de conservación
+C) Delegado de protección de datos
+D) Limitación del tratamiento
+Clave para después del intento · C · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+
+C1-T15-014 · Protección de datos · ¿Qué corresponde a «Delegado de protección de datos»?
+A) restringe el tiempo de identificación al necesario salvo excepciones
+B) asesora sobre cumplimiento y coopera con la autoridad de control
+C) restricción de operaciones sin exigir siempre el borrado
+D) determina fines y medios del tratamiento
+Clave para después del intento · B · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+
+C1-T15-015 · Protección de datos · Identifica en este orden los dos elementos.
+1. asesora sobre cumplimiento y coopera con la autoridad de control
+2. restringe el tiempo de identificación al necesario salvo excepciones
+A) Delegado de protección de datos · Limitación del plazo de conservación
+B) Limitación del plazo de conservación · Delegado de protección de datos
+C) Delegado de protección de datos · Responsable
+D) Limitación del tratamiento · Limitación del plazo de conservación
+Clave para después del intento · A · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+
+C1-T15-016 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• asesora sobre cumplimiento y coopera con la autoridad de control
+• restricción de operaciones sin exigir siempre el borrado
+A) Seudonimización · Limitación del tratamiento
+B) Delegado de protección de datos · Limitación del plazo de conservación
+C) Limitación del plazo de conservación · Seudonimización
+D) Delegado de protección de datos · Limitación del tratamiento
+Clave para después del intento · D · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+
+C1-T15-017 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Delegado de protección de datos · Limitación del plazo de conservación · Limitación del tratamiento · Seudonimización
+A) Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+B) Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+C) Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+D) Delegado de protección de datos → determina fines y medios del tratamiento
+Clave para después del intento · D · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control · Responsable → determina fines y medios del tratamiento
+
+C1-T15-018 · Protección de datos · Selecciona la única correspondencia correcta.
+Delegado de protección de datos · Limitación del plazo de conservación · Limitación del tratamiento · Responsable
+A) Limitación del plazo de conservación → restricción de operaciones sin exigir siempre el borrado
+B) Limitación del tratamiento → determina fines y medios del tratamiento
+C) Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+D) Responsable → restringe el tiempo de identificación al necesario salvo excepciones
+Clave para después del intento · C · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado · Responsable → determina fines y medios del tratamiento
+
+C1-T15-019 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+persona física identificada o identificable a quien corresponden los datos
+A) Minimización
+B) Interesado
+C) Integridad y confidencialidad
+D) Portabilidad
+Clave para después del intento · B · Interesado → persona física identificada o identificable a quien corresponden los datos
+
+C1-T15-020 · Protección de datos · ¿Qué corresponde a «Interesado»?
+A) persona física identificada o identificable a quien corresponden los datos
+B) protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+C) recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+D) trata datos por cuenta del responsable
+Clave para después del intento · A · Interesado → persona física identificada o identificable a quien corresponden los datos
+
+C1-T15-021 · Protección de datos · Identifica en este orden los dos elementos.
+1. persona física identificada o identificable a quien corresponden los datos
+2. protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+A) Interesado · Integridad y confidencialidad
+B) Integridad y confidencialidad · Interesado
+C) Interesado · Encargado
+D) Portabilidad · Integridad y confidencialidad
+Clave para después del intento · A · Interesado → persona física identificada o identificable a quien corresponden los datos · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+
+C1-T15-022 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• persona física identificada o identificable a quien corresponden los datos
+• recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+A) Minimización · Portabilidad
+B) Interesado · Integridad y confidencialidad
+C) Integridad y confidencialidad · Minimización
+D) Interesado · Portabilidad
+Clave para después del intento · D · Interesado → persona física identificada o identificable a quien corresponden los datos · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+
+C1-T15-023 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Integridad y confidencialidad · Interesado · Minimización · Portabilidad
+A) Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+B) Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+C) Interesado → trata datos por cuenta del responsable
+D) Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+Clave para después del intento · C · Interesado → persona física identificada o identificable a quien corresponden los datos · Encargado → trata datos por cuenta del responsable
+
+C1-T15-024 · Protección de datos · Selecciona la única correspondencia correcta.
+Encargado · Integridad y confidencialidad · Interesado · Portabilidad
+A) Integridad y confidencialidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+B) Interesado → persona física identificada o identificable a quien corresponden los datos
+C) Portabilidad → trata datos por cuenta del responsable
+D) Encargado → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+Clave para después del intento · B · Interesado → persona física identificada o identificable a quien corresponden los datos · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos · Encargado → trata datos por cuenta del responsable
+
+C1-T15-025 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+manifestación libre, específica, informada e inequívoca de voluntad
+A) Exactitud
+B) Consentimiento
+C) Acceso
+D) Oposición
+Clave para después del intento · B · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+
+C1-T15-026 · Protección de datos · ¿Qué corresponde a «Consentimiento»?
+A) manifestación libre, específica, informada e inequívoca de voluntad
+B) permite conocer si se tratan los datos propios y obtener copia
+C) permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+D) asesora sobre cumplimiento y coopera con la autoridad de control
+Clave para después del intento · A · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+
+C1-T15-027 · Protección de datos · Identifica en este orden los dos elementos.
+1. manifestación libre, específica, informada e inequívoca de voluntad
+2. permite conocer si se tratan los datos propios y obtener copia
+A) Acceso · Consentimiento
+B) Consentimiento · Delegado de protección de datos
+C) Oposición · Acceso
+D) Consentimiento · Acceso
+Clave para después del intento · D · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad · Acceso → permite conocer si se tratan los datos propios y obtener copia
+
+C1-T15-028 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• manifestación libre, específica, informada e inequívoca de voluntad
+• permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+A) Exactitud · Oposición
+B) Consentimiento · Acceso
+C) Consentimiento · Oposición
+D) Acceso · Exactitud
+Clave para después del intento · C · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+
+C1-T15-029 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Acceso · Consentimiento · Exactitud · Oposición
+A) Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+B) Acceso → permite conocer si se tratan los datos propios y obtener copia
+C) Consentimiento → asesora sobre cumplimiento y coopera con la autoridad de control
+D) Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+Clave para después del intento · C · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+
+C1-T15-030 · Protección de datos · Selecciona la única correspondencia correcta.
+Acceso · Consentimiento · Delegado de protección de datos · Oposición
+A) Acceso → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+B) Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+C) Oposición → asesora sobre cumplimiento y coopera con la autoridad de control
+D) Delegado de protección de datos → permite conocer si se tratan los datos propios y obtener copia
+Clave para después del intento · B · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad · Acceso → permite conocer si se tratan los datos propios y obtener copia · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21 · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+
+C1-T15-031 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+impide atribuir los datos sin información adicional conservada por separado
+A) Seudonimización
+B) Limitación del plazo de conservación
+C) Rectificación
+D) Responsable
+Clave para después del intento · A · Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+
+C1-T15-032 · Protección de datos · ¿Qué corresponde a «Seudonimización»?
+A) corrección de datos inexactos y complemento de incompletos
+B) determina fines y medios del tratamiento
+C) persona física identificada o identificable a quien corresponden los datos
+D) impide atribuir los datos sin información adicional conservada por separado
+Clave para después del intento · D · Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+
+C1-T15-033 · Protección de datos · Identifica en este orden los dos elementos.
+1. impide atribuir los datos sin información adicional conservada por separado
+2. corrección de datos inexactos y complemento de incompletos
+A) Rectificación · Seudonimización
+B) Seudonimización · Interesado
+C) Responsable · Rectificación
+D) Seudonimización · Rectificación
+Clave para después del intento · D · Seudonimización → impide atribuir los datos sin información adicional conservada por separado · Rectificación → corrección de datos inexactos y complemento de incompletos
+
+C1-T15-034 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• impide atribuir los datos sin información adicional conservada por separado
+• determina fines y medios del tratamiento
+A) Limitación del plazo de conservación · Responsable
+B) Seudonimización · Rectificación
+C) Seudonimización · Responsable
+D) Rectificación · Limitación del plazo de conservación
+Clave para después del intento · C · Seudonimización → impide atribuir los datos sin información adicional conservada por separado · Responsable → determina fines y medios del tratamiento
+
+C1-T15-035 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Limitación del plazo de conservación · Rectificación · Responsable · Seudonimización
+A) Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+B) Seudonimización → persona física identificada o identificable a quien corresponden los datos
+C) Rectificación → corrección de datos inexactos y complemento de incompletos
+D) Responsable → determina fines y medios del tratamiento
+Clave para después del intento · B · Seudonimización → impide atribuir los datos sin información adicional conservada por separado · Interesado → persona física identificada o identificable a quien corresponden los datos
+
+C1-T15-036 · Protección de datos · Selecciona la única correspondencia correcta.
+Interesado · Rectificación · Responsable · Seudonimización
+A) Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+B) Rectificación → determina fines y medios del tratamiento
+C) Responsable → persona física identificada o identificable a quien corresponden los datos
+D) Interesado → corrección de datos inexactos y complemento de incompletos
+Clave para después del intento · A · Seudonimización → impide atribuir los datos sin información adicional conservada por separado · Rectificación → corrección de datos inexactos y complemento de incompletos · Responsable → determina fines y medios del tratamiento · Interesado → persona física identificada o identificable a quien corresponden los datos
+
+C1-T15-037 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+exige datos adecuados, pertinentes y limitados a lo necesario
+A) Minimización
+B) Integridad y confidencialidad
+C) Supresión
+D) Encargado
+Clave para después del intento · A · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+
+C1-T15-038 · Protección de datos · ¿Qué corresponde a «Minimización»?
+A) borrado de datos en los supuestos del artículo 17
+B) trata datos por cuenta del responsable
+C) manifestación libre, específica, informada e inequívoca de voluntad
+D) exige datos adecuados, pertinentes y limitados a lo necesario
+Clave para después del intento · D · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+
+C1-T15-039 · Protección de datos · Identifica en este orden los dos elementos.
+1. exige datos adecuados, pertinentes y limitados a lo necesario
+2. borrado de datos en los supuestos del artículo 17
+A) Supresión · Minimización
+B) Minimización · Consentimiento
+C) Minimización · Supresión
+D) Encargado · Supresión
+Clave para después del intento · C · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario · Supresión → borrado de datos en los supuestos del artículo 17
+
+C1-T15-040 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• exige datos adecuados, pertinentes y limitados a lo necesario
+• trata datos por cuenta del responsable
+A) Integridad y confidencialidad · Encargado
+B) Minimización · Encargado
+C) Minimización · Supresión
+D) Supresión · Integridad y confidencialidad
+Clave para después del intento · B · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario · Encargado → trata datos por cuenta del responsable
+
+C1-T15-041 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Encargado · Integridad y confidencialidad · Minimización · Supresión
+A) Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+B) Minimización → manifestación libre, específica, informada e inequívoca de voluntad
+C) Supresión → borrado de datos en los supuestos del artículo 17
+D) Encargado → trata datos por cuenta del responsable
+Clave para después del intento · B · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+
+C1-T15-042 · Protección de datos · Selecciona la única correspondencia correcta.
+Consentimiento · Encargado · Minimización · Supresión
+A) Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+B) Supresión → trata datos por cuenta del responsable
+C) Encargado → manifestación libre, específica, informada e inequívoca de voluntad
+D) Consentimiento → borrado de datos en los supuestos del artículo 17
+Clave para después del intento · A · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario · Supresión → borrado de datos en los supuestos del artículo 17 · Encargado → trata datos por cuenta del responsable · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+
+C1-T15-043 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+exige mantener datos correctos y actualizados cuando sea necesario
+A) Acceso
+B) Limitación del tratamiento
+C) Delegado de protección de datos
+D) Exactitud
+Clave para después del intento · D · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+
+C1-T15-044 · Protección de datos · ¿Qué corresponde a «Exactitud»?
+A) restricción de operaciones sin exigir siempre el borrado
+B) asesora sobre cumplimiento y coopera con la autoridad de control
+C) exige mantener datos correctos y actualizados cuando sea necesario
+D) impide atribuir los datos sin información adicional conservada por separado
+Clave para después del intento · C · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+
+C1-T15-045 · Protección de datos · Identifica en este orden los dos elementos.
+1. exige mantener datos correctos y actualizados cuando sea necesario
+2. restricción de operaciones sin exigir siempre el borrado
+A) Limitación del tratamiento · Exactitud
+B) Exactitud · Seudonimización
+C) Exactitud · Limitación del tratamiento
+D) Delegado de protección de datos · Limitación del tratamiento
+Clave para después del intento · C · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+
+C1-T15-046 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• exige mantener datos correctos y actualizados cuando sea necesario
+• asesora sobre cumplimiento y coopera con la autoridad de control
+A) Acceso · Delegado de protección de datos
+B) Exactitud · Delegado de protección de datos
+C) Exactitud · Limitación del tratamiento
+D) Limitación del tratamiento · Acceso
+Clave para después del intento · B · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+
+C1-T15-047 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Acceso · Delegado de protección de datos · Exactitud · Limitación del tratamiento
+A) Exactitud → impide atribuir los datos sin información adicional conservada por separado
+B) Acceso → permite conocer si se tratan los datos propios y obtener copia
+C) Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+D) Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+Clave para después del intento · A · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario · Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+
+C1-T15-048 · Protección de datos · Selecciona la única correspondencia correcta.
+Delegado de protección de datos · Exactitud · Limitación del tratamiento · Seudonimización
+A) Limitación del tratamiento → asesora sobre cumplimiento y coopera con la autoridad de control
+B) Delegado de protección de datos → impide atribuir los datos sin información adicional conservada por separado
+C) Seudonimización → restricción de operaciones sin exigir siempre el borrado
+D) Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+Clave para después del intento · D · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control · Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+
+C1-T15-049 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+restringe el tiempo de identificación al necesario salvo excepciones
+A) Rectificación
+B) Portabilidad
+C) Interesado
+D) Limitación del plazo de conservación
+Clave para después del intento · D · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+
+C1-T15-050 · Protección de datos · ¿Qué corresponde a «Limitación del plazo de conservación»?
+A) recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+B) persona física identificada o identificable a quien corresponden los datos
+C) restringe el tiempo de identificación al necesario salvo excepciones
+D) exige datos adecuados, pertinentes y limitados a lo necesario
+Clave para después del intento · C · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+
+C1-T15-051 · Protección de datos · Identifica en este orden los dos elementos.
+1. restringe el tiempo de identificación al necesario salvo excepciones
+2. recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+A) Portabilidad · Limitación del plazo de conservación
+B) Limitación del plazo de conservación · Portabilidad
+C) Limitación del plazo de conservación · Minimización
+D) Interesado · Portabilidad
+Clave para después del intento · B · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+
+C1-T15-052 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• restringe el tiempo de identificación al necesario salvo excepciones
+• persona física identificada o identificable a quien corresponden los datos
+A) Limitación del plazo de conservación · Interesado
+B) Rectificación · Interesado
+C) Limitación del plazo de conservación · Portabilidad
+D) Portabilidad · Rectificación
+Clave para después del intento · A · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones · Interesado → persona física identificada o identificable a quien corresponden los datos
+
+C1-T15-053 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Interesado · Limitación del plazo de conservación · Portabilidad · Rectificación
+A) Limitación del plazo de conservación → exige datos adecuados, pertinentes y limitados a lo necesario
+B) Rectificación → corrección de datos inexactos y complemento de incompletos
+C) Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+D) Interesado → persona física identificada o identificable a quien corresponden los datos
+Clave para después del intento · A · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+
+C1-T15-054 · Protección de datos · Selecciona la única correspondencia correcta.
+Interesado · Limitación del plazo de conservación · Minimización · Portabilidad
+A) Portabilidad → persona física identificada o identificable a quien corresponden los datos
+B) Interesado → exige datos adecuados, pertinentes y limitados a lo necesario
+C) Minimización → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+D) Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+Clave para después del intento · D · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos · Interesado → persona física identificada o identificable a quien corresponden los datos · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+
+C1-T15-055 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+A) Supresión
+B) Oposición
+C) Integridad y confidencialidad
+D) Consentimiento
+Clave para después del intento · C · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+
+C1-T15-056 · Protección de datos · ¿Qué corresponde a «Integridad y confidencialidad»?
+A) permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+B) protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+C) manifestación libre, específica, informada e inequívoca de voluntad
+D) exige mantener datos correctos y actualizados cuando sea necesario
+Clave para después del intento · B · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+
+C1-T15-057 · Protección de datos · Identifica en este orden los dos elementos.
+1. protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+2. permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+A) Oposición · Integridad y confidencialidad
+B) Integridad y confidencialidad · Oposición
+C) Integridad y confidencialidad · Exactitud
+D) Consentimiento · Oposición
+Clave para después del intento · B · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+
+C1-T15-058 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+• manifestación libre, específica, informada e inequívoca de voluntad
+A) Integridad y confidencialidad · Consentimiento
+B) Supresión · Consentimiento
+C) Integridad y confidencialidad · Oposición
+D) Oposición · Supresión
+Clave para después del intento · A · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+
+C1-T15-059 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consentimiento · Integridad y confidencialidad · Oposición · Supresión
+A) Supresión → borrado de datos en los supuestos del artículo 17
+B) Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+C) Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+D) Integridad y confidencialidad → exige mantener datos correctos y actualizados cuando sea necesario
+Clave para después del intento · D · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+
+C1-T15-060 · Protección de datos · Selecciona la única correspondencia correcta.
+Consentimiento · Exactitud · Integridad y confidencialidad · Oposición
+A) Oposición → manifestación libre, específica, informada e inequívoca de voluntad
+B) Consentimiento → exige mantener datos correctos y actualizados cuando sea necesario
+C) Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+D) Exactitud → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+Clave para después del intento · C · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21 · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+
+C1-T15-061 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+permite conocer si se tratan los datos propios y obtener copia
+A) Limitación del tratamiento
+B) Responsable
+C) Acceso
+D) Seudonimización
+Clave para después del intento · C · Acceso → permite conocer si se tratan los datos propios y obtener copia
+
+C1-T15-062 · Protección de datos · ¿Qué corresponde a «Acceso»?
+A) determina fines y medios del tratamiento
+B) permite conocer si se tratan los datos propios y obtener copia
+C) impide atribuir los datos sin información adicional conservada por separado
+D) restringe el tiempo de identificación al necesario salvo excepciones
+Clave para después del intento · B · Acceso → permite conocer si se tratan los datos propios y obtener copia
+
+C1-T15-063 · Protección de datos · Identifica en este orden los dos elementos.
+1. permite conocer si se tratan los datos propios y obtener copia
+2. determina fines y medios del tratamiento
+A) Acceso · Responsable
+B) Responsable · Acceso
+C) Acceso · Limitación del plazo de conservación
+D) Seudonimización · Responsable
+Clave para después del intento · A · Acceso → permite conocer si se tratan los datos propios y obtener copia · Responsable → determina fines y medios del tratamiento
+
+C1-T15-064 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• permite conocer si se tratan los datos propios y obtener copia
+• impide atribuir los datos sin información adicional conservada por separado
+A) Limitación del tratamiento · Seudonimización
+B) Acceso · Responsable
+C) Responsable · Limitación del tratamiento
+D) Acceso · Seudonimización
+Clave para después del intento · D · Acceso → permite conocer si se tratan los datos propios y obtener copia · Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+
+C1-T15-065 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Acceso · Limitación del tratamiento · Responsable · Seudonimización
+A) Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+B) Responsable → determina fines y medios del tratamiento
+C) Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+D) Acceso → restringe el tiempo de identificación al necesario salvo excepciones
+Clave para después del intento · D · Acceso → permite conocer si se tratan los datos propios y obtener copia · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+
+C1-T15-066 · Protección de datos · Selecciona la única correspondencia correcta.
+Acceso · Limitación del plazo de conservación · Responsable · Seudonimización
+A) Responsable → impide atribuir los datos sin información adicional conservada por separado
+B) Seudonimización → restringe el tiempo de identificación al necesario salvo excepciones
+C) Acceso → permite conocer si se tratan los datos propios y obtener copia
+D) Limitación del plazo de conservación → determina fines y medios del tratamiento
+Clave para después del intento · C · Acceso → permite conocer si se tratan los datos propios y obtener copia · Responsable → determina fines y medios del tratamiento · Seudonimización → impide atribuir los datos sin información adicional conservada por separado · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+
+C1-T15-067 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+corrección de datos inexactos y complemento de incompletos
+A) Portabilidad
+B) Rectificación
+C) Encargado
+D) Minimización
+Clave para después del intento · B · Rectificación → corrección de datos inexactos y complemento de incompletos
+
+C1-T15-068 · Protección de datos · ¿Qué corresponde a «Rectificación»?
+A) corrección de datos inexactos y complemento de incompletos
+B) trata datos por cuenta del responsable
+C) exige datos adecuados, pertinentes y limitados a lo necesario
+D) protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+Clave para después del intento · A · Rectificación → corrección de datos inexactos y complemento de incompletos
+
+C1-T15-069 · Protección de datos · Identifica en este orden los dos elementos.
+1. corrección de datos inexactos y complemento de incompletos
+2. trata datos por cuenta del responsable
+A) Rectificación · Encargado
+B) Encargado · Rectificación
+C) Rectificación · Integridad y confidencialidad
+D) Minimización · Encargado
+Clave para después del intento · A · Rectificación → corrección de datos inexactos y complemento de incompletos · Encargado → trata datos por cuenta del responsable
+
+C1-T15-070 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• corrección de datos inexactos y complemento de incompletos
+• exige datos adecuados, pertinentes y limitados a lo necesario
+A) Portabilidad · Minimización
+B) Rectificación · Encargado
+C) Encargado · Portabilidad
+D) Rectificación · Minimización
+Clave para después del intento · D · Rectificación → corrección de datos inexactos y complemento de incompletos · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+
+C1-T15-071 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Encargado · Minimización · Portabilidad · Rectificación
+A) Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+B) Encargado → trata datos por cuenta del responsable
+C) Rectificación → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+D) Minimización → exige datos adecuados, pertinentes y limitados a lo necesario
+Clave para después del intento · C · Rectificación → corrección de datos inexactos y complemento de incompletos · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+
+C1-T15-072 · Protección de datos · Selecciona la única correspondencia correcta.
+Encargado · Integridad y confidencialidad · Minimización · Rectificación
+A) Encargado → exige datos adecuados, pertinentes y limitados a lo necesario
+B) Rectificación → corrección de datos inexactos y complemento de incompletos
+C) Minimización → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+D) Integridad y confidencialidad → trata datos por cuenta del responsable
+Clave para después del intento · B · Rectificación → corrección de datos inexactos y complemento de incompletos · Encargado → trata datos por cuenta del responsable · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+
+C1-T15-073 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+borrado de datos en los supuestos del artículo 17
+A) Oposición
+B) Supresión
+C) Delegado de protección de datos
+D) Exactitud
+Clave para después del intento · B · Supresión → borrado de datos en los supuestos del artículo 17
+
+C1-T15-074 · Protección de datos · ¿Qué corresponde a «Supresión»?
+A) borrado de datos en los supuestos del artículo 17
+B) asesora sobre cumplimiento y coopera con la autoridad de control
+C) exige mantener datos correctos y actualizados cuando sea necesario
+D) permite conocer si se tratan los datos propios y obtener copia
+Clave para después del intento · A · Supresión → borrado de datos en los supuestos del artículo 17
+
+C1-T15-075 · Protección de datos · Identifica en este orden los dos elementos.
+1. borrado de datos en los supuestos del artículo 17
+2. asesora sobre cumplimiento y coopera con la autoridad de control
+A) Delegado de protección de datos · Supresión
+B) Supresión · Acceso
+C) Exactitud · Delegado de protección de datos
+D) Supresión · Delegado de protección de datos
+Clave para después del intento · D · Supresión → borrado de datos en los supuestos del artículo 17 · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+
+C1-T15-076 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• borrado de datos en los supuestos del artículo 17
+• exige mantener datos correctos y actualizados cuando sea necesario
+A) Oposición · Exactitud
+B) Supresión · Delegado de protección de datos
+C) Supresión · Exactitud
+D) Delegado de protección de datos · Oposición
+Clave para después del intento · C · Supresión → borrado de datos en los supuestos del artículo 17 · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+
+C1-T15-077 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Delegado de protección de datos · Exactitud · Oposición · Supresión
+A) Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+B) Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+C) Supresión → permite conocer si se tratan los datos propios y obtener copia
+D) Exactitud → exige mantener datos correctos y actualizados cuando sea necesario
+Clave para después del intento · C · Supresión → borrado de datos en los supuestos del artículo 17 · Acceso → permite conocer si se tratan los datos propios y obtener copia
+
+C1-T15-078 · Protección de datos · Selecciona la única correspondencia correcta.
+Acceso · Delegado de protección de datos · Exactitud · Supresión
+A) Delegado de protección de datos → exige mantener datos correctos y actualizados cuando sea necesario
+B) Supresión → borrado de datos en los supuestos del artículo 17
+C) Exactitud → permite conocer si se tratan los datos propios y obtener copia
+D) Acceso → asesora sobre cumplimiento y coopera con la autoridad de control
+Clave para después del intento · B · Supresión → borrado de datos en los supuestos del artículo 17 · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario · Acceso → permite conocer si se tratan los datos propios y obtener copia
+
+C1-T15-079 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+restricción de operaciones sin exigir siempre el borrado
+A) Limitación del tratamiento
+B) Responsable
+C) Interesado
+D) Limitación del plazo de conservación
+Clave para después del intento · A · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+
+C1-T15-080 · Protección de datos · ¿Qué corresponde a «Limitación del tratamiento»?
+A) persona física identificada o identificable a quien corresponden los datos
+B) restringe el tiempo de identificación al necesario salvo excepciones
+C) corrección de datos inexactos y complemento de incompletos
+D) restricción de operaciones sin exigir siempre el borrado
+Clave para después del intento · D · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+
+C1-T15-081 · Protección de datos · Identifica en este orden los dos elementos.
+1. restricción de operaciones sin exigir siempre el borrado
+2. persona física identificada o identificable a quien corresponden los datos
+A) Interesado · Limitación del tratamiento
+B) Limitación del tratamiento · Rectificación
+C) Limitación del plazo de conservación · Interesado
+D) Limitación del tratamiento · Interesado
+Clave para después del intento · D · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado · Interesado → persona física identificada o identificable a quien corresponden los datos
+
+C1-T15-082 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• restricción de operaciones sin exigir siempre el borrado
+• restringe el tiempo de identificación al necesario salvo excepciones
+A) Responsable · Limitación del plazo de conservación
+B) Limitación del tratamiento · Interesado
+C) Limitación del tratamiento · Limitación del plazo de conservación
+D) Interesado · Responsable
+Clave para después del intento · C · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+
+C1-T15-083 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Interesado · Limitación del plazo de conservación · Limitación del tratamiento · Responsable
+A) Responsable → determina fines y medios del tratamiento
+B) Limitación del tratamiento → corrección de datos inexactos y complemento de incompletos
+C) Interesado → persona física identificada o identificable a quien corresponden los datos
+D) Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones
+Clave para después del intento · B · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado · Rectificación → corrección de datos inexactos y complemento de incompletos
+
+C1-T15-084 · Protección de datos · Selecciona la única correspondencia correcta.
+Interesado · Limitación del plazo de conservación · Limitación del tratamiento · Rectificación
+A) Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+B) Interesado → restringe el tiempo de identificación al necesario salvo excepciones
+C) Limitación del plazo de conservación → corrección de datos inexactos y complemento de incompletos
+D) Rectificación → persona física identificada o identificable a quien corresponden los datos
+Clave para después del intento · A · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado · Interesado → persona física identificada o identificable a quien corresponden los datos · Limitación del plazo de conservación → restringe el tiempo de identificación al necesario salvo excepciones · Rectificación → corrección de datos inexactos y complemento de incompletos
+
+C1-T15-085 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+A) Portabilidad
+B) Encargado
+C) Consentimiento
+D) Integridad y confidencialidad
+Clave para después del intento · A · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+
+C1-T15-086 · Protección de datos · ¿Qué corresponde a «Portabilidad»?
+A) manifestación libre, específica, informada e inequívoca de voluntad
+B) protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+C) borrado de datos en los supuestos del artículo 17
+D) recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+Clave para después del intento · D · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+
+C1-T15-087 · Protección de datos · Identifica en este orden los dos elementos.
+1. recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+2. manifestación libre, específica, informada e inequívoca de voluntad
+A) Consentimiento · Portabilidad
+B) Portabilidad · Supresión
+C) Portabilidad · Consentimiento
+D) Integridad y confidencialidad · Consentimiento
+Clave para después del intento · C · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+
+C1-T15-088 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+• protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+A) Encargado · Integridad y confidencialidad
+B) Portabilidad · Integridad y confidencialidad
+C) Portabilidad · Consentimiento
+D) Consentimiento · Encargado
+Clave para después del intento · B · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+
+C1-T15-089 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Consentimiento · Encargado · Integridad y confidencialidad · Portabilidad
+A) Encargado → trata datos por cuenta del responsable
+B) Portabilidad → borrado de datos en los supuestos del artículo 17
+C) Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad
+D) Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+Clave para después del intento · B · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos · Supresión → borrado de datos en los supuestos del artículo 17
+
+C1-T15-090 · Protección de datos · Selecciona la única correspondencia correcta.
+Consentimiento · Integridad y confidencialidad · Portabilidad · Supresión
+A) Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+B) Consentimiento → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas
+C) Integridad y confidencialidad → borrado de datos en los supuestos del artículo 17
+D) Supresión → manifestación libre, específica, informada e inequívoca de voluntad
+Clave para después del intento · A · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad · Integridad y confidencialidad → protección frente a pérdida y tratamiento ilícito mediante medidas adecuadas · Supresión → borrado de datos en los supuestos del artículo 17
+
+C1-T15-091 · Protección de datos · ¿Qué opción corresponde a esta descripción?
+permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+A) Delegado de protección de datos
+B) Seudonimización
+C) Acceso
+D) Oposición
+Clave para después del intento · D · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+
+C1-T15-092 · Protección de datos · ¿Qué corresponde a «Oposición»?
+A) impide atribuir los datos sin información adicional conservada por separado
+B) permite conocer si se tratan los datos propios y obtener copia
+C) permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+D) restricción de operaciones sin exigir siempre el borrado
+Clave para después del intento · C · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+
+C1-T15-093 · Protección de datos · Identifica en este orden los dos elementos.
+1. permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+2. impide atribuir los datos sin información adicional conservada por separado
+A) Seudonimización · Oposición
+B) Oposición · Limitación del tratamiento
+C) Oposición · Seudonimización
+D) Acceso · Seudonimización
+Clave para después del intento · C · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21 · Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+
+C1-T15-094 · Protección de datos · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+• permite conocer si se tratan los datos propios y obtener copia
+A) Delegado de protección de datos · Acceso
+B) Oposición · Acceso
+C) Oposición · Seudonimización
+D) Seudonimización · Delegado de protección de datos
+Clave para después del intento · B · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21 · Acceso → permite conocer si se tratan los datos propios y obtener copia
+
+C1-T15-095 · Protección de datos · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Acceso · Delegado de protección de datos · Oposición · Seudonimización
+A) Oposición → restricción de operaciones sin exigir siempre el borrado
+B) Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+C) Seudonimización → impide atribuir los datos sin información adicional conservada por separado
+D) Acceso → permite conocer si se tratan los datos propios y obtener copia
+Clave para después del intento · A · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21 · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+
+C1-T15-096 · Protección de datos · Selecciona la única correspondencia correcta.
+Acceso · Limitación del tratamiento · Oposición · Seudonimización
+A) Seudonimización → permite conocer si se tratan los datos propios y obtener copia
+B) Acceso → restricción de operaciones sin exigir siempre el borrado
+C) Limitación del tratamiento → impide atribuir los datos sin información adicional conservada por separado
+D) Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+Clave para después del intento · D · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21 · Seudonimización → impide atribuir los datos sin información adicional conservada por separado · Acceso → permite conocer si se tratan los datos propios y obtener copia · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado
+
+C1-T15-097 · Protección de datos · Ordena los conceptos según estas tres pistas.
+1. manifestación libre, específica, informada e inequívoca de voluntad
+2. borrado de datos en los supuestos del artículo 17
+3. determina fines y medios del tratamiento
+A) Responsable · Supresión · Consentimiento
+B) Consentimiento · Responsable · Supresión
+C) Consentimiento · Limitación del plazo de conservación · Responsable
+D) Consentimiento · Supresión · Responsable
+Clave para después del intento · D · Consentimiento → manifestación libre, específica, informada e inequívoca de voluntad · Supresión → borrado de datos en los supuestos del artículo 17 · Responsable → determina fines y medios del tratamiento
+
+C1-T15-098 · Protección de datos · Ordena los conceptos según estas tres pistas.
+1. impide atribuir los datos sin información adicional conservada por separado
+2. restricción de operaciones sin exigir siempre el borrado
+3. trata datos por cuenta del responsable
+A) Encargado · Limitación del tratamiento · Seudonimización
+B) Seudonimización · Encargado · Limitación del tratamiento
+C) Seudonimización · Limitación del tratamiento · Encargado
+D) Seudonimización · Integridad y confidencialidad · Encargado
+Clave para después del intento · C · Seudonimización → impide atribuir los datos sin información adicional conservada por separado · Limitación del tratamiento → restricción de operaciones sin exigir siempre el borrado · Encargado → trata datos por cuenta del responsable
+
+C1-T15-099 · Protección de datos · Ordena los conceptos según estas tres pistas.
+1. exige datos adecuados, pertinentes y limitados a lo necesario
+2. recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos
+3. asesora sobre cumplimiento y coopera con la autoridad de control
+A) Delegado de protección de datos · Portabilidad · Minimización
+B) Minimización · Portabilidad · Delegado de protección de datos
+C) Minimización · Delegado de protección de datos · Portabilidad
+D) Minimización · Acceso · Delegado de protección de datos
+Clave para después del intento · B · Minimización → exige datos adecuados, pertinentes y limitados a lo necesario · Portabilidad → recepción de datos facilitados en formato estructurado para transmitirlos en ciertos casos · Delegado de protección de datos → asesora sobre cumplimiento y coopera con la autoridad de control
+
+C1-T15-100 · Protección de datos · Ordena los conceptos según estas tres pistas.
+1. exige mantener datos correctos y actualizados cuando sea necesario
+2. permite objetar al tratamiento por motivos particulares en los casos del artículo 21
+3. persona física identificada o identificable a quien corresponden los datos
+A) Exactitud · Oposición · Interesado
+B) Interesado · Oposición · Exactitud
+C) Exactitud · Interesado · Oposición
+D) Exactitud · Rectificación · Interesado
+Clave para después del intento · A · Exactitud → exige mantener datos correctos y actualizados cuando sea necesario · Oposición → permite objetar al tratamiento por motivos particulares en los casos del artículo 21 · Interesado → persona física identificada o identificable a quien corresponden los datos
+
+Fuentes del tema
+
+RGPD · art. 4 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_4
+
+RGPD · art. 5 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_5
+
+RGPD · art. 15 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_15
+
+RGPD · art. 16 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_16
+
+RGPD · art. 17 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_17
+
+RGPD · art. 18 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_18
+
+RGPD · art. 19 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_19
+
+RGPD · art. 20 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_20
+
+RGPD · art. 21 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_21
+
+RGPD · art. 22 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_22
+
+RGPD · art. 37 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_37
+
+RGPD · art. 38 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_38
+
+RGPD · art. 39 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_39
+
+RGPD · art. 51 https://eur-lex.europa.eu/eli/reg/2016/679/oj/spa#art_51

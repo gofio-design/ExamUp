@@ -1,0 +1,872 @@
+Tema 38 · Hardware y software
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Informática básica · arquitectura y seguridad
+
+CPU:ejecuta las instrucciones generales de los programas
+
+RAM:memoria principal volátil de trabajo
+
+SSD:unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+HDD:almacenamiento magnético con platos giratorios
+
+GPU:procesamiento paralelo especializado en gráficos
+
+Placa base:circuito principal que interconecta componentes
+
+Sistema operativo:gestiona los recursos del equipo para las aplicaciones
+
+Controlador de dispositivo:permite al sistema operativo comunicarse con un periférico específico
+
+Firmware:software de bajo nivel integrado en un dispositivo
+
+Bit:unidad binaria que puede representar cero o uno
+
+Byte:grupo de ocho bits
+
+KiB:unidad equivalente a 1024 bytes
+
+Copia de seguridad:réplica recuperable para restaurar datos tras pérdida
+
+Confidencialidad:impide la divulgación a personas sin autorización
+
+Integridad:protege contra alteraciones no autorizadas
+
+Disponibilidad:garantiza acceso al recurso cuando se necesita
+
+Práctica oral
+
+C1-T38-001 · ¿Qué opción corresponde a esta descripción?
+ejecuta las instrucciones generales de los programas
+A) SSD
+B) Controlador de dispositivo
+C) CPU
+D) KiB
+Clave para después del intento · C · CPU → ejecuta las instrucciones generales de los programas
+
+C1-T38-002 · Hardware y software · ¿Qué corresponde a «CPU»?
+A) permite al sistema operativo comunicarse con un periférico específico
+B) ejecuta las instrucciones generales de los programas
+C) unidad equivalente a 1024 bytes
+D) protege contra alteraciones no autorizadas
+Clave para después del intento · B · CPU → ejecuta las instrucciones generales de los programas
+
+C1-T38-003 · Identifica en este orden los dos elementos.
+1. ejecuta las instrucciones generales de los programas
+2. permite al sistema operativo comunicarse con un periférico específico
+A) CPU · Controlador de dispositivo
+B) Controlador de dispositivo · CPU
+C) CPU · Integridad
+D) KiB · Controlador de dispositivo
+Clave para después del intento · A · CPU → ejecuta las instrucciones generales de los programas · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+
+C1-T38-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• ejecuta las instrucciones generales de los programas
+• unidad equivalente a 1024 bytes
+A) SSD · KiB
+B) CPU · Controlador de dispositivo
+C) Controlador de dispositivo · SSD
+D) CPU · KiB
+Clave para después del intento · D · CPU → ejecuta las instrucciones generales de los programas · KiB → unidad equivalente a 1024 bytes
+
+C1-T38-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CPU · Controlador de dispositivo · KiB · SSD
+A) SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+B) Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+C) KiB → unidad equivalente a 1024 bytes
+D) CPU → protege contra alteraciones no autorizadas
+Clave para después del intento · D · CPU → ejecuta las instrucciones generales de los programas · Integridad → protege contra alteraciones no autorizadas
+
+C1-T38-006 · Selecciona la única correspondencia correcta.
+CPU · Controlador de dispositivo · Integridad · KiB
+A) Controlador de dispositivo → unidad equivalente a 1024 bytes
+B) KiB → protege contra alteraciones no autorizadas
+C) CPU → ejecuta las instrucciones generales de los programas
+D) Integridad → permite al sistema operativo comunicarse con un periférico específico
+Clave para después del intento · C · CPU → ejecuta las instrucciones generales de los programas · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico · KiB → unidad equivalente a 1024 bytes · Integridad → protege contra alteraciones no autorizadas
+
+C1-T38-007 · ¿Qué opción corresponde a esta descripción?
+memoria principal volátil de trabajo
+A) HDD
+B) RAM
+C) Firmware
+D) Copia de seguridad
+Clave para después del intento · B · RAM → memoria principal volátil de trabajo
+
+C1-T38-008 · Hardware y software · ¿Qué corresponde a «RAM»?
+A) memoria principal volátil de trabajo
+B) software de bajo nivel integrado en un dispositivo
+C) réplica recuperable para restaurar datos tras pérdida
+D) garantiza acceso al recurso cuando se necesita
+Clave para después del intento · A · RAM → memoria principal volátil de trabajo
+
+C1-T38-009 · Identifica en este orden los dos elementos.
+1. memoria principal volátil de trabajo
+2. software de bajo nivel integrado en un dispositivo
+A) RAM · Firmware
+B) Firmware · RAM
+C) RAM · Disponibilidad
+D) Copia de seguridad · Firmware
+Clave para después del intento · A · RAM → memoria principal volátil de trabajo · Firmware → software de bajo nivel integrado en un dispositivo
+
+C1-T38-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• memoria principal volátil de trabajo
+• réplica recuperable para restaurar datos tras pérdida
+A) HDD · Copia de seguridad
+B) RAM · Firmware
+C) Firmware · HDD
+D) RAM · Copia de seguridad
+Clave para después del intento · D · RAM → memoria principal volátil de trabajo · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+
+C1-T38-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Copia de seguridad · Firmware · HDD · RAM
+A) HDD → almacenamiento magnético con platos giratorios
+B) Firmware → software de bajo nivel integrado en un dispositivo
+C) RAM → garantiza acceso al recurso cuando se necesita
+D) Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+Clave para después del intento · C · RAM → memoria principal volátil de trabajo · Disponibilidad → garantiza acceso al recurso cuando se necesita
+
+C1-T38-012 · Selecciona la única correspondencia correcta.
+Copia de seguridad · Disponibilidad · Firmware · RAM
+A) Firmware → réplica recuperable para restaurar datos tras pérdida
+B) RAM → memoria principal volátil de trabajo
+C) Copia de seguridad → garantiza acceso al recurso cuando se necesita
+D) Disponibilidad → software de bajo nivel integrado en un dispositivo
+Clave para después del intento · B · RAM → memoria principal volátil de trabajo · Firmware → software de bajo nivel integrado en un dispositivo · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida · Disponibilidad → garantiza acceso al recurso cuando se necesita
+
+C1-T38-013 · ¿Qué opción corresponde a esta descripción?
+unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+A) GPU
+B) SSD
+C) Bit
+D) Confidencialidad
+Clave para después del intento · B · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+C1-T38-014 · Hardware y software · ¿Qué corresponde a «SSD»?
+A) unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+B) unidad binaria que puede representar cero o uno
+C) impide la divulgación a personas sin autorización
+D) ejecuta las instrucciones generales de los programas
+Clave para después del intento · A · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+C1-T38-015 · Identifica en este orden los dos elementos.
+1. unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+2. unidad binaria que puede representar cero o uno
+A) Bit · SSD
+B) SSD · CPU
+C) Confidencialidad · Bit
+D) SSD · Bit
+Clave para después del intento · D · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash · Bit → unidad binaria que puede representar cero o uno
+
+C1-T38-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+• impide la divulgación a personas sin autorización
+A) GPU · Confidencialidad
+B) SSD · Bit
+C) SSD · Confidencialidad
+D) Bit · GPU
+Clave para después del intento · C · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash · Confidencialidad → impide la divulgación a personas sin autorización
+
+C1-T38-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bit · Confidencialidad · GPU · SSD
+A) GPU → procesamiento paralelo especializado en gráficos
+B) Bit → unidad binaria que puede representar cero o uno
+C) SSD → ejecuta las instrucciones generales de los programas
+D) Confidencialidad → impide la divulgación a personas sin autorización
+Clave para después del intento · C · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash · CPU → ejecuta las instrucciones generales de los programas
+
+C1-T38-018 · Selecciona la única correspondencia correcta.
+Bit · CPU · Confidencialidad · SSD
+A) Bit → impide la divulgación a personas sin autorización
+B) SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+C) Confidencialidad → ejecuta las instrucciones generales de los programas
+D) CPU → unidad binaria que puede representar cero o uno
+Clave para después del intento · B · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash · Bit → unidad binaria que puede representar cero o uno · Confidencialidad → impide la divulgación a personas sin autorización · CPU → ejecuta las instrucciones generales de los programas
+
+C1-T38-019 · ¿Qué opción corresponde a esta descripción?
+almacenamiento magnético con platos giratorios
+A) HDD
+B) Placa base
+C) Byte
+D) Integridad
+Clave para después del intento · A · HDD → almacenamiento magnético con platos giratorios
+
+C1-T38-020 · Hardware y software · ¿Qué corresponde a «HDD»?
+A) grupo de ocho bits
+B) protege contra alteraciones no autorizadas
+C) memoria principal volátil de trabajo
+D) almacenamiento magnético con platos giratorios
+Clave para después del intento · D · HDD → almacenamiento magnético con platos giratorios
+
+C1-T38-021 · Identifica en este orden los dos elementos.
+1. almacenamiento magnético con platos giratorios
+2. grupo de ocho bits
+A) Byte · HDD
+B) HDD · RAM
+C) Integridad · Byte
+D) HDD · Byte
+Clave para después del intento · D · HDD → almacenamiento magnético con platos giratorios · Byte → grupo de ocho bits
+
+C1-T38-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• almacenamiento magnético con platos giratorios
+• protege contra alteraciones no autorizadas
+A) Placa base · Integridad
+B) HDD · Byte
+C) HDD · Integridad
+D) Byte · Placa base
+Clave para después del intento · C · HDD → almacenamiento magnético con platos giratorios · Integridad → protege contra alteraciones no autorizadas
+
+C1-T38-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Byte · HDD · Integridad · Placa base
+A) Placa base → circuito principal que interconecta componentes
+B) HDD → memoria principal volátil de trabajo
+C) Byte → grupo de ocho bits
+D) Integridad → protege contra alteraciones no autorizadas
+Clave para después del intento · B · HDD → almacenamiento magnético con platos giratorios · RAM → memoria principal volátil de trabajo
+
+C1-T38-024 · Selecciona la única correspondencia correcta.
+Byte · HDD · Integridad · RAM
+A) HDD → almacenamiento magnético con platos giratorios
+B) Byte → protege contra alteraciones no autorizadas
+C) Integridad → memoria principal volátil de trabajo
+D) RAM → grupo de ocho bits
+Clave para después del intento · A · HDD → almacenamiento magnético con platos giratorios · Byte → grupo de ocho bits · Integridad → protege contra alteraciones no autorizadas · RAM → memoria principal volátil de trabajo
+
+C1-T38-025 · ¿Qué opción corresponde a esta descripción?
+procesamiento paralelo especializado en gráficos
+A) GPU
+B) Sistema operativo
+C) KiB
+D) Disponibilidad
+Clave para después del intento · A · GPU → procesamiento paralelo especializado en gráficos
+
+C1-T38-026 · Hardware y software · ¿Qué corresponde a «GPU»?
+A) unidad equivalente a 1024 bytes
+B) garantiza acceso al recurso cuando se necesita
+C) unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+D) procesamiento paralelo especializado en gráficos
+Clave para después del intento · D · GPU → procesamiento paralelo especializado en gráficos
+
+C1-T38-027 · Identifica en este orden los dos elementos.
+1. procesamiento paralelo especializado en gráficos
+2. unidad equivalente a 1024 bytes
+A) KiB · GPU
+B) GPU · SSD
+C) GPU · KiB
+D) Disponibilidad · KiB
+Clave para después del intento · C · GPU → procesamiento paralelo especializado en gráficos · KiB → unidad equivalente a 1024 bytes
+
+C1-T38-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• procesamiento paralelo especializado en gráficos
+• garantiza acceso al recurso cuando se necesita
+A) Sistema operativo · Disponibilidad
+B) GPU · Disponibilidad
+C) GPU · KiB
+D) KiB · Sistema operativo
+Clave para después del intento · B · GPU → procesamiento paralelo especializado en gráficos · Disponibilidad → garantiza acceso al recurso cuando se necesita
+
+C1-T38-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Disponibilidad · GPU · KiB · Sistema operativo
+A) Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+B) GPU → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+C) KiB → unidad equivalente a 1024 bytes
+D) Disponibilidad → garantiza acceso al recurso cuando se necesita
+Clave para después del intento · B · GPU → procesamiento paralelo especializado en gráficos · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+C1-T38-030 · Selecciona la única correspondencia correcta.
+Disponibilidad · GPU · KiB · SSD
+A) GPU → procesamiento paralelo especializado en gráficos
+B) KiB → garantiza acceso al recurso cuando se necesita
+C) Disponibilidad → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+D) SSD → unidad equivalente a 1024 bytes
+Clave para después del intento · A · GPU → procesamiento paralelo especializado en gráficos · KiB → unidad equivalente a 1024 bytes · Disponibilidad → garantiza acceso al recurso cuando se necesita · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+C1-T38-031 · ¿Qué opción corresponde a esta descripción?
+circuito principal que interconecta componentes
+A) Controlador de dispositivo
+B) Copia de seguridad
+C) CPU
+D) Placa base
+Clave para después del intento · D · Placa base → circuito principal que interconecta componentes
+
+C1-T38-032 · Hardware y software · ¿Qué corresponde a «Placa base»?
+A) réplica recuperable para restaurar datos tras pérdida
+B) ejecuta las instrucciones generales de los programas
+C) circuito principal que interconecta componentes
+D) almacenamiento magnético con platos giratorios
+Clave para después del intento · C · Placa base → circuito principal que interconecta componentes
+
+C1-T38-033 · Identifica en este orden los dos elementos.
+1. circuito principal que interconecta componentes
+2. réplica recuperable para restaurar datos tras pérdida
+A) Copia de seguridad · Placa base
+B) Placa base · HDD
+C) Placa base · Copia de seguridad
+D) CPU · Copia de seguridad
+Clave para después del intento · C · Placa base → circuito principal que interconecta componentes · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+
+C1-T38-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• circuito principal que interconecta componentes
+• ejecuta las instrucciones generales de los programas
+A) Controlador de dispositivo · CPU
+B) Placa base · CPU
+C) Placa base · Copia de seguridad
+D) Copia de seguridad · Controlador de dispositivo
+Clave para después del intento · B · Placa base → circuito principal que interconecta componentes · CPU → ejecuta las instrucciones generales de los programas
+
+C1-T38-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CPU · Controlador de dispositivo · Copia de seguridad · Placa base
+A) Placa base → almacenamiento magnético con platos giratorios
+B) Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+C) Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+D) CPU → ejecuta las instrucciones generales de los programas
+Clave para después del intento · A · Placa base → circuito principal que interconecta componentes · HDD → almacenamiento magnético con platos giratorios
+
+C1-T38-036 · Selecciona la única correspondencia correcta.
+CPU · Copia de seguridad · HDD · Placa base
+A) Copia de seguridad → ejecuta las instrucciones generales de los programas
+B) CPU → almacenamiento magnético con platos giratorios
+C) HDD → réplica recuperable para restaurar datos tras pérdida
+D) Placa base → circuito principal que interconecta componentes
+Clave para después del intento · D · Placa base → circuito principal que interconecta componentes · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida · CPU → ejecuta las instrucciones generales de los programas · HDD → almacenamiento magnético con platos giratorios
+
+C1-T38-037 · ¿Qué opción corresponde a esta descripción?
+gestiona los recursos del equipo para las aplicaciones
+A) Firmware
+B) Confidencialidad
+C) RAM
+D) Sistema operativo
+Clave para después del intento · D · Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+
+C1-T38-038 · Hardware y software · ¿Qué corresponde a «Sistema operativo»?
+A) impide la divulgación a personas sin autorización
+B) memoria principal volátil de trabajo
+C) gestiona los recursos del equipo para las aplicaciones
+D) procesamiento paralelo especializado en gráficos
+Clave para después del intento · C · Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+
+C1-T38-039 · Identifica en este orden los dos elementos.
+1. gestiona los recursos del equipo para las aplicaciones
+2. impide la divulgación a personas sin autorización
+A) Confidencialidad · Sistema operativo
+B) Sistema operativo · Confidencialidad
+C) Sistema operativo · GPU
+D) RAM · Confidencialidad
+Clave para después del intento · B · Sistema operativo → gestiona los recursos del equipo para las aplicaciones · Confidencialidad → impide la divulgación a personas sin autorización
+
+C1-T38-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• gestiona los recursos del equipo para las aplicaciones
+• memoria principal volátil de trabajo
+A) Sistema operativo · RAM
+B) Firmware · RAM
+C) Sistema operativo · Confidencialidad
+D) Confidencialidad · Firmware
+Clave para después del intento · A · Sistema operativo → gestiona los recursos del equipo para las aplicaciones · RAM → memoria principal volátil de trabajo
+
+C1-T38-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Confidencialidad · Firmware · RAM · Sistema operativo
+A) Sistema operativo → procesamiento paralelo especializado en gráficos
+B) Firmware → software de bajo nivel integrado en un dispositivo
+C) Confidencialidad → impide la divulgación a personas sin autorización
+D) RAM → memoria principal volátil de trabajo
+Clave para después del intento · A · Sistema operativo → gestiona los recursos del equipo para las aplicaciones · GPU → procesamiento paralelo especializado en gráficos
+
+C1-T38-042 · Selecciona la única correspondencia correcta.
+Confidencialidad · GPU · RAM · Sistema operativo
+A) Confidencialidad → memoria principal volátil de trabajo
+B) RAM → procesamiento paralelo especializado en gráficos
+C) GPU → impide la divulgación a personas sin autorización
+D) Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+Clave para después del intento · D · Sistema operativo → gestiona los recursos del equipo para las aplicaciones · Confidencialidad → impide la divulgación a personas sin autorización · RAM → memoria principal volátil de trabajo · GPU → procesamiento paralelo especializado en gráficos
+
+C1-T38-043 · ¿Qué opción corresponde a esta descripción?
+permite al sistema operativo comunicarse con un periférico específico
+A) Bit
+B) Integridad
+C) Controlador de dispositivo
+D) SSD
+Clave para después del intento · C · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+
+C1-T38-044 · Hardware y software · ¿Qué corresponde a «Controlador de dispositivo»?
+A) protege contra alteraciones no autorizadas
+B) permite al sistema operativo comunicarse con un periférico específico
+C) unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+D) circuito principal que interconecta componentes
+Clave para después del intento · B · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+
+C1-T38-045 · Identifica en este orden los dos elementos.
+1. permite al sistema operativo comunicarse con un periférico específico
+2. protege contra alteraciones no autorizadas
+A) Integridad · Controlador de dispositivo
+B) Controlador de dispositivo · Integridad
+C) Controlador de dispositivo · Placa base
+D) SSD · Integridad
+Clave para después del intento · B · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico · Integridad → protege contra alteraciones no autorizadas
+
+C1-T38-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• permite al sistema operativo comunicarse con un periférico específico
+• unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+A) Controlador de dispositivo · SSD
+B) Bit · SSD
+C) Controlador de dispositivo · Integridad
+D) Integridad · Bit
+Clave para después del intento · A · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+C1-T38-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bit · Controlador de dispositivo · Integridad · SSD
+A) Bit → unidad binaria que puede representar cero o uno
+B) Integridad → protege contra alteraciones no autorizadas
+C) SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+D) Controlador de dispositivo → circuito principal que interconecta componentes
+Clave para después del intento · D · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico · Placa base → circuito principal que interconecta componentes
+
+C1-T38-048 · Selecciona la única correspondencia correcta.
+Controlador de dispositivo · Integridad · Placa base · SSD
+A) Integridad → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+B) SSD → circuito principal que interconecta componentes
+C) Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+D) Placa base → protege contra alteraciones no autorizadas
+Clave para después del intento · C · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico · Integridad → protege contra alteraciones no autorizadas · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash · Placa base → circuito principal que interconecta componentes
+
+C1-T38-049 · ¿Qué opción corresponde a esta descripción?
+software de bajo nivel integrado en un dispositivo
+A) Byte
+B) Disponibilidad
+C) Firmware
+D) HDD
+Clave para después del intento · C · Firmware → software de bajo nivel integrado en un dispositivo
+
+C1-T38-050 · Hardware y software · ¿Qué corresponde a «Firmware»?
+A) garantiza acceso al recurso cuando se necesita
+B) software de bajo nivel integrado en un dispositivo
+C) almacenamiento magnético con platos giratorios
+D) gestiona los recursos del equipo para las aplicaciones
+Clave para después del intento · B · Firmware → software de bajo nivel integrado en un dispositivo
+
+C1-T38-051 · Identifica en este orden los dos elementos.
+1. software de bajo nivel integrado en un dispositivo
+2. garantiza acceso al recurso cuando se necesita
+A) Firmware · Disponibilidad
+B) Disponibilidad · Firmware
+C) Firmware · Sistema operativo
+D) HDD · Disponibilidad
+Clave para después del intento · A · Firmware → software de bajo nivel integrado en un dispositivo · Disponibilidad → garantiza acceso al recurso cuando se necesita
+
+C1-T38-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• software de bajo nivel integrado en un dispositivo
+• almacenamiento magnético con platos giratorios
+A) Byte · HDD
+B) Firmware · Disponibilidad
+C) Disponibilidad · Byte
+D) Firmware · HDD
+Clave para después del intento · D · Firmware → software de bajo nivel integrado en un dispositivo · HDD → almacenamiento magnético con platos giratorios
+
+C1-T38-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Byte · Disponibilidad · Firmware · HDD
+A) Byte → grupo de ocho bits
+B) Disponibilidad → garantiza acceso al recurso cuando se necesita
+C) HDD → almacenamiento magnético con platos giratorios
+D) Firmware → gestiona los recursos del equipo para las aplicaciones
+Clave para después del intento · D · Firmware → software de bajo nivel integrado en un dispositivo · Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+
+C1-T38-054 · Selecciona la única correspondencia correcta.
+Disponibilidad · Firmware · HDD · Sistema operativo
+A) Disponibilidad → almacenamiento magnético con platos giratorios
+B) HDD → gestiona los recursos del equipo para las aplicaciones
+C) Firmware → software de bajo nivel integrado en un dispositivo
+D) Sistema operativo → garantiza acceso al recurso cuando se necesita
+Clave para después del intento · C · Firmware → software de bajo nivel integrado en un dispositivo · Disponibilidad → garantiza acceso al recurso cuando se necesita · HDD → almacenamiento magnético con platos giratorios · Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+
+C1-T38-055 · ¿Qué opción corresponde a esta descripción?
+unidad binaria que puede representar cero o uno
+A) KiB
+B) Bit
+C) CPU
+D) GPU
+Clave para después del intento · B · Bit → unidad binaria que puede representar cero o uno
+
+C1-T38-056 · Hardware y software · ¿Qué corresponde a «Bit»?
+A) unidad binaria que puede representar cero o uno
+B) ejecuta las instrucciones generales de los programas
+C) procesamiento paralelo especializado en gráficos
+D) permite al sistema operativo comunicarse con un periférico específico
+Clave para después del intento · A · Bit → unidad binaria que puede representar cero o uno
+
+C1-T38-057 · Identifica en este orden los dos elementos.
+1. unidad binaria que puede representar cero o uno
+2. ejecuta las instrucciones generales de los programas
+A) Bit · CPU
+B) CPU · Bit
+C) Bit · Controlador de dispositivo
+D) GPU · CPU
+Clave para después del intento · A · Bit → unidad binaria que puede representar cero o uno · CPU → ejecuta las instrucciones generales de los programas
+
+C1-T38-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• unidad binaria que puede representar cero o uno
+• procesamiento paralelo especializado en gráficos
+A) KiB · GPU
+B) Bit · CPU
+C) CPU · KiB
+D) Bit · GPU
+Clave para después del intento · D · Bit → unidad binaria que puede representar cero o uno · GPU → procesamiento paralelo especializado en gráficos
+
+C1-T38-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bit · CPU · GPU · KiB
+A) KiB → unidad equivalente a 1024 bytes
+B) CPU → ejecuta las instrucciones generales de los programas
+C) Bit → permite al sistema operativo comunicarse con un periférico específico
+D) GPU → procesamiento paralelo especializado en gráficos
+Clave para después del intento · C · Bit → unidad binaria que puede representar cero o uno · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+
+C1-T38-060 · Selecciona la única correspondencia correcta.
+Bit · CPU · Controlador de dispositivo · GPU
+A) CPU → procesamiento paralelo especializado en gráficos
+B) Bit → unidad binaria que puede representar cero o uno
+C) GPU → permite al sistema operativo comunicarse con un periférico específico
+D) Controlador de dispositivo → ejecuta las instrucciones generales de los programas
+Clave para después del intento · B · Bit → unidad binaria que puede representar cero o uno · CPU → ejecuta las instrucciones generales de los programas · GPU → procesamiento paralelo especializado en gráficos · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+
+C1-T38-061 · ¿Qué opción corresponde a esta descripción?
+grupo de ocho bits
+A) Copia de seguridad
+B) Byte
+C) RAM
+D) Placa base
+Clave para después del intento · B · Byte → grupo de ocho bits
+
+C1-T38-062 · Hardware y software · ¿Qué corresponde a «Byte»?
+A) grupo de ocho bits
+B) memoria principal volátil de trabajo
+C) circuito principal que interconecta componentes
+D) software de bajo nivel integrado en un dispositivo
+Clave para después del intento · A · Byte → grupo de ocho bits
+
+C1-T38-063 · Identifica en este orden los dos elementos.
+1. grupo de ocho bits
+2. memoria principal volátil de trabajo
+A) RAM · Byte
+B) Byte · Firmware
+C) Placa base · RAM
+D) Byte · RAM
+Clave para después del intento · D · Byte → grupo de ocho bits · RAM → memoria principal volátil de trabajo
+
+C1-T38-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• grupo de ocho bits
+• circuito principal que interconecta componentes
+A) Copia de seguridad · Placa base
+B) Byte · RAM
+C) Byte · Placa base
+D) RAM · Copia de seguridad
+Clave para después del intento · C · Byte → grupo de ocho bits · Placa base → circuito principal que interconecta componentes
+
+C1-T38-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Byte · Copia de seguridad · Placa base · RAM
+A) Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+B) RAM → memoria principal volátil de trabajo
+C) Byte → software de bajo nivel integrado en un dispositivo
+D) Placa base → circuito principal que interconecta componentes
+Clave para después del intento · C · Byte → grupo de ocho bits · Firmware → software de bajo nivel integrado en un dispositivo
+
+C1-T38-066 · Selecciona la única correspondencia correcta.
+Byte · Firmware · Placa base · RAM
+A) RAM → circuito principal que interconecta componentes
+B) Byte → grupo de ocho bits
+C) Placa base → software de bajo nivel integrado en un dispositivo
+D) Firmware → memoria principal volátil de trabajo
+Clave para después del intento · B · Byte → grupo de ocho bits · RAM → memoria principal volátil de trabajo · Placa base → circuito principal que interconecta componentes · Firmware → software de bajo nivel integrado en un dispositivo
+
+C1-T38-067 · ¿Qué opción corresponde a esta descripción?
+unidad equivalente a 1024 bytes
+A) KiB
+B) Confidencialidad
+C) SSD
+D) Sistema operativo
+Clave para después del intento · A · KiB → unidad equivalente a 1024 bytes
+
+C1-T38-068 · Hardware y software · ¿Qué corresponde a «KiB»?
+A) unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+B) gestiona los recursos del equipo para las aplicaciones
+C) unidad binaria que puede representar cero o uno
+D) unidad equivalente a 1024 bytes
+Clave para después del intento · D · KiB → unidad equivalente a 1024 bytes
+
+C1-T38-069 · Identifica en este orden los dos elementos.
+1. unidad equivalente a 1024 bytes
+2. unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+A) SSD · KiB
+B) KiB · Bit
+C) Sistema operativo · SSD
+D) KiB · SSD
+Clave para después del intento · D · KiB → unidad equivalente a 1024 bytes · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+C1-T38-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• unidad equivalente a 1024 bytes
+• gestiona los recursos del equipo para las aplicaciones
+A) Confidencialidad · Sistema operativo
+B) KiB · SSD
+C) KiB · Sistema operativo
+D) SSD · Confidencialidad
+Clave para después del intento · C · KiB → unidad equivalente a 1024 bytes · Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+
+C1-T38-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Confidencialidad · KiB · SSD · Sistema operativo
+A) Confidencialidad → impide la divulgación a personas sin autorización
+B) KiB → unidad binaria que puede representar cero o uno
+C) SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+D) Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+Clave para después del intento · B · KiB → unidad equivalente a 1024 bytes · Bit → unidad binaria que puede representar cero o uno
+
+C1-T38-072 · Selecciona la única correspondencia correcta.
+Bit · KiB · SSD · Sistema operativo
+A) KiB → unidad equivalente a 1024 bytes
+B) SSD → gestiona los recursos del equipo para las aplicaciones
+C) Sistema operativo → unidad binaria que puede representar cero o uno
+D) Bit → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+Clave para después del intento · A · KiB → unidad equivalente a 1024 bytes · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash · Sistema operativo → gestiona los recursos del equipo para las aplicaciones · Bit → unidad binaria que puede representar cero o uno
+
+C1-T38-073 · ¿Qué opción corresponde a esta descripción?
+réplica recuperable para restaurar datos tras pérdida
+A) Copia de seguridad
+B) Integridad
+C) HDD
+D) Controlador de dispositivo
+Clave para después del intento · A · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+
+C1-T38-074 · Hardware y software · ¿Qué corresponde a «Copia de seguridad»?
+A) almacenamiento magnético con platos giratorios
+B) permite al sistema operativo comunicarse con un periférico específico
+C) grupo de ocho bits
+D) réplica recuperable para restaurar datos tras pérdida
+Clave para después del intento · D · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+
+C1-T38-075 · Identifica en este orden los dos elementos.
+1. réplica recuperable para restaurar datos tras pérdida
+2. almacenamiento magnético con platos giratorios
+A) HDD · Copia de seguridad
+B) Copia de seguridad · Byte
+C) Copia de seguridad · HDD
+D) Controlador de dispositivo · HDD
+Clave para después del intento · C · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida · HDD → almacenamiento magnético con platos giratorios
+
+C1-T38-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• réplica recuperable para restaurar datos tras pérdida
+• permite al sistema operativo comunicarse con un periférico específico
+A) Integridad · Controlador de dispositivo
+B) Copia de seguridad · Controlador de dispositivo
+C) Copia de seguridad · HDD
+D) HDD · Integridad
+Clave para después del intento · B · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+
+C1-T38-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Controlador de dispositivo · Copia de seguridad · HDD · Integridad
+A) Integridad → protege contra alteraciones no autorizadas
+B) Copia de seguridad → grupo de ocho bits
+C) HDD → almacenamiento magnético con platos giratorios
+D) Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico
+Clave para después del intento · B · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida · Byte → grupo de ocho bits
+
+C1-T38-078 · Selecciona la única correspondencia correcta.
+Byte · Controlador de dispositivo · Copia de seguridad · HDD
+A) Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+B) HDD → permite al sistema operativo comunicarse con un periférico específico
+C) Controlador de dispositivo → grupo de ocho bits
+D) Byte → almacenamiento magnético con platos giratorios
+Clave para después del intento · A · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida · HDD → almacenamiento magnético con platos giratorios · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico · Byte → grupo de ocho bits
+
+C1-T38-079 · ¿Qué opción corresponde a esta descripción?
+impide la divulgación a personas sin autorización
+A) Disponibilidad
+B) GPU
+C) Firmware
+D) Confidencialidad
+Clave para después del intento · D · Confidencialidad → impide la divulgación a personas sin autorización
+
+C1-T38-080 · Hardware y software · ¿Qué corresponde a «Confidencialidad»?
+A) procesamiento paralelo especializado en gráficos
+B) software de bajo nivel integrado en un dispositivo
+C) impide la divulgación a personas sin autorización
+D) unidad equivalente a 1024 bytes
+Clave para después del intento · C · Confidencialidad → impide la divulgación a personas sin autorización
+
+C1-T38-081 · Identifica en este orden los dos elementos.
+1. impide la divulgación a personas sin autorización
+2. procesamiento paralelo especializado en gráficos
+A) GPU · Confidencialidad
+B) Confidencialidad · KiB
+C) Confidencialidad · GPU
+D) Firmware · GPU
+Clave para después del intento · C · Confidencialidad → impide la divulgación a personas sin autorización · GPU → procesamiento paralelo especializado en gráficos
+
+C1-T38-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• impide la divulgación a personas sin autorización
+• software de bajo nivel integrado en un dispositivo
+A) Disponibilidad · Firmware
+B) Confidencialidad · Firmware
+C) Confidencialidad · GPU
+D) GPU · Disponibilidad
+Clave para después del intento · B · Confidencialidad → impide la divulgación a personas sin autorización · Firmware → software de bajo nivel integrado en un dispositivo
+
+C1-T38-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Confidencialidad · Disponibilidad · Firmware · GPU
+A) Confidencialidad → unidad equivalente a 1024 bytes
+B) Disponibilidad → garantiza acceso al recurso cuando se necesita
+C) GPU → procesamiento paralelo especializado en gráficos
+D) Firmware → software de bajo nivel integrado en un dispositivo
+Clave para después del intento · A · Confidencialidad → impide la divulgación a personas sin autorización · KiB → unidad equivalente a 1024 bytes
+
+C1-T38-084 · Selecciona la única correspondencia correcta.
+Confidencialidad · Firmware · GPU · KiB
+A) GPU → software de bajo nivel integrado en un dispositivo
+B) Firmware → unidad equivalente a 1024 bytes
+C) KiB → procesamiento paralelo especializado en gráficos
+D) Confidencialidad → impide la divulgación a personas sin autorización
+Clave para después del intento · D · Confidencialidad → impide la divulgación a personas sin autorización · GPU → procesamiento paralelo especializado en gráficos · Firmware → software de bajo nivel integrado en un dispositivo · KiB → unidad equivalente a 1024 bytes
+
+C1-T38-085 · ¿Qué opción corresponde a esta descripción?
+protege contra alteraciones no autorizadas
+A) CPU
+B) Placa base
+C) Bit
+D) Integridad
+Clave para después del intento · D · Integridad → protege contra alteraciones no autorizadas
+
+C1-T38-086 · Hardware y software · ¿Qué corresponde a «Integridad»?
+A) circuito principal que interconecta componentes
+B) unidad binaria que puede representar cero o uno
+C) protege contra alteraciones no autorizadas
+D) réplica recuperable para restaurar datos tras pérdida
+Clave para después del intento · C · Integridad → protege contra alteraciones no autorizadas
+
+C1-T38-087 · Identifica en este orden los dos elementos.
+1. protege contra alteraciones no autorizadas
+2. circuito principal que interconecta componentes
+A) Placa base · Integridad
+B) Integridad · Placa base
+C) Integridad · Copia de seguridad
+D) Bit · Placa base
+Clave para después del intento · B · Integridad → protege contra alteraciones no autorizadas · Placa base → circuito principal que interconecta componentes
+
+C1-T38-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• protege contra alteraciones no autorizadas
+• unidad binaria que puede representar cero o uno
+A) Integridad · Bit
+B) CPU · Bit
+C) Integridad · Placa base
+D) Placa base · CPU
+Clave para después del intento · A · Integridad → protege contra alteraciones no autorizadas · Bit → unidad binaria que puede representar cero o uno
+
+C1-T38-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Bit · CPU · Integridad · Placa base
+A) Integridad → réplica recuperable para restaurar datos tras pérdida
+B) CPU → ejecuta las instrucciones generales de los programas
+C) Placa base → circuito principal que interconecta componentes
+D) Bit → unidad binaria que puede representar cero o uno
+Clave para después del intento · A · Integridad → protege contra alteraciones no autorizadas · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+
+C1-T38-090 · Selecciona la única correspondencia correcta.
+Bit · Copia de seguridad · Integridad · Placa base
+A) Placa base → unidad binaria que puede representar cero o uno
+B) Bit → réplica recuperable para restaurar datos tras pérdida
+C) Copia de seguridad → circuito principal que interconecta componentes
+D) Integridad → protege contra alteraciones no autorizadas
+Clave para después del intento · D · Integridad → protege contra alteraciones no autorizadas · Placa base → circuito principal que interconecta componentes · Bit → unidad binaria que puede representar cero o uno · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida
+
+C1-T38-091 · ¿Qué opción corresponde a esta descripción?
+garantiza acceso al recurso cuando se necesita
+A) RAM
+B) Sistema operativo
+C) Disponibilidad
+D) Byte
+Clave para después del intento · C · Disponibilidad → garantiza acceso al recurso cuando se necesita
+
+C1-T38-092 · Hardware y software · ¿Qué corresponde a «Disponibilidad»?
+A) gestiona los recursos del equipo para las aplicaciones
+B) garantiza acceso al recurso cuando se necesita
+C) grupo de ocho bits
+D) impide la divulgación a personas sin autorización
+Clave para después del intento · B · Disponibilidad → garantiza acceso al recurso cuando se necesita
+
+C1-T38-093 · Identifica en este orden los dos elementos.
+1. garantiza acceso al recurso cuando se necesita
+2. gestiona los recursos del equipo para las aplicaciones
+A) Sistema operativo · Disponibilidad
+B) Disponibilidad · Sistema operativo
+C) Disponibilidad · Confidencialidad
+D) Byte · Sistema operativo
+Clave para después del intento · B · Disponibilidad → garantiza acceso al recurso cuando se necesita · Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+
+C1-T38-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• garantiza acceso al recurso cuando se necesita
+• grupo de ocho bits
+A) Disponibilidad · Byte
+B) RAM · Byte
+C) Disponibilidad · Sistema operativo
+D) Sistema operativo · RAM
+Clave para después del intento · A · Disponibilidad → garantiza acceso al recurso cuando se necesita · Byte → grupo de ocho bits
+
+C1-T38-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Byte · Disponibilidad · RAM · Sistema operativo
+A) RAM → memoria principal volátil de trabajo
+B) Sistema operativo → gestiona los recursos del equipo para las aplicaciones
+C) Byte → grupo de ocho bits
+D) Disponibilidad → impide la divulgación a personas sin autorización
+Clave para después del intento · D · Disponibilidad → garantiza acceso al recurso cuando se necesita · Confidencialidad → impide la divulgación a personas sin autorización
+
+C1-T38-096 · Selecciona la única correspondencia correcta.
+Byte · Confidencialidad · Disponibilidad · Sistema operativo
+A) Sistema operativo → grupo de ocho bits
+B) Byte → impide la divulgación a personas sin autorización
+C) Disponibilidad → garantiza acceso al recurso cuando se necesita
+D) Confidencialidad → gestiona los recursos del equipo para las aplicaciones
+Clave para después del intento · C · Disponibilidad → garantiza acceso al recurso cuando se necesita · Sistema operativo → gestiona los recursos del equipo para las aplicaciones · Byte → grupo de ocho bits · Confidencialidad → impide la divulgación a personas sin autorización
+
+C1-T38-097 · Ordena los conceptos según estas tres pistas.
+1. procesamiento paralelo especializado en gráficos
+2. réplica recuperable para restaurar datos tras pérdida
+3. ejecuta las instrucciones generales de los programas
+A) CPU · Copia de seguridad · GPU
+B) GPU · CPU · Copia de seguridad
+C) GPU · Copia de seguridad · CPU
+D) GPU · Firmware · CPU
+Clave para después del intento · C · GPU → procesamiento paralelo especializado en gráficos · Copia de seguridad → réplica recuperable para restaurar datos tras pérdida · CPU → ejecuta las instrucciones generales de los programas
+
+C1-T38-098 · Ordena los conceptos según estas tres pistas.
+1. circuito principal que interconecta componentes
+2. impide la divulgación a personas sin autorización
+3. memoria principal volátil de trabajo
+A) RAM · Confidencialidad · Placa base
+B) Placa base · Confidencialidad · RAM
+C) Placa base · RAM · Confidencialidad
+D) Placa base · Bit · RAM
+Clave para después del intento · B · Placa base → circuito principal que interconecta componentes · Confidencialidad → impide la divulgación a personas sin autorización · RAM → memoria principal volátil de trabajo
+
+C1-T38-099 · Ordena los conceptos según estas tres pistas.
+1. gestiona los recursos del equipo para las aplicaciones
+2. protege contra alteraciones no autorizadas
+3. unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+A) Sistema operativo · Integridad · SSD
+B) SSD · Integridad · Sistema operativo
+C) Sistema operativo · SSD · Integridad
+D) Sistema operativo · Byte · SSD
+Clave para después del intento · A · Sistema operativo → gestiona los recursos del equipo para las aplicaciones · Integridad → protege contra alteraciones no autorizadas · SSD → unidad de almacenamiento persistente sin platos mecánicos basada habitualmente en memoria flash
+
+C1-T38-100 · Ordena los conceptos según estas tres pistas.
+1. permite al sistema operativo comunicarse con un periférico específico
+2. garantiza acceso al recurso cuando se necesita
+3. almacenamiento magnético con platos giratorios
+A) HDD · Disponibilidad · Controlador de dispositivo
+B) Controlador de dispositivo · HDD · Disponibilidad
+C) Controlador de dispositivo · KiB · HDD
+D) Controlador de dispositivo · Disponibilidad · HDD
+Clave para después del intento · D · Controlador de dispositivo → permite al sistema operativo comunicarse con un periférico específico · Disponibilidad → garantiza acceso al recurso cuando se necesita · HDD → almacenamiento magnético con platos giratorios
+
+Fuentes del tema
+
+INCIBE · Ciberseguridad https://www.incibe.es/ciudadania
+
+Microsoft · windows https://support.microsoft.com/es-es/windows

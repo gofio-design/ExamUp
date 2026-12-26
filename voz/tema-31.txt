@@ -1,0 +1,894 @@
+Tema 31 · Seguridad Social
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+RDL 8/2015 · Ley General de la Seguridad Social
+
+Afiliación:incorporación única al sistema para toda la vida
+
+Alta:comunicación del inicio de actividad en un régimen concreto
+
+Baja:comunicación del cese de actividad
+
+Cotización:obligación de aportar recursos al sistema por bases y tipos aplicables
+
+TGSS:gestión de afiliación y recaudación de cuotas
+
+INSS:gestión general de pensiones contributivas del régimen general
+
+SEPE:gestión estatal de prestaciones por desempleo
+
+Accidente de trabajo:lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+
+Enfermedad profesional:patología del cuadro oficial por actividad y agentes previstos
+
+Accidente in itinere:siniestro laboral al ir al trabajo o volver en condiciones protegidas
+
+Incapacidad temporal:impedimento laboral transitorio con asistencia sanitaria
+
+Incapacidad permanente total:inhabilita para la profesión habitual pero permite otra distinta
+
+Incapacidad permanente absoluta:inhabilita para toda profesión u oficio
+
+Jubilación contributiva:pensión por retiro con edad y cotización exigidas
+
+Desempleo contributivo:protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+
+Orfandad:protección por fallecimiento de progenitor en los supuestos legales
+
+Práctica oral
+
+C1-T31-001 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+incorporación única al sistema para toda la vida
+A) Alta
+B) SEPE
+C) Incapacidad permanente total
+D) Afiliación
+Clave para después del intento · D · Afiliación → incorporación única al sistema para toda la vida
+
+C1-T31-002 · Seguridad Social · ¿Qué corresponde a «Afiliación»?
+A) gestión estatal de prestaciones por desempleo
+B) inhabilita para la profesión habitual pero permite otra distinta
+C) incorporación única al sistema para toda la vida
+D) protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+Clave para después del intento · C · Afiliación → incorporación única al sistema para toda la vida
+
+C1-T31-003 · Seguridad Social · Identifica en este orden los dos elementos.
+1. incorporación única al sistema para toda la vida
+2. gestión estatal de prestaciones por desempleo
+A) SEPE · Afiliación
+B) Afiliación · SEPE
+C) Afiliación · Desempleo contributivo
+D) Incapacidad permanente total · SEPE
+Clave para después del intento · B · Afiliación → incorporación única al sistema para toda la vida · SEPE → gestión estatal de prestaciones por desempleo
+
+C1-T31-004 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• incorporación única al sistema para toda la vida
+• inhabilita para la profesión habitual pero permite otra distinta
+A) Afiliación · Incapacidad permanente total
+B) Alta · Incapacidad permanente total
+C) Afiliación · SEPE
+D) SEPE · Alta
+Clave para después del intento · A · Afiliación → incorporación única al sistema para toda la vida · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+
+C1-T31-005 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Afiliación · Alta · Incapacidad permanente total · SEPE
+A) Afiliación → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+B) Alta → comunicación del inicio de actividad en un régimen concreto
+C) SEPE → gestión estatal de prestaciones por desempleo
+D) Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+Clave para después del intento · A · Afiliación → incorporación única al sistema para toda la vida · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+
+C1-T31-006 · Seguridad Social · Selecciona la única correspondencia correcta.
+Afiliación · Desempleo contributivo · Incapacidad permanente total · SEPE
+A) SEPE → inhabilita para la profesión habitual pero permite otra distinta
+B) Incapacidad permanente total → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+C) Desempleo contributivo → gestión estatal de prestaciones por desempleo
+D) Afiliación → incorporación única al sistema para toda la vida
+Clave para después del intento · D · Afiliación → incorporación única al sistema para toda la vida · SEPE → gestión estatal de prestaciones por desempleo · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+
+C1-T31-007 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+comunicación del inicio de actividad en un régimen concreto
+A) Baja
+B) Accidente de trabajo
+C) Alta
+D) Incapacidad permanente absoluta
+Clave para después del intento · C · Alta → comunicación del inicio de actividad en un régimen concreto
+
+C1-T31-008 · Seguridad Social · ¿Qué corresponde a «Alta»?
+A) lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+B) comunicación del inicio de actividad en un régimen concreto
+C) inhabilita para toda profesión u oficio
+D) protección por fallecimiento de progenitor en los supuestos legales
+Clave para después del intento · B · Alta → comunicación del inicio de actividad en un régimen concreto
+
+C1-T31-009 · Seguridad Social · Identifica en este orden los dos elementos.
+1. comunicación del inicio de actividad en un régimen concreto
+2. lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+A) Accidente de trabajo · Alta
+B) Alta · Accidente de trabajo
+C) Alta · Orfandad
+D) Incapacidad permanente absoluta · Accidente de trabajo
+Clave para después del intento · B · Alta → comunicación del inicio de actividad en un régimen concreto · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+
+C1-T31-010 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• comunicación del inicio de actividad en un régimen concreto
+• inhabilita para toda profesión u oficio
+A) Alta · Incapacidad permanente absoluta
+B) Baja · Incapacidad permanente absoluta
+C) Alta · Accidente de trabajo
+D) Accidente de trabajo · Baja
+Clave para después del intento · A · Alta → comunicación del inicio de actividad en un régimen concreto · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+
+C1-T31-011 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente de trabajo · Alta · Baja · Incapacidad permanente absoluta
+A) Baja → comunicación del cese de actividad
+B) Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+C) Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+D) Alta → protección por fallecimiento de progenitor en los supuestos legales
+Clave para después del intento · D · Alta → comunicación del inicio de actividad en un régimen concreto · Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+
+C1-T31-012 · Seguridad Social · Selecciona la única correspondencia correcta.
+Accidente de trabajo · Alta · Incapacidad permanente absoluta · Orfandad
+A) Accidente de trabajo → inhabilita para toda profesión u oficio
+B) Incapacidad permanente absoluta → protección por fallecimiento de progenitor en los supuestos legales
+C) Alta → comunicación del inicio de actividad en un régimen concreto
+D) Orfandad → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+Clave para después del intento · C · Alta → comunicación del inicio de actividad en un régimen concreto · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio · Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+
+C1-T31-013 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+comunicación del cese de actividad
+A) Cotización
+B) Enfermedad profesional
+C) Baja
+D) Jubilación contributiva
+Clave para después del intento · C · Baja → comunicación del cese de actividad
+
+C1-T31-014 · Seguridad Social · ¿Qué corresponde a «Baja»?
+A) patología del cuadro oficial por actividad y agentes previstos
+B) comunicación del cese de actividad
+C) pensión por retiro con edad y cotización exigidas
+D) incorporación única al sistema para toda la vida
+Clave para después del intento · B · Baja → comunicación del cese de actividad
+
+C1-T31-015 · Seguridad Social · Identifica en este orden los dos elementos.
+1. comunicación del cese de actividad
+2. patología del cuadro oficial por actividad y agentes previstos
+A) Baja · Enfermedad profesional
+B) Enfermedad profesional · Baja
+C) Baja · Afiliación
+D) Jubilación contributiva · Enfermedad profesional
+Clave para después del intento · A · Baja → comunicación del cese de actividad · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+
+C1-T31-016 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• comunicación del cese de actividad
+• pensión por retiro con edad y cotización exigidas
+A) Cotización · Jubilación contributiva
+B) Baja · Enfermedad profesional
+C) Enfermedad profesional · Cotización
+D) Baja · Jubilación contributiva
+Clave para después del intento · D · Baja → comunicación del cese de actividad · Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+
+C1-T31-017 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Baja · Cotización · Enfermedad profesional · Jubilación contributiva
+A) Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+B) Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+C) Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+D) Baja → incorporación única al sistema para toda la vida
+Clave para después del intento · D · Baja → comunicación del cese de actividad · Afiliación → incorporación única al sistema para toda la vida
+
+C1-T31-018 · Seguridad Social · Selecciona la única correspondencia correcta.
+Afiliación · Baja · Enfermedad profesional · Jubilación contributiva
+A) Enfermedad profesional → pensión por retiro con edad y cotización exigidas
+B) Jubilación contributiva → incorporación única al sistema para toda la vida
+C) Baja → comunicación del cese de actividad
+D) Afiliación → patología del cuadro oficial por actividad y agentes previstos
+Clave para después del intento · C · Baja → comunicación del cese de actividad · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos · Jubilación contributiva → pensión por retiro con edad y cotización exigidas · Afiliación → incorporación única al sistema para toda la vida
+
+C1-T31-019 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+obligación de aportar recursos al sistema por bases y tipos aplicables
+A) TGSS
+B) Cotización
+C) Accidente in itinere
+D) Desempleo contributivo
+Clave para después del intento · B · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+
+C1-T31-020 · Seguridad Social · ¿Qué corresponde a «Cotización»?
+A) obligación de aportar recursos al sistema por bases y tipos aplicables
+B) siniestro laboral al ir al trabajo o volver en condiciones protegidas
+C) protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+D) comunicación del inicio de actividad en un régimen concreto
+Clave para después del intento · A · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+
+C1-T31-021 · Seguridad Social · Identifica en este orden los dos elementos.
+1. obligación de aportar recursos al sistema por bases y tipos aplicables
+2. siniestro laboral al ir al trabajo o volver en condiciones protegidas
+A) Cotización · Accidente in itinere
+B) Accidente in itinere · Cotización
+C) Cotización · Alta
+D) Desempleo contributivo · Accidente in itinere
+Clave para después del intento · A · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+
+C1-T31-022 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• obligación de aportar recursos al sistema por bases y tipos aplicables
+• protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+A) TGSS · Desempleo contributivo
+B) Cotización · Accidente in itinere
+C) Accidente in itinere · TGSS
+D) Cotización · Desempleo contributivo
+Clave para después del intento · D · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+
+C1-T31-023 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente in itinere · Cotización · Desempleo contributivo · TGSS
+A) TGSS → gestión de afiliación y recaudación de cuotas
+B) Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+C) Cotización → comunicación del inicio de actividad en un régimen concreto
+D) Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+Clave para después del intento · C · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables · Alta → comunicación del inicio de actividad en un régimen concreto
+
+C1-T31-024 · Seguridad Social · Selecciona la única correspondencia correcta.
+Accidente in itinere · Alta · Cotización · Desempleo contributivo
+A) Accidente in itinere → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+B) Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+C) Desempleo contributivo → comunicación del inicio de actividad en un régimen concreto
+D) Alta → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+Clave para después del intento · B · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos · Alta → comunicación del inicio de actividad en un régimen concreto
+
+C1-T31-025 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+gestión de afiliación y recaudación de cuotas
+A) INSS
+B) TGSS
+C) Incapacidad temporal
+D) Orfandad
+Clave para después del intento · B · TGSS → gestión de afiliación y recaudación de cuotas
+
+C1-T31-026 · Seguridad Social · ¿Qué corresponde a «TGSS»?
+A) gestión de afiliación y recaudación de cuotas
+B) impedimento laboral transitorio con asistencia sanitaria
+C) protección por fallecimiento de progenitor en los supuestos legales
+D) comunicación del cese de actividad
+Clave para después del intento · A · TGSS → gestión de afiliación y recaudación de cuotas
+
+C1-T31-027 · Seguridad Social · Identifica en este orden los dos elementos.
+1. gestión de afiliación y recaudación de cuotas
+2. impedimento laboral transitorio con asistencia sanitaria
+A) Incapacidad temporal · TGSS
+B) TGSS · Baja
+C) Orfandad · Incapacidad temporal
+D) TGSS · Incapacidad temporal
+Clave para después del intento · D · TGSS → gestión de afiliación y recaudación de cuotas · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+
+C1-T31-028 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• gestión de afiliación y recaudación de cuotas
+• protección por fallecimiento de progenitor en los supuestos legales
+A) INSS · Orfandad
+B) TGSS · Incapacidad temporal
+C) TGSS · Orfandad
+D) Incapacidad temporal · INSS
+Clave para después del intento · C · TGSS → gestión de afiliación y recaudación de cuotas · Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+
+C1-T31-029 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+INSS · Incapacidad temporal · Orfandad · TGSS
+A) INSS → gestión general de pensiones contributivas del régimen general
+B) Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+C) TGSS → comunicación del cese de actividad
+D) Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+Clave para después del intento · C · TGSS → gestión de afiliación y recaudación de cuotas · Baja → comunicación del cese de actividad
+
+C1-T31-030 · Seguridad Social · Selecciona la única correspondencia correcta.
+Baja · Incapacidad temporal · Orfandad · TGSS
+A) Incapacidad temporal → protección por fallecimiento de progenitor en los supuestos legales
+B) TGSS → gestión de afiliación y recaudación de cuotas
+C) Orfandad → comunicación del cese de actividad
+D) Baja → impedimento laboral transitorio con asistencia sanitaria
+Clave para después del intento · B · TGSS → gestión de afiliación y recaudación de cuotas · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria · Orfandad → protección por fallecimiento de progenitor en los supuestos legales · Baja → comunicación del cese de actividad
+
+C1-T31-031 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+gestión general de pensiones contributivas del régimen general
+A) INSS
+B) SEPE
+C) Incapacidad permanente total
+D) Afiliación
+Clave para después del intento · A · INSS → gestión general de pensiones contributivas del régimen general
+
+C1-T31-032 · Seguridad Social · ¿Qué corresponde a «INSS»?
+A) inhabilita para la profesión habitual pero permite otra distinta
+B) incorporación única al sistema para toda la vida
+C) obligación de aportar recursos al sistema por bases y tipos aplicables
+D) gestión general de pensiones contributivas del régimen general
+Clave para después del intento · D · INSS → gestión general de pensiones contributivas del régimen general
+
+C1-T31-033 · Seguridad Social · Identifica en este orden los dos elementos.
+1. gestión general de pensiones contributivas del régimen general
+2. inhabilita para la profesión habitual pero permite otra distinta
+A) Incapacidad permanente total · INSS
+B) INSS · Cotización
+C) Afiliación · Incapacidad permanente total
+D) INSS · Incapacidad permanente total
+Clave para después del intento · D · INSS → gestión general de pensiones contributivas del régimen general · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+
+C1-T31-034 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• gestión general de pensiones contributivas del régimen general
+• incorporación única al sistema para toda la vida
+A) SEPE · Afiliación
+B) INSS · Incapacidad permanente total
+C) INSS · Afiliación
+D) Incapacidad permanente total · SEPE
+Clave para después del intento · C · INSS → gestión general de pensiones contributivas del régimen general · Afiliación → incorporación única al sistema para toda la vida
+
+C1-T31-035 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Afiliación · INSS · Incapacidad permanente total · SEPE
+A) SEPE → gestión estatal de prestaciones por desempleo
+B) INSS → obligación de aportar recursos al sistema por bases y tipos aplicables
+C) Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+D) Afiliación → incorporación única al sistema para toda la vida
+Clave para después del intento · B · INSS → gestión general de pensiones contributivas del régimen general · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+
+C1-T31-036 · Seguridad Social · Selecciona la única correspondencia correcta.
+Afiliación · Cotización · INSS · Incapacidad permanente total
+A) INSS → gestión general de pensiones contributivas del régimen general
+B) Incapacidad permanente total → incorporación única al sistema para toda la vida
+C) Afiliación → obligación de aportar recursos al sistema por bases y tipos aplicables
+D) Cotización → inhabilita para la profesión habitual pero permite otra distinta
+Clave para después del intento · A · INSS → gestión general de pensiones contributivas del régimen general · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta · Afiliación → incorporación única al sistema para toda la vida · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+
+C1-T31-037 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+gestión estatal de prestaciones por desempleo
+A) SEPE
+B) Accidente de trabajo
+C) Incapacidad permanente absoluta
+D) Alta
+Clave para después del intento · A · SEPE → gestión estatal de prestaciones por desempleo
+
+C1-T31-038 · Seguridad Social · ¿Qué corresponde a «SEPE»?
+A) inhabilita para toda profesión u oficio
+B) comunicación del inicio de actividad en un régimen concreto
+C) gestión de afiliación y recaudación de cuotas
+D) gestión estatal de prestaciones por desempleo
+Clave para después del intento · D · SEPE → gestión estatal de prestaciones por desempleo
+
+C1-T31-039 · Seguridad Social · Identifica en este orden los dos elementos.
+1. gestión estatal de prestaciones por desempleo
+2. inhabilita para toda profesión u oficio
+A) Incapacidad permanente absoluta · SEPE
+B) SEPE · TGSS
+C) SEPE · Incapacidad permanente absoluta
+D) Alta · Incapacidad permanente absoluta
+Clave para después del intento · C · SEPE → gestión estatal de prestaciones por desempleo · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+
+C1-T31-040 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• gestión estatal de prestaciones por desempleo
+• comunicación del inicio de actividad en un régimen concreto
+A) Accidente de trabajo · Alta
+B) SEPE · Alta
+C) SEPE · Incapacidad permanente absoluta
+D) Incapacidad permanente absoluta · Accidente de trabajo
+Clave para después del intento · B · SEPE → gestión estatal de prestaciones por desempleo · Alta → comunicación del inicio de actividad en un régimen concreto
+
+C1-T31-041 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente de trabajo · Alta · Incapacidad permanente absoluta · SEPE
+A) Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+B) SEPE → gestión de afiliación y recaudación de cuotas
+C) Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+D) Alta → comunicación del inicio de actividad en un régimen concreto
+Clave para después del intento · B · SEPE → gestión estatal de prestaciones por desempleo · TGSS → gestión de afiliación y recaudación de cuotas
+
+C1-T31-042 · Seguridad Social · Selecciona la única correspondencia correcta.
+Alta · Incapacidad permanente absoluta · SEPE · TGSS
+A) SEPE → gestión estatal de prestaciones por desempleo
+B) Incapacidad permanente absoluta → comunicación del inicio de actividad en un régimen concreto
+C) Alta → gestión de afiliación y recaudación de cuotas
+D) TGSS → inhabilita para toda profesión u oficio
+Clave para después del intento · A · SEPE → gestión estatal de prestaciones por desempleo · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio · Alta → comunicación del inicio de actividad en un régimen concreto · TGSS → gestión de afiliación y recaudación de cuotas
+
+C1-T31-043 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+A) Enfermedad profesional
+B) Jubilación contributiva
+C) Baja
+D) Accidente de trabajo
+Clave para después del intento · D · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+
+C1-T31-044 · Seguridad Social · ¿Qué corresponde a «Accidente de trabajo»?
+A) pensión por retiro con edad y cotización exigidas
+B) comunicación del cese de actividad
+C) lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+D) gestión general de pensiones contributivas del régimen general
+Clave para después del intento · C · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+
+C1-T31-045 · Seguridad Social · Identifica en este orden los dos elementos.
+1. lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+2. pensión por retiro con edad y cotización exigidas
+A) Jubilación contributiva · Accidente de trabajo
+B) Accidente de trabajo · INSS
+C) Accidente de trabajo · Jubilación contributiva
+D) Baja · Jubilación contributiva
+Clave para después del intento · C · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena · Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+
+C1-T31-046 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+• comunicación del cese de actividad
+A) Enfermedad profesional · Baja
+B) Accidente de trabajo · Baja
+C) Accidente de trabajo · Jubilación contributiva
+D) Jubilación contributiva · Enfermedad profesional
+Clave para después del intento · B · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena · Baja → comunicación del cese de actividad
+
+C1-T31-047 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente de trabajo · Baja · Enfermedad profesional · Jubilación contributiva
+A) Accidente de trabajo → gestión general de pensiones contributivas del régimen general
+B) Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+C) Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+D) Baja → comunicación del cese de actividad
+Clave para después del intento · A · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena · INSS → gestión general de pensiones contributivas del régimen general
+
+C1-T31-048 · Seguridad Social · Selecciona la única correspondencia correcta.
+Accidente de trabajo · Baja · INSS · Jubilación contributiva
+A) Jubilación contributiva → comunicación del cese de actividad
+B) Baja → gestión general de pensiones contributivas del régimen general
+C) INSS → pensión por retiro con edad y cotización exigidas
+D) Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+Clave para después del intento · D · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena · Jubilación contributiva → pensión por retiro con edad y cotización exigidas · Baja → comunicación del cese de actividad · INSS → gestión general de pensiones contributivas del régimen general
+
+C1-T31-049 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+patología del cuadro oficial por actividad y agentes previstos
+A) Accidente in itinere
+B) Desempleo contributivo
+C) Cotización
+D) Enfermedad profesional
+Clave para después del intento · D · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+
+C1-T31-050 · Seguridad Social · ¿Qué corresponde a «Enfermedad profesional»?
+A) protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+B) obligación de aportar recursos al sistema por bases y tipos aplicables
+C) patología del cuadro oficial por actividad y agentes previstos
+D) gestión estatal de prestaciones por desempleo
+Clave para después del intento · C · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+
+C1-T31-051 · Seguridad Social · Identifica en este orden los dos elementos.
+1. patología del cuadro oficial por actividad y agentes previstos
+2. protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+A) Desempleo contributivo · Enfermedad profesional
+B) Enfermedad profesional · Desempleo contributivo
+C) Enfermedad profesional · SEPE
+D) Cotización · Desempleo contributivo
+Clave para después del intento · B · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+
+C1-T31-052 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• patología del cuadro oficial por actividad y agentes previstos
+• obligación de aportar recursos al sistema por bases y tipos aplicables
+A) Enfermedad profesional · Cotización
+B) Accidente in itinere · Cotización
+C) Enfermedad profesional · Desempleo contributivo
+D) Desempleo contributivo · Accidente in itinere
+Clave para después del intento · A · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+
+C1-T31-053 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente in itinere · Cotización · Desempleo contributivo · Enfermedad profesional
+A) Enfermedad profesional → gestión estatal de prestaciones por desempleo
+B) Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+C) Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+D) Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+Clave para después del intento · A · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos · SEPE → gestión estatal de prestaciones por desempleo
+
+C1-T31-054 · Seguridad Social · Selecciona la única correspondencia correcta.
+Cotización · Desempleo contributivo · Enfermedad profesional · SEPE
+A) Desempleo contributivo → obligación de aportar recursos al sistema por bases y tipos aplicables
+B) Cotización → gestión estatal de prestaciones por desempleo
+C) SEPE → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+D) Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+Clave para después del intento · D · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables · SEPE → gestión estatal de prestaciones por desempleo
+
+C1-T31-055 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+siniestro laboral al ir al trabajo o volver en condiciones protegidas
+A) Incapacidad temporal
+B) Orfandad
+C) Accidente in itinere
+D) TGSS
+Clave para después del intento · C · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+
+C1-T31-056 · Seguridad Social · ¿Qué corresponde a «Accidente in itinere»?
+A) protección por fallecimiento de progenitor en los supuestos legales
+B) siniestro laboral al ir al trabajo o volver en condiciones protegidas
+C) gestión de afiliación y recaudación de cuotas
+D) lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+Clave para después del intento · B · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+
+C1-T31-057 · Seguridad Social · Identifica en este orden los dos elementos.
+1. siniestro laboral al ir al trabajo o volver en condiciones protegidas
+2. protección por fallecimiento de progenitor en los supuestos legales
+A) Orfandad · Accidente in itinere
+B) Accidente in itinere · Orfandad
+C) Accidente in itinere · Accidente de trabajo
+D) TGSS · Orfandad
+Clave para después del intento · B · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas · Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+
+C1-T31-058 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• siniestro laboral al ir al trabajo o volver en condiciones protegidas
+• gestión de afiliación y recaudación de cuotas
+A) Accidente in itinere · TGSS
+B) Incapacidad temporal · TGSS
+C) Accidente in itinere · Orfandad
+D) Orfandad · Incapacidad temporal
+Clave para después del intento · A · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas · TGSS → gestión de afiliación y recaudación de cuotas
+
+C1-T31-059 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente in itinere · Incapacidad temporal · Orfandad · TGSS
+A) Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+B) Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+C) TGSS → gestión de afiliación y recaudación de cuotas
+D) Accidente in itinere → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+Clave para después del intento · D · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+
+C1-T31-060 · Seguridad Social · Selecciona la única correspondencia correcta.
+Accidente de trabajo · Accidente in itinere · Orfandad · TGSS
+A) Orfandad → gestión de afiliación y recaudación de cuotas
+B) TGSS → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+C) Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+D) Accidente de trabajo → protección por fallecimiento de progenitor en los supuestos legales
+Clave para después del intento · C · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas · Orfandad → protección por fallecimiento de progenitor en los supuestos legales · TGSS → gestión de afiliación y recaudación de cuotas · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+
+C1-T31-061 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+impedimento laboral transitorio con asistencia sanitaria
+A) Incapacidad permanente total
+B) Afiliación
+C) Incapacidad temporal
+D) INSS
+Clave para después del intento · C · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+
+C1-T31-062 · Seguridad Social · ¿Qué corresponde a «Incapacidad temporal»?
+A) incorporación única al sistema para toda la vida
+B) impedimento laboral transitorio con asistencia sanitaria
+C) gestión general de pensiones contributivas del régimen general
+D) patología del cuadro oficial por actividad y agentes previstos
+Clave para después del intento · B · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+
+C1-T31-063 · Seguridad Social · Identifica en este orden los dos elementos.
+1. impedimento laboral transitorio con asistencia sanitaria
+2. incorporación única al sistema para toda la vida
+A) Incapacidad temporal · Afiliación
+B) Afiliación · Incapacidad temporal
+C) Incapacidad temporal · Enfermedad profesional
+D) INSS · Afiliación
+Clave para después del intento · A · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria · Afiliación → incorporación única al sistema para toda la vida
+
+C1-T31-064 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• impedimento laboral transitorio con asistencia sanitaria
+• gestión general de pensiones contributivas del régimen general
+A) Incapacidad permanente total · INSS
+B) Incapacidad temporal · Afiliación
+C) Afiliación · Incapacidad permanente total
+D) Incapacidad temporal · INSS
+Clave para después del intento · D · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria · INSS → gestión general de pensiones contributivas del régimen general
+
+C1-T31-065 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Afiliación · INSS · Incapacidad permanente total · Incapacidad temporal
+A) Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+B) Afiliación → incorporación única al sistema para toda la vida
+C) INSS → gestión general de pensiones contributivas del régimen general
+D) Incapacidad temporal → patología del cuadro oficial por actividad y agentes previstos
+Clave para después del intento · D · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+
+C1-T31-066 · Seguridad Social · Selecciona la única correspondencia correcta.
+Afiliación · Enfermedad profesional · INSS · Incapacidad temporal
+A) Afiliación → gestión general de pensiones contributivas del régimen general
+B) INSS → patología del cuadro oficial por actividad y agentes previstos
+C) Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+D) Enfermedad profesional → incorporación única al sistema para toda la vida
+Clave para después del intento · C · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria · Afiliación → incorporación única al sistema para toda la vida · INSS → gestión general de pensiones contributivas del régimen general · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+
+C1-T31-067 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+inhabilita para la profesión habitual pero permite otra distinta
+A) Incapacidad permanente absoluta
+B) Incapacidad permanente total
+C) Alta
+D) SEPE
+Clave para después del intento · B · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+
+C1-T31-068 · Seguridad Social · ¿Qué corresponde a «Incapacidad permanente total»?
+A) inhabilita para la profesión habitual pero permite otra distinta
+B) comunicación del inicio de actividad en un régimen concreto
+C) gestión estatal de prestaciones por desempleo
+D) siniestro laboral al ir al trabajo o volver en condiciones protegidas
+Clave para después del intento · A · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+
+C1-T31-069 · Seguridad Social · Identifica en este orden los dos elementos.
+1. inhabilita para la profesión habitual pero permite otra distinta
+2. comunicación del inicio de actividad en un régimen concreto
+A) Incapacidad permanente total · Alta
+B) Alta · Incapacidad permanente total
+C) Incapacidad permanente total · Accidente in itinere
+D) SEPE · Alta
+Clave para después del intento · A · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta · Alta → comunicación del inicio de actividad en un régimen concreto
+
+C1-T31-070 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• inhabilita para la profesión habitual pero permite otra distinta
+• gestión estatal de prestaciones por desempleo
+A) Incapacidad permanente absoluta · SEPE
+B) Incapacidad permanente total · Alta
+C) Alta · Incapacidad permanente absoluta
+D) Incapacidad permanente total · SEPE
+Clave para después del intento · D · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta · SEPE → gestión estatal de prestaciones por desempleo
+
+C1-T31-071 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alta · Incapacidad permanente absoluta · Incapacidad permanente total · SEPE
+A) Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+B) Alta → comunicación del inicio de actividad en un régimen concreto
+C) Incapacidad permanente total → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+D) SEPE → gestión estatal de prestaciones por desempleo
+Clave para después del intento · C · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+
+C1-T31-072 · Seguridad Social · Selecciona la única correspondencia correcta.
+Accidente in itinere · Alta · Incapacidad permanente total · SEPE
+A) Alta → gestión estatal de prestaciones por desempleo
+B) Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+C) SEPE → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+D) Accidente in itinere → comunicación del inicio de actividad en un régimen concreto
+Clave para después del intento · B · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta · Alta → comunicación del inicio de actividad en un régimen concreto · SEPE → gestión estatal de prestaciones por desempleo · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+
+C1-T31-073 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+inhabilita para toda profesión u oficio
+A) Jubilación contributiva
+B) Incapacidad permanente absoluta
+C) Baja
+D) Accidente de trabajo
+Clave para después del intento · B · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+
+C1-T31-074 · Seguridad Social · ¿Qué corresponde a «Incapacidad permanente absoluta»?
+A) inhabilita para toda profesión u oficio
+B) comunicación del cese de actividad
+C) lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+D) impedimento laboral transitorio con asistencia sanitaria
+Clave para después del intento · A · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+
+C1-T31-075 · Seguridad Social · Identifica en este orden los dos elementos.
+1. inhabilita para toda profesión u oficio
+2. comunicación del cese de actividad
+A) Baja · Incapacidad permanente absoluta
+B) Incapacidad permanente absoluta · Incapacidad temporal
+C) Accidente de trabajo · Baja
+D) Incapacidad permanente absoluta · Baja
+Clave para después del intento · D · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio · Baja → comunicación del cese de actividad
+
+C1-T31-076 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• inhabilita para toda profesión u oficio
+• lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+A) Jubilación contributiva · Accidente de trabajo
+B) Incapacidad permanente absoluta · Baja
+C) Incapacidad permanente absoluta · Accidente de trabajo
+D) Baja · Jubilación contributiva
+Clave para después del intento · C · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+
+C1-T31-077 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente de trabajo · Baja · Incapacidad permanente absoluta · Jubilación contributiva
+A) Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+B) Baja → comunicación del cese de actividad
+C) Incapacidad permanente absoluta → impedimento laboral transitorio con asistencia sanitaria
+D) Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+Clave para después del intento · C · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+
+C1-T31-078 · Seguridad Social · Selecciona la única correspondencia correcta.
+Accidente de trabajo · Baja · Incapacidad permanente absoluta · Incapacidad temporal
+A) Baja → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+B) Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+C) Accidente de trabajo → impedimento laboral transitorio con asistencia sanitaria
+D) Incapacidad temporal → comunicación del cese de actividad
+Clave para después del intento · B · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio · Baja → comunicación del cese de actividad · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+
+C1-T31-079 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+pensión por retiro con edad y cotización exigidas
+A) Jubilación contributiva
+B) Desempleo contributivo
+C) Cotización
+D) Enfermedad profesional
+Clave para después del intento · A · Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+
+C1-T31-080 · Seguridad Social · ¿Qué corresponde a «Jubilación contributiva»?
+A) obligación de aportar recursos al sistema por bases y tipos aplicables
+B) patología del cuadro oficial por actividad y agentes previstos
+C) inhabilita para la profesión habitual pero permite otra distinta
+D) pensión por retiro con edad y cotización exigidas
+Clave para después del intento · D · Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+
+C1-T31-081 · Seguridad Social · Identifica en este orden los dos elementos.
+1. pensión por retiro con edad y cotización exigidas
+2. obligación de aportar recursos al sistema por bases y tipos aplicables
+A) Cotización · Jubilación contributiva
+B) Jubilación contributiva · Incapacidad permanente total
+C) Enfermedad profesional · Cotización
+D) Jubilación contributiva · Cotización
+Clave para después del intento · D · Jubilación contributiva → pensión por retiro con edad y cotización exigidas · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+
+C1-T31-082 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• pensión por retiro con edad y cotización exigidas
+• patología del cuadro oficial por actividad y agentes previstos
+A) Desempleo contributivo · Enfermedad profesional
+B) Jubilación contributiva · Cotización
+C) Jubilación contributiva · Enfermedad profesional
+D) Cotización · Desempleo contributivo
+Clave para después del intento · C · Jubilación contributiva → pensión por retiro con edad y cotización exigidas · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+
+C1-T31-083 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cotización · Desempleo contributivo · Enfermedad profesional · Jubilación contributiva
+A) Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+B) Jubilación contributiva → inhabilita para la profesión habitual pero permite otra distinta
+C) Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+D) Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos
+Clave para después del intento · B · Jubilación contributiva → pensión por retiro con edad y cotización exigidas · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+
+C1-T31-084 · Seguridad Social · Selecciona la única correspondencia correcta.
+Cotización · Enfermedad profesional · Incapacidad permanente total · Jubilación contributiva
+A) Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+B) Cotización → patología del cuadro oficial por actividad y agentes previstos
+C) Enfermedad profesional → inhabilita para la profesión habitual pero permite otra distinta
+D) Incapacidad permanente total → obligación de aportar recursos al sistema por bases y tipos aplicables
+Clave para después del intento · A · Jubilación contributiva → pensión por retiro con edad y cotización exigidas · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables · Enfermedad profesional → patología del cuadro oficial por actividad y agentes previstos · Incapacidad permanente total → inhabilita para la profesión habitual pero permite otra distinta
+
+C1-T31-085 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+A) Desempleo contributivo
+B) Orfandad
+C) TGSS
+D) Accidente in itinere
+Clave para después del intento · A · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+
+C1-T31-086 · Seguridad Social · ¿Qué corresponde a «Desempleo contributivo»?
+A) gestión de afiliación y recaudación de cuotas
+B) siniestro laboral al ir al trabajo o volver en condiciones protegidas
+C) inhabilita para toda profesión u oficio
+D) protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+Clave para después del intento · D · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+
+C1-T31-087 · Seguridad Social · Identifica en este orden los dos elementos.
+1. protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+2. gestión de afiliación y recaudación de cuotas
+A) TGSS · Desempleo contributivo
+B) Desempleo contributivo · Incapacidad permanente absoluta
+C) Desempleo contributivo · TGSS
+D) Accidente in itinere · TGSS
+Clave para después del intento · C · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos · TGSS → gestión de afiliación y recaudación de cuotas
+
+C1-T31-088 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+• siniestro laboral al ir al trabajo o volver en condiciones protegidas
+A) Orfandad · Accidente in itinere
+B) Desempleo contributivo · Accidente in itinere
+C) Desempleo contributivo · TGSS
+D) TGSS · Orfandad
+Clave para después del intento · B · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+
+C1-T31-089 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Accidente in itinere · Desempleo contributivo · Orfandad · TGSS
+A) Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+B) Desempleo contributivo → inhabilita para toda profesión u oficio
+C) TGSS → gestión de afiliación y recaudación de cuotas
+D) Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+Clave para después del intento · B · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+
+C1-T31-090 · Seguridad Social · Selecciona la única correspondencia correcta.
+Accidente in itinere · Desempleo contributivo · Incapacidad permanente absoluta · TGSS
+A) Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+B) TGSS → siniestro laboral al ir al trabajo o volver en condiciones protegidas
+C) Accidente in itinere → inhabilita para toda profesión u oficio
+D) Incapacidad permanente absoluta → gestión de afiliación y recaudación de cuotas
+Clave para después del intento · A · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos · TGSS → gestión de afiliación y recaudación de cuotas · Accidente in itinere → siniestro laboral al ir al trabajo o volver en condiciones protegidas · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio
+
+C1-T31-091 · Seguridad Social · ¿Qué opción corresponde a esta descripción?
+protección por fallecimiento de progenitor en los supuestos legales
+A) Afiliación
+B) INSS
+C) Incapacidad temporal
+D) Orfandad
+Clave para después del intento · D · Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+
+C1-T31-092 · Seguridad Social · ¿Qué corresponde a «Orfandad»?
+A) gestión general de pensiones contributivas del régimen general
+B) impedimento laboral transitorio con asistencia sanitaria
+C) protección por fallecimiento de progenitor en los supuestos legales
+D) pensión por retiro con edad y cotización exigidas
+Clave para después del intento · C · Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+
+C1-T31-093 · Seguridad Social · Identifica en este orden los dos elementos.
+1. protección por fallecimiento de progenitor en los supuestos legales
+2. gestión general de pensiones contributivas del régimen general
+A) INSS · Orfandad
+B) Orfandad · Jubilación contributiva
+C) Orfandad · INSS
+D) Incapacidad temporal · INSS
+Clave para después del intento · C · Orfandad → protección por fallecimiento de progenitor en los supuestos legales · INSS → gestión general de pensiones contributivas del régimen general
+
+C1-T31-094 · Seguridad Social · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• protección por fallecimiento de progenitor en los supuestos legales
+• impedimento laboral transitorio con asistencia sanitaria
+A) Afiliación · Incapacidad temporal
+B) Orfandad · Incapacidad temporal
+C) Orfandad · INSS
+D) INSS · Afiliación
+Clave para después del intento · B · Orfandad → protección por fallecimiento de progenitor en los supuestos legales · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+
+C1-T31-095 · Seguridad Social · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Afiliación · INSS · Incapacidad temporal · Orfandad
+A) Orfandad → pensión por retiro con edad y cotización exigidas
+B) Afiliación → incorporación única al sistema para toda la vida
+C) INSS → gestión general de pensiones contributivas del régimen general
+D) Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria
+Clave para después del intento · A · Orfandad → protección por fallecimiento de progenitor en los supuestos legales · Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+
+C1-T31-096 · Seguridad Social · Selecciona la única correspondencia correcta.
+INSS · Incapacidad temporal · Jubilación contributiva · Orfandad
+A) INSS → impedimento laboral transitorio con asistencia sanitaria
+B) Incapacidad temporal → pensión por retiro con edad y cotización exigidas
+C) Jubilación contributiva → gestión general de pensiones contributivas del régimen general
+D) Orfandad → protección por fallecimiento de progenitor en los supuestos legales
+Clave para después del intento · D · Orfandad → protección por fallecimiento de progenitor en los supuestos legales · INSS → gestión general de pensiones contributivas del régimen general · Incapacidad temporal → impedimento laboral transitorio con asistencia sanitaria · Jubilación contributiva → pensión por retiro con edad y cotización exigidas
+
+C1-T31-097 · Seguridad Social · Ordena los conceptos según estas tres pistas.
+1. gestión de afiliación y recaudación de cuotas
+2. inhabilita para toda profesión u oficio
+3. incorporación única al sistema para toda la vida
+A) Afiliación · Incapacidad permanente absoluta · TGSS
+B) TGSS · Afiliación · Incapacidad permanente absoluta
+C) TGSS · Enfermedad profesional · Afiliación
+D) TGSS · Incapacidad permanente absoluta · Afiliación
+Clave para después del intento · D · TGSS → gestión de afiliación y recaudación de cuotas · Incapacidad permanente absoluta → inhabilita para toda profesión u oficio · Afiliación → incorporación única al sistema para toda la vida
+
+C1-T31-098 · Seguridad Social · Ordena los conceptos según estas tres pistas.
+1. gestión general de pensiones contributivas del régimen general
+2. pensión por retiro con edad y cotización exigidas
+3. comunicación del inicio de actividad en un régimen concreto
+A) Alta · Jubilación contributiva · INSS
+B) INSS · Alta · Jubilación contributiva
+C) INSS · Jubilación contributiva · Alta
+D) INSS · Accidente in itinere · Alta
+Clave para después del intento · C · INSS → gestión general de pensiones contributivas del régimen general · Jubilación contributiva → pensión por retiro con edad y cotización exigidas · Alta → comunicación del inicio de actividad en un régimen concreto
+
+C1-T31-099 · Seguridad Social · Ordena los conceptos según estas tres pistas.
+1. gestión estatal de prestaciones por desempleo
+2. protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos
+3. comunicación del cese de actividad
+A) Baja · Desempleo contributivo · SEPE
+B) SEPE · Desempleo contributivo · Baja
+C) SEPE · Baja · Desempleo contributivo
+D) SEPE · Incapacidad temporal · Baja
+Clave para después del intento · B · SEPE → gestión estatal de prestaciones por desempleo · Desempleo contributivo → protección por pérdida involuntaria de trabajo con cotización suficiente y demás requisitos · Baja → comunicación del cese de actividad
+
+C1-T31-100 · Seguridad Social · Ordena los conceptos según estas tres pistas.
+1. lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena
+2. protección por fallecimiento de progenitor en los supuestos legales
+3. obligación de aportar recursos al sistema por bases y tipos aplicables
+A) Accidente de trabajo · Orfandad · Cotización
+B) Cotización · Orfandad · Accidente de trabajo
+C) Accidente de trabajo · Cotización · Orfandad
+D) Accidente de trabajo · Incapacidad permanente total · Cotización
+Clave para después del intento · A · Accidente de trabajo → lesión corporal con ocasión o consecuencia del trabajo por cuenta ajena · Orfandad → protección por fallecimiento de progenitor en los supuestos legales · Cotización → obligación de aportar recursos al sistema por bases y tipos aplicables
+
+Fuentes del tema
+
+LGSS · art. 15 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a15
+
+LGSS · art. 16 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a16
+
+LGSS · art. 18 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a18
+
+LGSS · art. 66 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a66
+
+LGSS · art. 74 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a74
+
+LGSS · art. 156 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a156
+
+LGSS · art. 157 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a157
+
+LGSS · art. 169 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a169
+
+LGSS · art. 193 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a193
+
+LGSS · art. 194 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a194
+
+LGSS · art. 205 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a205
+
+LGSS · art. 224 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a224
+
+LGSS · art. 266 https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724#a266

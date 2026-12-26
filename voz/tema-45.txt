@@ -1,0 +1,872 @@
+Tema 45 · Internet
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Internet · navegación y servicios web
+
+URL:dirección de un recurso en la web
+
+DNS:traducción de nombres de dominio en direcciones de red
+
+HTTPS:protocolo web protegido mediante TLS
+
+HTML:lenguaje de marcado que estructura una página
+
+CSS:hojas de estilo que definen la presentación visual
+
+JavaScript:lenguaje de programación habitual para interactividad en el navegador
+
+Cookie:pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+
+Caché web:almacenamiento temporal de recursos para agilizar cargas
+
+Historial de navegación:listado local de páginas visitadas en sesiones ordinarias
+
+Favorito:enlace guardado deliberadamente para volver a una página
+
+Navegación InPrivate:modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+
+Motor de búsqueda:servicio que indexa páginas para responder consultas
+
+Alucinación de un asistente:respuesta aparentemente convincente que inventa hechos o fuentes
+
+Sesgo algorítmico:distorsión sistemática que puede perjudicar a ciertos grupos
+
+Supervisión humana:revisión crítica del resultado antes de usarlo en una decisión
+
+Anonimización:tratamiento que impide identificar a las personas con medios razonablemente disponibles
+
+Práctica oral
+
+C1-T45-001 · ¿Qué opción corresponde a esta descripción?
+dirección de un recurso en la web
+A) HTML
+B) URL
+C) Cookie
+D) Motor de búsqueda
+Clave para después del intento · B · URL → dirección de un recurso en la web
+
+C1-T45-002 · Internet · ¿Qué corresponde a «URL»?
+A) dirección de un recurso en la web
+B) pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+C) servicio que indexa páginas para responder consultas
+D) revisión crítica del resultado antes de usarlo en una decisión
+Clave para después del intento · A · URL → dirección de un recurso en la web
+
+C1-T45-003 · Identifica en este orden los dos elementos.
+1. dirección de un recurso en la web
+2. pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+A) Cookie · URL
+B) URL · Supervisión humana
+C) Motor de búsqueda · Cookie
+D) URL · Cookie
+Clave para después del intento · D · URL → dirección de un recurso en la web · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+
+C1-T45-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• dirección de un recurso en la web
+• servicio que indexa páginas para responder consultas
+A) HTML · Motor de búsqueda
+B) URL · Cookie
+C) URL · Motor de búsqueda
+D) Cookie · HTML
+Clave para después del intento · C · URL → dirección de un recurso en la web · Motor de búsqueda → servicio que indexa páginas para responder consultas
+
+C1-T45-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cookie · HTML · Motor de búsqueda · URL
+A) HTML → lenguaje de marcado que estructura una página
+B) Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+C) URL → revisión crítica del resultado antes de usarlo en una decisión
+D) Motor de búsqueda → servicio que indexa páginas para responder consultas
+Clave para después del intento · C · URL → dirección de un recurso en la web · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+
+C1-T45-006 · Selecciona la única correspondencia correcta.
+Cookie · Motor de búsqueda · Supervisión humana · URL
+A) Cookie → servicio que indexa páginas para responder consultas
+B) URL → dirección de un recurso en la web
+C) Motor de búsqueda → revisión crítica del resultado antes de usarlo en una decisión
+D) Supervisión humana → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+Clave para después del intento · B · URL → dirección de un recurso en la web · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito · Motor de búsqueda → servicio que indexa páginas para responder consultas · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+
+C1-T45-007 · ¿Qué opción corresponde a esta descripción?
+traducción de nombres de dominio en direcciones de red
+A) DNS
+B) CSS
+C) Caché web
+D) Alucinación de un asistente
+Clave para después del intento · A · DNS → traducción de nombres de dominio en direcciones de red
+
+C1-T45-008 · Internet · ¿Qué corresponde a «DNS»?
+A) almacenamiento temporal de recursos para agilizar cargas
+B) respuesta aparentemente convincente que inventa hechos o fuentes
+C) tratamiento que impide identificar a las personas con medios razonablemente disponibles
+D) traducción de nombres de dominio en direcciones de red
+Clave para después del intento · D · DNS → traducción de nombres de dominio en direcciones de red
+
+C1-T45-009 · Identifica en este orden los dos elementos.
+1. traducción de nombres de dominio en direcciones de red
+2. almacenamiento temporal de recursos para agilizar cargas
+A) Caché web · DNS
+B) DNS · Anonimización
+C) Alucinación de un asistente · Caché web
+D) DNS · Caché web
+Clave para después del intento · D · DNS → traducción de nombres de dominio en direcciones de red · Caché web → almacenamiento temporal de recursos para agilizar cargas
+
+C1-T45-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• traducción de nombres de dominio en direcciones de red
+• respuesta aparentemente convincente que inventa hechos o fuentes
+A) CSS · Alucinación de un asistente
+B) DNS · Caché web
+C) DNS · Alucinación de un asistente
+D) Caché web · CSS
+Clave para después del intento · C · DNS → traducción de nombres de dominio en direcciones de red · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+
+C1-T45-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alucinación de un asistente · CSS · Caché web · DNS
+A) CSS → hojas de estilo que definen la presentación visual
+B) DNS → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+C) Caché web → almacenamiento temporal de recursos para agilizar cargas
+D) Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+Clave para después del intento · B · DNS → traducción de nombres de dominio en direcciones de red · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+
+C1-T45-012 · Selecciona la única correspondencia correcta.
+Alucinación de un asistente · Anonimización · Caché web · DNS
+A) DNS → traducción de nombres de dominio en direcciones de red
+B) Caché web → respuesta aparentemente convincente que inventa hechos o fuentes
+C) Alucinación de un asistente → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+D) Anonimización → almacenamiento temporal de recursos para agilizar cargas
+Clave para después del intento · A · DNS → traducción de nombres de dominio en direcciones de red · Caché web → almacenamiento temporal de recursos para agilizar cargas · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+
+C1-T45-013 · ¿Qué opción corresponde a esta descripción?
+protocolo web protegido mediante TLS
+A) HTTPS
+B) JavaScript
+C) Historial de navegación
+D) Sesgo algorítmico
+Clave para después del intento · A · HTTPS → protocolo web protegido mediante TLS
+
+C1-T45-014 · Internet · ¿Qué corresponde a «HTTPS»?
+A) listado local de páginas visitadas en sesiones ordinarias
+B) distorsión sistemática que puede perjudicar a ciertos grupos
+C) dirección de un recurso en la web
+D) protocolo web protegido mediante TLS
+Clave para después del intento · D · HTTPS → protocolo web protegido mediante TLS
+
+C1-T45-015 · Identifica en este orden los dos elementos.
+1. protocolo web protegido mediante TLS
+2. listado local de páginas visitadas en sesiones ordinarias
+A) Historial de navegación · HTTPS
+B) HTTPS · URL
+C) HTTPS · Historial de navegación
+D) Sesgo algorítmico · Historial de navegación
+Clave para después del intento · C · HTTPS → protocolo web protegido mediante TLS · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+
+C1-T45-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• protocolo web protegido mediante TLS
+• distorsión sistemática que puede perjudicar a ciertos grupos
+A) JavaScript · Sesgo algorítmico
+B) HTTPS · Sesgo algorítmico
+C) HTTPS · Historial de navegación
+D) Historial de navegación · JavaScript
+Clave para después del intento · B · HTTPS → protocolo web protegido mediante TLS · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+
+C1-T45-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+HTTPS · Historial de navegación · JavaScript · Sesgo algorítmico
+A) JavaScript → lenguaje de programación habitual para interactividad en el navegador
+B) HTTPS → dirección de un recurso en la web
+C) Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+D) Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+Clave para después del intento · B · HTTPS → protocolo web protegido mediante TLS · URL → dirección de un recurso en la web
+
+C1-T45-018 · Selecciona la única correspondencia correcta.
+HTTPS · Historial de navegación · Sesgo algorítmico · URL
+A) HTTPS → protocolo web protegido mediante TLS
+B) Historial de navegación → distorsión sistemática que puede perjudicar a ciertos grupos
+C) Sesgo algorítmico → dirección de un recurso en la web
+D) URL → listado local de páginas visitadas en sesiones ordinarias
+Clave para después del intento · A · HTTPS → protocolo web protegido mediante TLS · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos · URL → dirección de un recurso en la web
+
+C1-T45-019 · ¿Qué opción corresponde a esta descripción?
+lenguaje de marcado que estructura una página
+A) Cookie
+B) Favorito
+C) Supervisión humana
+D) HTML
+Clave para después del intento · D · HTML → lenguaje de marcado que estructura una página
+
+C1-T45-020 · Internet · ¿Qué corresponde a «HTML»?
+A) enlace guardado deliberadamente para volver a una página
+B) revisión crítica del resultado antes de usarlo en una decisión
+C) lenguaje de marcado que estructura una página
+D) traducción de nombres de dominio en direcciones de red
+Clave para después del intento · C · HTML → lenguaje de marcado que estructura una página
+
+C1-T45-021 · Identifica en este orden los dos elementos.
+1. lenguaje de marcado que estructura una página
+2. enlace guardado deliberadamente para volver a una página
+A) Favorito · HTML
+B) HTML · DNS
+C) HTML · Favorito
+D) Supervisión humana · Favorito
+Clave para después del intento · C · HTML → lenguaje de marcado que estructura una página · Favorito → enlace guardado deliberadamente para volver a una página
+
+C1-T45-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• lenguaje de marcado que estructura una página
+• revisión crítica del resultado antes de usarlo en una decisión
+A) Cookie · Supervisión humana
+B) HTML · Supervisión humana
+C) HTML · Favorito
+D) Favorito · Cookie
+Clave para después del intento · B · HTML → lenguaje de marcado que estructura una página · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+
+C1-T45-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cookie · Favorito · HTML · Supervisión humana
+A) HTML → traducción de nombres de dominio en direcciones de red
+B) Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+C) Favorito → enlace guardado deliberadamente para volver a una página
+D) Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+Clave para después del intento · A · HTML → lenguaje de marcado que estructura una página · DNS → traducción de nombres de dominio en direcciones de red
+
+C1-T45-024 · Selecciona la única correspondencia correcta.
+DNS · Favorito · HTML · Supervisión humana
+A) Favorito → revisión crítica del resultado antes de usarlo en una decisión
+B) Supervisión humana → traducción de nombres de dominio en direcciones de red
+C) DNS → enlace guardado deliberadamente para volver a una página
+D) HTML → lenguaje de marcado que estructura una página
+Clave para después del intento · D · HTML → lenguaje de marcado que estructura una página · Favorito → enlace guardado deliberadamente para volver a una página · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión · DNS → traducción de nombres de dominio en direcciones de red
+
+C1-T45-025 · ¿Qué opción corresponde a esta descripción?
+hojas de estilo que definen la presentación visual
+A) Caché web
+B) Navegación InPrivate
+C) Anonimización
+D) CSS
+Clave para después del intento · D · CSS → hojas de estilo que definen la presentación visual
+
+C1-T45-026 · Internet · ¿Qué corresponde a «CSS»?
+A) modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+B) tratamiento que impide identificar a las personas con medios razonablemente disponibles
+C) hojas de estilo que definen la presentación visual
+D) protocolo web protegido mediante TLS
+Clave para después del intento · C · CSS → hojas de estilo que definen la presentación visual
+
+C1-T45-027 · Identifica en este orden los dos elementos.
+1. hojas de estilo que definen la presentación visual
+2. modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+A) Navegación InPrivate · CSS
+B) CSS · Navegación InPrivate
+C) CSS · HTTPS
+D) Anonimización · Navegación InPrivate
+Clave para después del intento · B · CSS → hojas de estilo que definen la presentación visual · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+
+C1-T45-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• hojas de estilo que definen la presentación visual
+• tratamiento que impide identificar a las personas con medios razonablemente disponibles
+A) CSS · Anonimización
+B) Caché web · Anonimización
+C) CSS · Navegación InPrivate
+D) Navegación InPrivate · Caché web
+Clave para después del intento · A · CSS → hojas de estilo que definen la presentación visual · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+
+C1-T45-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anonimización · CSS · Caché web · Navegación InPrivate
+A) CSS → protocolo web protegido mediante TLS
+B) Caché web → almacenamiento temporal de recursos para agilizar cargas
+C) Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+D) Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+Clave para después del intento · A · CSS → hojas de estilo que definen la presentación visual · HTTPS → protocolo web protegido mediante TLS
+
+C1-T45-030 · Selecciona la única correspondencia correcta.
+Anonimización · CSS · HTTPS · Navegación InPrivate
+A) Navegación InPrivate → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+B) Anonimización → protocolo web protegido mediante TLS
+C) HTTPS → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+D) CSS → hojas de estilo que definen la presentación visual
+Clave para después del intento · D · CSS → hojas de estilo que definen la presentación visual · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles · HTTPS → protocolo web protegido mediante TLS
+
+C1-T45-031 · ¿Qué opción corresponde a esta descripción?
+lenguaje de programación habitual para interactividad en el navegador
+A) Historial de navegación
+B) Motor de búsqueda
+C) JavaScript
+D) URL
+Clave para después del intento · C · JavaScript → lenguaje de programación habitual para interactividad en el navegador
+
+C1-T45-032 · Internet · ¿Qué corresponde a «JavaScript»?
+A) servicio que indexa páginas para responder consultas
+B) lenguaje de programación habitual para interactividad en el navegador
+C) dirección de un recurso en la web
+D) lenguaje de marcado que estructura una página
+Clave para después del intento · B · JavaScript → lenguaje de programación habitual para interactividad en el navegador
+
+C1-T45-033 · Identifica en este orden los dos elementos.
+1. lenguaje de programación habitual para interactividad en el navegador
+2. servicio que indexa páginas para responder consultas
+A) Motor de búsqueda · JavaScript
+B) JavaScript · Motor de búsqueda
+C) JavaScript · HTML
+D) URL · Motor de búsqueda
+Clave para después del intento · B · JavaScript → lenguaje de programación habitual para interactividad en el navegador · Motor de búsqueda → servicio que indexa páginas para responder consultas
+
+C1-T45-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• lenguaje de programación habitual para interactividad en el navegador
+• dirección de un recurso en la web
+A) JavaScript · URL
+B) Historial de navegación · URL
+C) JavaScript · Motor de búsqueda
+D) Motor de búsqueda · Historial de navegación
+Clave para después del intento · A · JavaScript → lenguaje de programación habitual para interactividad en el navegador · URL → dirección de un recurso en la web
+
+C1-T45-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Historial de navegación · JavaScript · Motor de búsqueda · URL
+A) Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+B) Motor de búsqueda → servicio que indexa páginas para responder consultas
+C) URL → dirección de un recurso en la web
+D) JavaScript → lenguaje de marcado que estructura una página
+Clave para después del intento · D · JavaScript → lenguaje de programación habitual para interactividad en el navegador · HTML → lenguaje de marcado que estructura una página
+
+C1-T45-036 · Selecciona la única correspondencia correcta.
+HTML · JavaScript · Motor de búsqueda · URL
+A) Motor de búsqueda → dirección de un recurso en la web
+B) URL → lenguaje de marcado que estructura una página
+C) JavaScript → lenguaje de programación habitual para interactividad en el navegador
+D) HTML → servicio que indexa páginas para responder consultas
+Clave para después del intento · C · JavaScript → lenguaje de programación habitual para interactividad en el navegador · Motor de búsqueda → servicio que indexa páginas para responder consultas · URL → dirección de un recurso en la web · HTML → lenguaje de marcado que estructura una página
+
+C1-T45-037 · ¿Qué opción corresponde a esta descripción?
+pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+A) Favorito
+B) Alucinación de un asistente
+C) Cookie
+D) DNS
+Clave para después del intento · C · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+
+C1-T45-038 · Internet · ¿Qué corresponde a «Cookie»?
+A) respuesta aparentemente convincente que inventa hechos o fuentes
+B) pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+C) traducción de nombres de dominio en direcciones de red
+D) hojas de estilo que definen la presentación visual
+Clave para después del intento · B · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+
+C1-T45-039 · Identifica en este orden los dos elementos.
+1. pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+2. respuesta aparentemente convincente que inventa hechos o fuentes
+A) Cookie · Alucinación de un asistente
+B) Alucinación de un asistente · Cookie
+C) Cookie · CSS
+D) DNS · Alucinación de un asistente
+Clave para después del intento · A · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+
+C1-T45-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+• traducción de nombres de dominio en direcciones de red
+A) Favorito · DNS
+B) Cookie · Alucinación de un asistente
+C) Alucinación de un asistente · Favorito
+D) Cookie · DNS
+Clave para después del intento · D · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito · DNS → traducción de nombres de dominio en direcciones de red
+
+C1-T45-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alucinación de un asistente · Cookie · DNS · Favorito
+A) Favorito → enlace guardado deliberadamente para volver a una página
+B) Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+C) DNS → traducción de nombres de dominio en direcciones de red
+D) Cookie → hojas de estilo que definen la presentación visual
+Clave para después del intento · D · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito · CSS → hojas de estilo que definen la presentación visual
+
+C1-T45-042 · Selecciona la única correspondencia correcta.
+Alucinación de un asistente · CSS · Cookie · DNS
+A) Alucinación de un asistente → traducción de nombres de dominio en direcciones de red
+B) DNS → hojas de estilo que definen la presentación visual
+C) Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+D) CSS → respuesta aparentemente convincente que inventa hechos o fuentes
+Clave para después del intento · C · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes · DNS → traducción de nombres de dominio en direcciones de red · CSS → hojas de estilo que definen la presentación visual
+
+C1-T45-043 · ¿Qué opción corresponde a esta descripción?
+almacenamiento temporal de recursos para agilizar cargas
+A) Navegación InPrivate
+B) Caché web
+C) Sesgo algorítmico
+D) HTTPS
+Clave para después del intento · B · Caché web → almacenamiento temporal de recursos para agilizar cargas
+
+C1-T45-044 · Internet · ¿Qué corresponde a «Caché web»?
+A) almacenamiento temporal de recursos para agilizar cargas
+B) distorsión sistemática que puede perjudicar a ciertos grupos
+C) protocolo web protegido mediante TLS
+D) lenguaje de programación habitual para interactividad en el navegador
+Clave para después del intento · A · Caché web → almacenamiento temporal de recursos para agilizar cargas
+
+C1-T45-045 · Identifica en este orden los dos elementos.
+1. almacenamiento temporal de recursos para agilizar cargas
+2. distorsión sistemática que puede perjudicar a ciertos grupos
+A) Caché web · Sesgo algorítmico
+B) Sesgo algorítmico · Caché web
+C) Caché web · JavaScript
+D) HTTPS · Sesgo algorítmico
+Clave para después del intento · A · Caché web → almacenamiento temporal de recursos para agilizar cargas · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+
+C1-T45-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• almacenamiento temporal de recursos para agilizar cargas
+• protocolo web protegido mediante TLS
+A) Navegación InPrivate · HTTPS
+B) Caché web · Sesgo algorítmico
+C) Sesgo algorítmico · Navegación InPrivate
+D) Caché web · HTTPS
+Clave para después del intento · D · Caché web → almacenamiento temporal de recursos para agilizar cargas · HTTPS → protocolo web protegido mediante TLS
+
+C1-T45-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Caché web · HTTPS · Navegación InPrivate · Sesgo algorítmico
+A) Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+B) Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+C) Caché web → lenguaje de programación habitual para interactividad en el navegador
+D) HTTPS → protocolo web protegido mediante TLS
+Clave para después del intento · C · Caché web → almacenamiento temporal de recursos para agilizar cargas · JavaScript → lenguaje de programación habitual para interactividad en el navegador
+
+C1-T45-048 · Selecciona la única correspondencia correcta.
+Caché web · HTTPS · JavaScript · Sesgo algorítmico
+A) Sesgo algorítmico → protocolo web protegido mediante TLS
+B) Caché web → almacenamiento temporal de recursos para agilizar cargas
+C) HTTPS → lenguaje de programación habitual para interactividad en el navegador
+D) JavaScript → distorsión sistemática que puede perjudicar a ciertos grupos
+Clave para después del intento · B · Caché web → almacenamiento temporal de recursos para agilizar cargas · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos · HTTPS → protocolo web protegido mediante TLS · JavaScript → lenguaje de programación habitual para interactividad en el navegador
+
+C1-T45-049 · ¿Qué opción corresponde a esta descripción?
+listado local de páginas visitadas en sesiones ordinarias
+A) Motor de búsqueda
+B) Historial de navegación
+C) Supervisión humana
+D) HTML
+Clave para después del intento · B · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+
+C1-T45-050 · Internet · ¿Qué corresponde a «Historial de navegación»?
+A) listado local de páginas visitadas en sesiones ordinarias
+B) revisión crítica del resultado antes de usarlo en una decisión
+C) lenguaje de marcado que estructura una página
+D) pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+Clave para después del intento · A · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+
+C1-T45-051 · Identifica en este orden los dos elementos.
+1. listado local de páginas visitadas en sesiones ordinarias
+2. revisión crítica del resultado antes de usarlo en una decisión
+A) Supervisión humana · Historial de navegación
+B) Historial de navegación · Cookie
+C) HTML · Supervisión humana
+D) Historial de navegación · Supervisión humana
+Clave para después del intento · D · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+
+C1-T45-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• listado local de páginas visitadas en sesiones ordinarias
+• lenguaje de marcado que estructura una página
+A) Motor de búsqueda · HTML
+B) Historial de navegación · Supervisión humana
+C) Historial de navegación · HTML
+D) Supervisión humana · Motor de búsqueda
+Clave para después del intento · C · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias · HTML → lenguaje de marcado que estructura una página
+
+C1-T45-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+HTML · Historial de navegación · Motor de búsqueda · Supervisión humana
+A) Motor de búsqueda → servicio que indexa páginas para responder consultas
+B) Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+C) Historial de navegación → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+D) HTML → lenguaje de marcado que estructura una página
+Clave para después del intento · C · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+
+C1-T45-054 · Selecciona la única correspondencia correcta.
+Cookie · HTML · Historial de navegación · Supervisión humana
+A) Supervisión humana → lenguaje de marcado que estructura una página
+B) Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+C) HTML → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+D) Cookie → revisión crítica del resultado antes de usarlo en una decisión
+Clave para después del intento · B · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión · HTML → lenguaje de marcado que estructura una página · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+
+C1-T45-055 · ¿Qué opción corresponde a esta descripción?
+enlace guardado deliberadamente para volver a una página
+A) Favorito
+B) Alucinación de un asistente
+C) Anonimización
+D) CSS
+Clave para después del intento · A · Favorito → enlace guardado deliberadamente para volver a una página
+
+C1-T45-056 · Internet · ¿Qué corresponde a «Favorito»?
+A) tratamiento que impide identificar a las personas con medios razonablemente disponibles
+B) hojas de estilo que definen la presentación visual
+C) almacenamiento temporal de recursos para agilizar cargas
+D) enlace guardado deliberadamente para volver a una página
+Clave para después del intento · D · Favorito → enlace guardado deliberadamente para volver a una página
+
+C1-T45-057 · Identifica en este orden los dos elementos.
+1. enlace guardado deliberadamente para volver a una página
+2. tratamiento que impide identificar a las personas con medios razonablemente disponibles
+A) Anonimización · Favorito
+B) Favorito · Caché web
+C) CSS · Anonimización
+D) Favorito · Anonimización
+Clave para después del intento · D · Favorito → enlace guardado deliberadamente para volver a una página · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+
+C1-T45-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• enlace guardado deliberadamente para volver a una página
+• hojas de estilo que definen la presentación visual
+A) Alucinación de un asistente · CSS
+B) Favorito · Anonimización
+C) Favorito · CSS
+D) Anonimización · Alucinación de un asistente
+Clave para después del intento · C · Favorito → enlace guardado deliberadamente para volver a una página · CSS → hojas de estilo que definen la presentación visual
+
+C1-T45-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alucinación de un asistente · Anonimización · CSS · Favorito
+A) Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+B) Favorito → almacenamiento temporal de recursos para agilizar cargas
+C) Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+D) CSS → hojas de estilo que definen la presentación visual
+Clave para después del intento · B · Favorito → enlace guardado deliberadamente para volver a una página · Caché web → almacenamiento temporal de recursos para agilizar cargas
+
+C1-T45-060 · Selecciona la única correspondencia correcta.
+Anonimización · CSS · Caché web · Favorito
+A) Favorito → enlace guardado deliberadamente para volver a una página
+B) Anonimización → hojas de estilo que definen la presentación visual
+C) CSS → almacenamiento temporal de recursos para agilizar cargas
+D) Caché web → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+Clave para después del intento · A · Favorito → enlace guardado deliberadamente para volver a una página · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles · CSS → hojas de estilo que definen la presentación visual · Caché web → almacenamiento temporal de recursos para agilizar cargas
+
+C1-T45-061 · ¿Qué opción corresponde a esta descripción?
+modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+A) Navegación InPrivate
+B) Sesgo algorítmico
+C) URL
+D) JavaScript
+Clave para después del intento · A · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+
+C1-T45-062 · Internet · ¿Qué corresponde a «Navegación InPrivate»?
+A) dirección de un recurso en la web
+B) lenguaje de programación habitual para interactividad en el navegador
+C) listado local de páginas visitadas en sesiones ordinarias
+D) modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+Clave para después del intento · D · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+
+C1-T45-063 · Identifica en este orden los dos elementos.
+1. modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+2. dirección de un recurso en la web
+A) URL · Navegación InPrivate
+B) Navegación InPrivate · Historial de navegación
+C) Navegación InPrivate · URL
+D) JavaScript · URL
+Clave para después del intento · C · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas · URL → dirección de un recurso en la web
+
+C1-T45-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+• lenguaje de programación habitual para interactividad en el navegador
+A) Sesgo algorítmico · JavaScript
+B) Navegación InPrivate · JavaScript
+C) Navegación InPrivate · URL
+D) URL · Sesgo algorítmico
+Clave para después del intento · B · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas · JavaScript → lenguaje de programación habitual para interactividad en el navegador
+
+C1-T45-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+JavaScript · Navegación InPrivate · Sesgo algorítmico · URL
+A) Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+B) Navegación InPrivate → listado local de páginas visitadas en sesiones ordinarias
+C) URL → dirección de un recurso en la web
+D) JavaScript → lenguaje de programación habitual para interactividad en el navegador
+Clave para después del intento · B · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+
+C1-T45-066 · Selecciona la única correspondencia correcta.
+Historial de navegación · JavaScript · Navegación InPrivate · URL
+A) Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+B) URL → lenguaje de programación habitual para interactividad en el navegador
+C) JavaScript → listado local de páginas visitadas en sesiones ordinarias
+D) Historial de navegación → dirección de un recurso en la web
+Clave para después del intento · A · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas · URL → dirección de un recurso en la web · JavaScript → lenguaje de programación habitual para interactividad en el navegador · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+
+C1-T45-067 · ¿Qué opción corresponde a esta descripción?
+servicio que indexa páginas para responder consultas
+A) Supervisión humana
+B) DNS
+C) Cookie
+D) Motor de búsqueda
+Clave para después del intento · D · Motor de búsqueda → servicio que indexa páginas para responder consultas
+
+C1-T45-068 · Internet · ¿Qué corresponde a «Motor de búsqueda»?
+A) traducción de nombres de dominio en direcciones de red
+B) pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+C) servicio que indexa páginas para responder consultas
+D) enlace guardado deliberadamente para volver a una página
+Clave para después del intento · C · Motor de búsqueda → servicio que indexa páginas para responder consultas
+
+C1-T45-069 · Identifica en este orden los dos elementos.
+1. servicio que indexa páginas para responder consultas
+2. traducción de nombres de dominio en direcciones de red
+A) DNS · Motor de búsqueda
+B) Motor de búsqueda · Favorito
+C) Motor de búsqueda · DNS
+D) Cookie · DNS
+Clave para después del intento · C · Motor de búsqueda → servicio que indexa páginas para responder consultas · DNS → traducción de nombres de dominio en direcciones de red
+
+C1-T45-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• servicio que indexa páginas para responder consultas
+• pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+A) Supervisión humana · Cookie
+B) Motor de búsqueda · Cookie
+C) Motor de búsqueda · DNS
+D) DNS · Supervisión humana
+Clave para después del intento · B · Motor de búsqueda → servicio que indexa páginas para responder consultas · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+
+C1-T45-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Cookie · DNS · Motor de búsqueda · Supervisión humana
+A) Motor de búsqueda → enlace guardado deliberadamente para volver a una página
+B) Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+C) DNS → traducción de nombres de dominio en direcciones de red
+D) Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+Clave para después del intento · A · Motor de búsqueda → servicio que indexa páginas para responder consultas · Favorito → enlace guardado deliberadamente para volver a una página
+
+C1-T45-072 · Selecciona la única correspondencia correcta.
+Cookie · DNS · Favorito · Motor de búsqueda
+A) DNS → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+B) Cookie → enlace guardado deliberadamente para volver a una página
+C) Favorito → traducción de nombres de dominio en direcciones de red
+D) Motor de búsqueda → servicio que indexa páginas para responder consultas
+Clave para después del intento · D · Motor de búsqueda → servicio que indexa páginas para responder consultas · DNS → traducción de nombres de dominio en direcciones de red · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito · Favorito → enlace guardado deliberadamente para volver a una página
+
+C1-T45-073 · ¿Qué opción corresponde a esta descripción?
+respuesta aparentemente convincente que inventa hechos o fuentes
+A) Anonimización
+B) HTTPS
+C) Caché web
+D) Alucinación de un asistente
+Clave para después del intento · D · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+
+C1-T45-074 · Internet · ¿Qué corresponde a «Alucinación de un asistente»?
+A) protocolo web protegido mediante TLS
+B) almacenamiento temporal de recursos para agilizar cargas
+C) respuesta aparentemente convincente que inventa hechos o fuentes
+D) modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+Clave para después del intento · C · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+
+C1-T45-075 · Identifica en este orden los dos elementos.
+1. respuesta aparentemente convincente que inventa hechos o fuentes
+2. protocolo web protegido mediante TLS
+A) HTTPS · Alucinación de un asistente
+B) Alucinación de un asistente · HTTPS
+C) Alucinación de un asistente · Navegación InPrivate
+D) Caché web · HTTPS
+Clave para después del intento · B · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes · HTTPS → protocolo web protegido mediante TLS
+
+C1-T45-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• respuesta aparentemente convincente que inventa hechos o fuentes
+• almacenamiento temporal de recursos para agilizar cargas
+A) Alucinación de un asistente · Caché web
+B) Anonimización · Caché web
+C) Alucinación de un asistente · HTTPS
+D) HTTPS · Anonimización
+Clave para después del intento · A · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes · Caché web → almacenamiento temporal de recursos para agilizar cargas
+
+C1-T45-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Alucinación de un asistente · Anonimización · Caché web · HTTPS
+A) Alucinación de un asistente → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+B) Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+C) HTTPS → protocolo web protegido mediante TLS
+D) Caché web → almacenamiento temporal de recursos para agilizar cargas
+Clave para después del intento · A · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+
+C1-T45-078 · Selecciona la única correspondencia correcta.
+Alucinación de un asistente · Caché web · HTTPS · Navegación InPrivate
+A) HTTPS → almacenamiento temporal de recursos para agilizar cargas
+B) Caché web → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+C) Navegación InPrivate → protocolo web protegido mediante TLS
+D) Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+Clave para después del intento · D · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes · HTTPS → protocolo web protegido mediante TLS · Caché web → almacenamiento temporal de recursos para agilizar cargas · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+
+C1-T45-079 · ¿Qué opción corresponde a esta descripción?
+distorsión sistemática que puede perjudicar a ciertos grupos
+A) URL
+B) HTML
+C) Sesgo algorítmico
+D) Historial de navegación
+Clave para después del intento · C · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+
+C1-T45-080 · Internet · ¿Qué corresponde a «Sesgo algorítmico»?
+A) lenguaje de marcado que estructura una página
+B) distorsión sistemática que puede perjudicar a ciertos grupos
+C) listado local de páginas visitadas en sesiones ordinarias
+D) servicio que indexa páginas para responder consultas
+Clave para después del intento · B · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+
+C1-T45-081 · Identifica en este orden los dos elementos.
+1. distorsión sistemática que puede perjudicar a ciertos grupos
+2. lenguaje de marcado que estructura una página
+A) HTML · Sesgo algorítmico
+B) Sesgo algorítmico · HTML
+C) Sesgo algorítmico · Motor de búsqueda
+D) Historial de navegación · HTML
+Clave para después del intento · B · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos · HTML → lenguaje de marcado que estructura una página
+
+C1-T45-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• distorsión sistemática que puede perjudicar a ciertos grupos
+• listado local de páginas visitadas en sesiones ordinarias
+A) Sesgo algorítmico · Historial de navegación
+B) URL · Historial de navegación
+C) Sesgo algorítmico · HTML
+D) HTML · URL
+Clave para después del intento · A · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+
+C1-T45-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+HTML · Historial de navegación · Sesgo algorítmico · URL
+A) URL → dirección de un recurso en la web
+B) HTML → lenguaje de marcado que estructura una página
+C) Historial de navegación → listado local de páginas visitadas en sesiones ordinarias
+D) Sesgo algorítmico → servicio que indexa páginas para responder consultas
+Clave para después del intento · D · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos · Motor de búsqueda → servicio que indexa páginas para responder consultas
+
+C1-T45-084 · Selecciona la única correspondencia correcta.
+HTML · Historial de navegación · Motor de búsqueda · Sesgo algorítmico
+A) HTML → listado local de páginas visitadas en sesiones ordinarias
+B) Historial de navegación → servicio que indexa páginas para responder consultas
+C) Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+D) Motor de búsqueda → lenguaje de marcado que estructura una página
+Clave para después del intento · C · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos · HTML → lenguaje de marcado que estructura una página · Historial de navegación → listado local de páginas visitadas en sesiones ordinarias · Motor de búsqueda → servicio que indexa páginas para responder consultas
+
+C1-T45-085 · ¿Qué opción corresponde a esta descripción?
+revisión crítica del resultado antes de usarlo en una decisión
+A) DNS
+B) CSS
+C) Supervisión humana
+D) Favorito
+Clave para después del intento · C · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+
+C1-T45-086 · Internet · ¿Qué corresponde a «Supervisión humana»?
+A) hojas de estilo que definen la presentación visual
+B) revisión crítica del resultado antes de usarlo en una decisión
+C) enlace guardado deliberadamente para volver a una página
+D) respuesta aparentemente convincente que inventa hechos o fuentes
+Clave para después del intento · B · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+
+C1-T45-087 · Identifica en este orden los dos elementos.
+1. revisión crítica del resultado antes de usarlo en una decisión
+2. hojas de estilo que definen la presentación visual
+A) Supervisión humana · CSS
+B) CSS · Supervisión humana
+C) Supervisión humana · Alucinación de un asistente
+D) Favorito · CSS
+Clave para después del intento · A · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión · CSS → hojas de estilo que definen la presentación visual
+
+C1-T45-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• revisión crítica del resultado antes de usarlo en una decisión
+• enlace guardado deliberadamente para volver a una página
+A) DNS · Favorito
+B) Supervisión humana · CSS
+C) CSS · DNS
+D) Supervisión humana · Favorito
+Clave para después del intento · D · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión · Favorito → enlace guardado deliberadamente para volver a una página
+
+C1-T45-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CSS · DNS · Favorito · Supervisión humana
+A) DNS → traducción de nombres de dominio en direcciones de red
+B) CSS → hojas de estilo que definen la presentación visual
+C) Favorito → enlace guardado deliberadamente para volver a una página
+D) Supervisión humana → respuesta aparentemente convincente que inventa hechos o fuentes
+Clave para después del intento · D · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+
+C1-T45-090 · Selecciona la única correspondencia correcta.
+Alucinación de un asistente · CSS · Favorito · Supervisión humana
+A) CSS → enlace guardado deliberadamente para volver a una página
+B) Favorito → respuesta aparentemente convincente que inventa hechos o fuentes
+C) Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión
+D) Alucinación de un asistente → hojas de estilo que definen la presentación visual
+Clave para después del intento · C · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión · CSS → hojas de estilo que definen la presentación visual · Favorito → enlace guardado deliberadamente para volver a una página · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes
+
+C1-T45-091 · ¿Qué opción corresponde a esta descripción?
+tratamiento que impide identificar a las personas con medios razonablemente disponibles
+A) HTTPS
+B) Anonimización
+C) JavaScript
+D) Navegación InPrivate
+Clave para después del intento · B · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+
+C1-T45-092 · Internet · ¿Qué corresponde a «Anonimización»?
+A) tratamiento que impide identificar a las personas con medios razonablemente disponibles
+B) lenguaje de programación habitual para interactividad en el navegador
+C) modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+D) distorsión sistemática que puede perjudicar a ciertos grupos
+Clave para después del intento · A · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+
+C1-T45-093 · Identifica en este orden los dos elementos.
+1. tratamiento que impide identificar a las personas con medios razonablemente disponibles
+2. lenguaje de programación habitual para interactividad en el navegador
+A) Anonimización · JavaScript
+B) JavaScript · Anonimización
+C) Anonimización · Sesgo algorítmico
+D) Navegación InPrivate · JavaScript
+Clave para después del intento · A · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles · JavaScript → lenguaje de programación habitual para interactividad en el navegador
+
+C1-T45-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• tratamiento que impide identificar a las personas con medios razonablemente disponibles
+• modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+A) HTTPS · Navegación InPrivate
+B) Anonimización · JavaScript
+C) JavaScript · HTTPS
+D) Anonimización · Navegación InPrivate
+Clave para después del intento · D · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+
+C1-T45-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anonimización · HTTPS · JavaScript · Navegación InPrivate
+A) HTTPS → protocolo web protegido mediante TLS
+B) JavaScript → lenguaje de programación habitual para interactividad en el navegador
+C) Anonimización → distorsión sistemática que puede perjudicar a ciertos grupos
+D) Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+Clave para después del intento · C · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+
+C1-T45-096 · Selecciona la única correspondencia correcta.
+Anonimización · JavaScript · Navegación InPrivate · Sesgo algorítmico
+A) JavaScript → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas
+B) Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles
+C) Navegación InPrivate → distorsión sistemática que puede perjudicar a ciertos grupos
+D) Sesgo algorítmico → lenguaje de programación habitual para interactividad en el navegador
+Clave para después del intento · B · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles · JavaScript → lenguaje de programación habitual para interactividad en el navegador · Navegación InPrivate → modo de Edge que reduce rastros locales al cerrar todas sus ventanas privadas · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos
+
+C1-T45-097 · Ordena los conceptos según estas tres pistas.
+1. hojas de estilo que definen la presentación visual
+2. respuesta aparentemente convincente que inventa hechos o fuentes
+3. dirección de un recurso en la web
+A) URL · Alucinación de un asistente · CSS
+B) CSS · Alucinación de un asistente · URL
+C) CSS · URL · Alucinación de un asistente
+D) CSS · Historial de navegación · URL
+Clave para después del intento · B · CSS → hojas de estilo que definen la presentación visual · Alucinación de un asistente → respuesta aparentemente convincente que inventa hechos o fuentes · URL → dirección de un recurso en la web
+
+C1-T45-098 · Ordena los conceptos según estas tres pistas.
+1. lenguaje de programación habitual para interactividad en el navegador
+2. distorsión sistemática que puede perjudicar a ciertos grupos
+3. traducción de nombres de dominio en direcciones de red
+A) JavaScript · Sesgo algorítmico · DNS
+B) DNS · Sesgo algorítmico · JavaScript
+C) JavaScript · DNS · Sesgo algorítmico
+D) JavaScript · Favorito · DNS
+Clave para después del intento · A · JavaScript → lenguaje de programación habitual para interactividad en el navegador · Sesgo algorítmico → distorsión sistemática que puede perjudicar a ciertos grupos · DNS → traducción de nombres de dominio en direcciones de red
+
+C1-T45-099 · Ordena los conceptos según estas tres pistas.
+1. pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito
+2. revisión crítica del resultado antes de usarlo en una decisión
+3. protocolo web protegido mediante TLS
+A) HTTPS · Supervisión humana · Cookie
+B) Cookie · HTTPS · Supervisión humana
+C) Cookie · Navegación InPrivate · HTTPS
+D) Cookie · Supervisión humana · HTTPS
+Clave para después del intento · D · Cookie → pequeño dato que el navegador conserva y puede enviar al sitio según su ámbito · Supervisión humana → revisión crítica del resultado antes de usarlo en una decisión · HTTPS → protocolo web protegido mediante TLS
+
+C1-T45-100 · Ordena los conceptos según estas tres pistas.
+1. almacenamiento temporal de recursos para agilizar cargas
+2. tratamiento que impide identificar a las personas con medios razonablemente disponibles
+3. lenguaje de marcado que estructura una página
+A) HTML · Anonimización · Caché web
+B) Caché web · HTML · Anonimización
+C) Caché web · Anonimización · HTML
+D) Caché web · Motor de búsqueda · HTML
+Clave para después del intento · C · Caché web → almacenamiento temporal de recursos para agilizar cargas · Anonimización → tratamiento que impide identificar a las personas con medios razonablemente disponibles · HTML → lenguaje de marcado que estructura una página
+
+Fuentes del tema
+
+MDN · Cómo funciona Internet https://developer.mozilla.org/es/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+
+Microsoft · microsoft-edge https://support.microsoft.com/es-es/microsoft-edge

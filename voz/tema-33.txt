@@ -1,0 +1,912 @@
+Tema 33 · Créditos presupuestarios
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Ley 47/2003 · arts. 39 a 60
+
+Clasificación orgánica:identifica qué centro gestiona el gasto
+
+Clasificación económica:identifica la naturaleza de los gastos
+
+Clasificación por programas:identifica la finalidad u objetivo del gasto
+
+Crédito presupuestario:asignación individualizada de gasto autorizada
+
+Compromiso plurianual:extiende efectos del gasto a ejercicios posteriores
+
+Transferencia de crédito:traspaso de dotaciones entre créditos presupuestarios
+
+Generación de crédito:incremento por determinados ingresos no previstos o superiores a la previsión
+
+Ampliación de crédito:incremento de un crédito declarado ampliable para atender obligaciones previstas
+
+Crédito extraordinario:modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+
+Suplemento de crédito:modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+
+Incorporación de crédito:traslado excepcional de remanentes al ejercicio siguiente
+
+Anticipo de tesorería:atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+
+Fondo de contingencia:dotación para necesidades inaplazables no discrecionales no previstas
+
+Sección:primer gran nivel orgánico del presupuesto del Estado
+
+Capítulo:primer nivel de la clasificación económica
+
+Subconcepto:desglose económico de un concepto presupuestario
+
+Práctica oral
+
+C1-T33-001 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+identifica qué centro gestiona el gasto
+A) Crédito presupuestario
+B) Clasificación orgánica
+C) Generación de crédito
+D) Anticipo de tesorería
+Clave para después del intento · B · Clasificación orgánica → identifica qué centro gestiona el gasto
+
+C1-T33-002 · Créditos presupuestarios · ¿Qué corresponde a «Clasificación orgánica»?
+A) identifica qué centro gestiona el gasto
+B) incremento por determinados ingresos no previstos o superiores a la previsión
+C) atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+D) primer nivel de la clasificación económica
+Clave para después del intento · A · Clasificación orgánica → identifica qué centro gestiona el gasto
+
+C1-T33-003 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. identifica qué centro gestiona el gasto
+2. incremento por determinados ingresos no previstos o superiores a la previsión
+A) Generación de crédito · Clasificación orgánica
+B) Clasificación orgánica · Capítulo
+C) Anticipo de tesorería · Generación de crédito
+D) Clasificación orgánica · Generación de crédito
+Clave para después del intento · D · Clasificación orgánica → identifica qué centro gestiona el gasto · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+
+C1-T33-004 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• identifica qué centro gestiona el gasto
+• atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+A) Crédito presupuestario · Anticipo de tesorería
+B) Clasificación orgánica · Generación de crédito
+C) Clasificación orgánica · Anticipo de tesorería
+D) Generación de crédito · Crédito presupuestario
+Clave para después del intento · C · Clasificación orgánica → identifica qué centro gestiona el gasto · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+
+C1-T33-005 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anticipo de tesorería · Clasificación orgánica · Crédito presupuestario · Generación de crédito
+A) Crédito presupuestario → asignación individualizada de gasto autorizada
+B) Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+C) Clasificación orgánica → primer nivel de la clasificación económica
+D) Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+Clave para después del intento · C · Clasificación orgánica → identifica qué centro gestiona el gasto · Capítulo → primer nivel de la clasificación económica
+
+C1-T33-006 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Anticipo de tesorería · Capítulo · Clasificación orgánica · Generación de crédito
+A) Generación de crédito → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+B) Clasificación orgánica → identifica qué centro gestiona el gasto
+C) Anticipo de tesorería → primer nivel de la clasificación económica
+D) Capítulo → incremento por determinados ingresos no previstos o superiores a la previsión
+Clave para después del intento · B · Clasificación orgánica → identifica qué centro gestiona el gasto · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60 · Capítulo → primer nivel de la clasificación económica
+
+C1-T33-007 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+identifica la naturaleza de los gastos
+A) Clasificación económica
+B) Compromiso plurianual
+C) Ampliación de crédito
+D) Fondo de contingencia
+Clave para después del intento · A · Clasificación económica → identifica la naturaleza de los gastos
+
+C1-T33-008 · Créditos presupuestarios · ¿Qué corresponde a «Clasificación económica»?
+A) incremento de un crédito declarado ampliable para atender obligaciones previstas
+B) dotación para necesidades inaplazables no discrecionales no previstas
+C) desglose económico de un concepto presupuestario
+D) identifica la naturaleza de los gastos
+Clave para después del intento · D · Clasificación económica → identifica la naturaleza de los gastos
+
+C1-T33-009 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. identifica la naturaleza de los gastos
+2. incremento de un crédito declarado ampliable para atender obligaciones previstas
+A) Ampliación de crédito · Clasificación económica
+B) Clasificación económica · Subconcepto
+C) Fondo de contingencia · Ampliación de crédito
+D) Clasificación económica · Ampliación de crédito
+Clave para después del intento · D · Clasificación económica → identifica la naturaleza de los gastos · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+
+C1-T33-010 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• identifica la naturaleza de los gastos
+• dotación para necesidades inaplazables no discrecionales no previstas
+A) Compromiso plurianual · Fondo de contingencia
+B) Clasificación económica · Ampliación de crédito
+C) Clasificación económica · Fondo de contingencia
+D) Ampliación de crédito · Compromiso plurianual
+Clave para después del intento · C · Clasificación económica → identifica la naturaleza de los gastos · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+
+C1-T33-011 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ampliación de crédito · Clasificación económica · Compromiso plurianual · Fondo de contingencia
+A) Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+B) Clasificación económica → desglose económico de un concepto presupuestario
+C) Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+D) Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+Clave para después del intento · B · Clasificación económica → identifica la naturaleza de los gastos · Subconcepto → desglose económico de un concepto presupuestario
+
+C1-T33-012 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Ampliación de crédito · Clasificación económica · Fondo de contingencia · Subconcepto
+A) Clasificación económica → identifica la naturaleza de los gastos
+B) Ampliación de crédito → dotación para necesidades inaplazables no discrecionales no previstas
+C) Fondo de contingencia → desglose económico de un concepto presupuestario
+D) Subconcepto → incremento de un crédito declarado ampliable para atender obligaciones previstas
+Clave para después del intento · A · Clasificación económica → identifica la naturaleza de los gastos · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas · Subconcepto → desglose económico de un concepto presupuestario
+
+C1-T33-013 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+identifica la finalidad u objetivo del gasto
+A) Clasificación por programas
+B) Transferencia de crédito
+C) Crédito extraordinario
+D) Sección
+Clave para después del intento · A · Clasificación por programas → identifica la finalidad u objetivo del gasto
+
+C1-T33-014 · Créditos presupuestarios · ¿Qué corresponde a «Clasificación por programas»?
+A) modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+B) primer gran nivel orgánico del presupuesto del Estado
+C) identifica qué centro gestiona el gasto
+D) identifica la finalidad u objetivo del gasto
+Clave para después del intento · D · Clasificación por programas → identifica la finalidad u objetivo del gasto
+
+C1-T33-015 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. identifica la finalidad u objetivo del gasto
+2. modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+A) Crédito extraordinario · Clasificación por programas
+B) Clasificación por programas · Clasificación orgánica
+C) Clasificación por programas · Crédito extraordinario
+D) Sección · Crédito extraordinario
+Clave para después del intento · C · Clasificación por programas → identifica la finalidad u objetivo del gasto · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+
+C1-T33-016 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• identifica la finalidad u objetivo del gasto
+• primer gran nivel orgánico del presupuesto del Estado
+A) Transferencia de crédito · Sección
+B) Clasificación por programas · Sección
+C) Clasificación por programas · Crédito extraordinario
+D) Crédito extraordinario · Transferencia de crédito
+Clave para después del intento · B · Clasificación por programas → identifica la finalidad u objetivo del gasto · Sección → primer gran nivel orgánico del presupuesto del Estado
+
+C1-T33-017 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clasificación por programas · Crédito extraordinario · Sección · Transferencia de crédito
+A) Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+B) Clasificación por programas → identifica qué centro gestiona el gasto
+C) Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+D) Sección → primer gran nivel orgánico del presupuesto del Estado
+Clave para después del intento · B · Clasificación por programas → identifica la finalidad u objetivo del gasto · Clasificación orgánica → identifica qué centro gestiona el gasto
+
+C1-T33-018 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Clasificación orgánica · Clasificación por programas · Crédito extraordinario · Sección
+A) Clasificación por programas → identifica la finalidad u objetivo del gasto
+B) Crédito extraordinario → primer gran nivel orgánico del presupuesto del Estado
+C) Sección → identifica qué centro gestiona el gasto
+D) Clasificación orgánica → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+Clave para después del intento · A · Clasificación por programas → identifica la finalidad u objetivo del gasto · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente · Sección → primer gran nivel orgánico del presupuesto del Estado · Clasificación orgánica → identifica qué centro gestiona el gasto
+
+C1-T33-019 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+asignación individualizada de gasto autorizada
+A) Generación de crédito
+B) Suplemento de crédito
+C) Capítulo
+D) Crédito presupuestario
+Clave para después del intento · D · Crédito presupuestario → asignación individualizada de gasto autorizada
+
+C1-T33-020 · Créditos presupuestarios · ¿Qué corresponde a «Crédito presupuestario»?
+A) modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+B) primer nivel de la clasificación económica
+C) asignación individualizada de gasto autorizada
+D) identifica la naturaleza de los gastos
+Clave para después del intento · C · Crédito presupuestario → asignación individualizada de gasto autorizada
+
+C1-T33-021 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. asignación individualizada de gasto autorizada
+2. modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+A) Suplemento de crédito · Crédito presupuestario
+B) Crédito presupuestario · Clasificación económica
+C) Crédito presupuestario · Suplemento de crédito
+D) Capítulo · Suplemento de crédito
+Clave para después del intento · C · Crédito presupuestario → asignación individualizada de gasto autorizada · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+
+C1-T33-022 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• asignación individualizada de gasto autorizada
+• primer nivel de la clasificación económica
+A) Generación de crédito · Capítulo
+B) Crédito presupuestario · Capítulo
+C) Crédito presupuestario · Suplemento de crédito
+D) Suplemento de crédito · Generación de crédito
+Clave para después del intento · B · Crédito presupuestario → asignación individualizada de gasto autorizada · Capítulo → primer nivel de la clasificación económica
+
+C1-T33-023 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Capítulo · Crédito presupuestario · Generación de crédito · Suplemento de crédito
+A) Crédito presupuestario → identifica la naturaleza de los gastos
+B) Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+C) Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+D) Capítulo → primer nivel de la clasificación económica
+Clave para después del intento · A · Crédito presupuestario → asignación individualizada de gasto autorizada · Clasificación económica → identifica la naturaleza de los gastos
+
+C1-T33-024 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Capítulo · Clasificación económica · Crédito presupuestario · Suplemento de crédito
+A) Suplemento de crédito → primer nivel de la clasificación económica
+B) Capítulo → identifica la naturaleza de los gastos
+C) Clasificación económica → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+D) Crédito presupuestario → asignación individualizada de gasto autorizada
+Clave para después del intento · D · Crédito presupuestario → asignación individualizada de gasto autorizada · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente · Capítulo → primer nivel de la clasificación económica · Clasificación económica → identifica la naturaleza de los gastos
+
+C1-T33-025 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+extiende efectos del gasto a ejercicios posteriores
+A) Ampliación de crédito
+B) Incorporación de crédito
+C) Subconcepto
+D) Compromiso plurianual
+Clave para después del intento · D · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+
+C1-T33-026 · Créditos presupuestarios · ¿Qué corresponde a «Compromiso plurianual»?
+A) traslado excepcional de remanentes al ejercicio siguiente
+B) desglose económico de un concepto presupuestario
+C) extiende efectos del gasto a ejercicios posteriores
+D) identifica la finalidad u objetivo del gasto
+Clave para después del intento · C · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+
+C1-T33-027 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. extiende efectos del gasto a ejercicios posteriores
+2. traslado excepcional de remanentes al ejercicio siguiente
+A) Incorporación de crédito · Compromiso plurianual
+B) Compromiso plurianual · Incorporación de crédito
+C) Compromiso plurianual · Clasificación por programas
+D) Subconcepto · Incorporación de crédito
+Clave para después del intento · B · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+
+C1-T33-028 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• extiende efectos del gasto a ejercicios posteriores
+• desglose económico de un concepto presupuestario
+A) Compromiso plurianual · Subconcepto
+B) Ampliación de crédito · Subconcepto
+C) Compromiso plurianual · Incorporación de crédito
+D) Incorporación de crédito · Ampliación de crédito
+Clave para después del intento · A · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores · Subconcepto → desglose económico de un concepto presupuestario
+
+C1-T33-029 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ampliación de crédito · Compromiso plurianual · Incorporación de crédito · Subconcepto
+A) Compromiso plurianual → identifica la finalidad u objetivo del gasto
+B) Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+C) Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+D) Subconcepto → desglose económico de un concepto presupuestario
+Clave para después del intento · A · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores · Clasificación por programas → identifica la finalidad u objetivo del gasto
+
+C1-T33-030 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Clasificación por programas · Compromiso plurianual · Incorporación de crédito · Subconcepto
+A) Incorporación de crédito → desglose económico de un concepto presupuestario
+B) Subconcepto → identifica la finalidad u objetivo del gasto
+C) Clasificación por programas → traslado excepcional de remanentes al ejercicio siguiente
+D) Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+Clave para después del intento · D · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente · Subconcepto → desglose económico de un concepto presupuestario · Clasificación por programas → identifica la finalidad u objetivo del gasto
+
+C1-T33-031 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+traspaso de dotaciones entre créditos presupuestarios
+A) Crédito extraordinario
+B) Anticipo de tesorería
+C) Transferencia de crédito
+D) Clasificación orgánica
+Clave para después del intento · C · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+
+C1-T33-032 · Créditos presupuestarios · ¿Qué corresponde a «Transferencia de crédito»?
+A) atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+B) traspaso de dotaciones entre créditos presupuestarios
+C) identifica qué centro gestiona el gasto
+D) asignación individualizada de gasto autorizada
+Clave para después del intento · B · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+
+C1-T33-033 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. traspaso de dotaciones entre créditos presupuestarios
+2. atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+A) Anticipo de tesorería · Transferencia de crédito
+B) Transferencia de crédito · Anticipo de tesorería
+C) Transferencia de crédito · Crédito presupuestario
+D) Clasificación orgánica · Anticipo de tesorería
+Clave para después del intento · B · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+
+C1-T33-034 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• traspaso de dotaciones entre créditos presupuestarios
+• identifica qué centro gestiona el gasto
+A) Transferencia de crédito · Clasificación orgánica
+B) Crédito extraordinario · Clasificación orgánica
+C) Transferencia de crédito · Anticipo de tesorería
+D) Anticipo de tesorería · Crédito extraordinario
+Clave para después del intento · A · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios · Clasificación orgánica → identifica qué centro gestiona el gasto
+
+C1-T33-035 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anticipo de tesorería · Clasificación orgánica · Crédito extraordinario · Transferencia de crédito
+A) Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+B) Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+C) Clasificación orgánica → identifica qué centro gestiona el gasto
+D) Transferencia de crédito → asignación individualizada de gasto autorizada
+Clave para después del intento · D · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios · Crédito presupuestario → asignación individualizada de gasto autorizada
+
+C1-T33-036 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Anticipo de tesorería · Clasificación orgánica · Crédito presupuestario · Transferencia de crédito
+A) Anticipo de tesorería → identifica qué centro gestiona el gasto
+B) Clasificación orgánica → asignación individualizada de gasto autorizada
+C) Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+D) Crédito presupuestario → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+Clave para después del intento · C · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60 · Clasificación orgánica → identifica qué centro gestiona el gasto · Crédito presupuestario → asignación individualizada de gasto autorizada
+
+C1-T33-037 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+incremento por determinados ingresos no previstos o superiores a la previsión
+A) Suplemento de crédito
+B) Fondo de contingencia
+C) Generación de crédito
+D) Clasificación económica
+Clave para después del intento · C · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+
+C1-T33-038 · Créditos presupuestarios · ¿Qué corresponde a «Generación de crédito»?
+A) dotación para necesidades inaplazables no discrecionales no previstas
+B) incremento por determinados ingresos no previstos o superiores a la previsión
+C) identifica la naturaleza de los gastos
+D) extiende efectos del gasto a ejercicios posteriores
+Clave para después del intento · B · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+
+C1-T33-039 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. incremento por determinados ingresos no previstos o superiores a la previsión
+2. dotación para necesidades inaplazables no discrecionales no previstas
+A) Generación de crédito · Fondo de contingencia
+B) Fondo de contingencia · Generación de crédito
+C) Generación de crédito · Compromiso plurianual
+D) Clasificación económica · Fondo de contingencia
+Clave para después del intento · A · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+
+C1-T33-040 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• incremento por determinados ingresos no previstos o superiores a la previsión
+• identifica la naturaleza de los gastos
+A) Suplemento de crédito · Clasificación económica
+B) Generación de crédito · Fondo de contingencia
+C) Fondo de contingencia · Suplemento de crédito
+D) Generación de crédito · Clasificación económica
+Clave para después del intento · D · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión · Clasificación económica → identifica la naturaleza de los gastos
+
+C1-T33-041 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clasificación económica · Fondo de contingencia · Generación de crédito · Suplemento de crédito
+A) Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+B) Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+C) Clasificación económica → identifica la naturaleza de los gastos
+D) Generación de crédito → extiende efectos del gasto a ejercicios posteriores
+Clave para después del intento · D · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+
+C1-T33-042 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Clasificación económica · Compromiso plurianual · Fondo de contingencia · Generación de crédito
+A) Fondo de contingencia → identifica la naturaleza de los gastos
+B) Clasificación económica → extiende efectos del gasto a ejercicios posteriores
+C) Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+D) Compromiso plurianual → dotación para necesidades inaplazables no discrecionales no previstas
+Clave para después del intento · C · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas · Clasificación económica → identifica la naturaleza de los gastos · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+
+C1-T33-043 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+incremento de un crédito declarado ampliable para atender obligaciones previstas
+A) Incorporación de crédito
+B) Ampliación de crédito
+C) Sección
+D) Clasificación por programas
+Clave para después del intento · B · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+
+C1-T33-044 · Créditos presupuestarios · ¿Qué corresponde a «Ampliación de crédito»?
+A) incremento de un crédito declarado ampliable para atender obligaciones previstas
+B) primer gran nivel orgánico del presupuesto del Estado
+C) identifica la finalidad u objetivo del gasto
+D) traspaso de dotaciones entre créditos presupuestarios
+Clave para después del intento · A · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+
+C1-T33-045 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. incremento de un crédito declarado ampliable para atender obligaciones previstas
+2. primer gran nivel orgánico del presupuesto del Estado
+A) Ampliación de crédito · Sección
+B) Sección · Ampliación de crédito
+C) Ampliación de crédito · Transferencia de crédito
+D) Clasificación por programas · Sección
+Clave para después del intento · A · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas · Sección → primer gran nivel orgánico del presupuesto del Estado
+
+C1-T33-046 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• incremento de un crédito declarado ampliable para atender obligaciones previstas
+• identifica la finalidad u objetivo del gasto
+A) Incorporación de crédito · Clasificación por programas
+B) Ampliación de crédito · Sección
+C) Sección · Incorporación de crédito
+D) Ampliación de crédito · Clasificación por programas
+Clave para después del intento · D · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas · Clasificación por programas → identifica la finalidad u objetivo del gasto
+
+C1-T33-047 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ampliación de crédito · Clasificación por programas · Incorporación de crédito · Sección
+A) Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+B) Sección → primer gran nivel orgánico del presupuesto del Estado
+C) Ampliación de crédito → traspaso de dotaciones entre créditos presupuestarios
+D) Clasificación por programas → identifica la finalidad u objetivo del gasto
+Clave para después del intento · C · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+
+C1-T33-048 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Ampliación de crédito · Clasificación por programas · Sección · Transferencia de crédito
+A) Sección → identifica la finalidad u objetivo del gasto
+B) Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+C) Clasificación por programas → traspaso de dotaciones entre créditos presupuestarios
+D) Transferencia de crédito → primer gran nivel orgánico del presupuesto del Estado
+Clave para después del intento · B · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas · Sección → primer gran nivel orgánico del presupuesto del Estado · Clasificación por programas → identifica la finalidad u objetivo del gasto · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+
+C1-T33-049 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+A) Anticipo de tesorería
+B) Crédito extraordinario
+C) Capítulo
+D) Crédito presupuestario
+Clave para después del intento · B · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+
+C1-T33-050 · Créditos presupuestarios · ¿Qué corresponde a «Crédito extraordinario»?
+A) modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+B) primer nivel de la clasificación económica
+C) asignación individualizada de gasto autorizada
+D) incremento por determinados ingresos no previstos o superiores a la previsión
+Clave para después del intento · A · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+
+C1-T33-051 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+2. primer nivel de la clasificación económica
+A) Capítulo · Crédito extraordinario
+B) Crédito extraordinario · Generación de crédito
+C) Crédito presupuestario · Capítulo
+D) Crédito extraordinario · Capítulo
+Clave para después del intento · D · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente · Capítulo → primer nivel de la clasificación económica
+
+C1-T33-052 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+• asignación individualizada de gasto autorizada
+A) Anticipo de tesorería · Crédito presupuestario
+B) Crédito extraordinario · Capítulo
+C) Crédito extraordinario · Crédito presupuestario
+D) Capítulo · Anticipo de tesorería
+Clave para después del intento · C · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente · Crédito presupuestario → asignación individualizada de gasto autorizada
+
+C1-T33-053 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anticipo de tesorería · Capítulo · Crédito extraordinario · Crédito presupuestario
+A) Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+B) Capítulo → primer nivel de la clasificación económica
+C) Crédito extraordinario → incremento por determinados ingresos no previstos o superiores a la previsión
+D) Crédito presupuestario → asignación individualizada de gasto autorizada
+Clave para después del intento · C · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+
+C1-T33-054 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Capítulo · Crédito extraordinario · Crédito presupuestario · Generación de crédito
+A) Capítulo → asignación individualizada de gasto autorizada
+B) Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+C) Crédito presupuestario → incremento por determinados ingresos no previstos o superiores a la previsión
+D) Generación de crédito → primer nivel de la clasificación económica
+Clave para después del intento · B · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente · Capítulo → primer nivel de la clasificación económica · Crédito presupuestario → asignación individualizada de gasto autorizada · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+
+C1-T33-055 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+A) Suplemento de crédito
+B) Fondo de contingencia
+C) Subconcepto
+D) Compromiso plurianual
+Clave para después del intento · A · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+
+C1-T33-056 · Créditos presupuestarios · ¿Qué corresponde a «Suplemento de crédito»?
+A) desglose económico de un concepto presupuestario
+B) extiende efectos del gasto a ejercicios posteriores
+C) incremento de un crédito declarado ampliable para atender obligaciones previstas
+D) modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+Clave para después del intento · D · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+
+C1-T33-057 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+2. desglose económico de un concepto presupuestario
+A) Subconcepto · Suplemento de crédito
+B) Suplemento de crédito · Ampliación de crédito
+C) Compromiso plurianual · Subconcepto
+D) Suplemento de crédito · Subconcepto
+Clave para después del intento · D · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente · Subconcepto → desglose económico de un concepto presupuestario
+
+C1-T33-058 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+• extiende efectos del gasto a ejercicios posteriores
+A) Fondo de contingencia · Compromiso plurianual
+B) Suplemento de crédito · Subconcepto
+C) Suplemento de crédito · Compromiso plurianual
+D) Subconcepto · Fondo de contingencia
+Clave para después del intento · C · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+
+C1-T33-059 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Compromiso plurianual · Fondo de contingencia · Subconcepto · Suplemento de crédito
+A) Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+B) Suplemento de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+C) Subconcepto → desglose económico de un concepto presupuestario
+D) Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+Clave para después del intento · B · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+
+C1-T33-060 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Ampliación de crédito · Compromiso plurianual · Subconcepto · Suplemento de crédito
+A) Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+B) Subconcepto → extiende efectos del gasto a ejercicios posteriores
+C) Compromiso plurianual → incremento de un crédito declarado ampliable para atender obligaciones previstas
+D) Ampliación de crédito → desglose económico de un concepto presupuestario
+Clave para después del intento · A · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente · Subconcepto → desglose económico de un concepto presupuestario · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+
+C1-T33-061 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+traslado excepcional de remanentes al ejercicio siguiente
+A) Incorporación de crédito
+B) Sección
+C) Clasificación orgánica
+D) Transferencia de crédito
+Clave para después del intento · A · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+
+C1-T33-062 · Créditos presupuestarios · ¿Qué corresponde a «Incorporación de crédito»?
+A) identifica qué centro gestiona el gasto
+B) traspaso de dotaciones entre créditos presupuestarios
+C) modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+D) traslado excepcional de remanentes al ejercicio siguiente
+Clave para después del intento · D · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+
+C1-T33-063 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. traslado excepcional de remanentes al ejercicio siguiente
+2. identifica qué centro gestiona el gasto
+A) Clasificación orgánica · Incorporación de crédito
+B) Incorporación de crédito · Crédito extraordinario
+C) Incorporación de crédito · Clasificación orgánica
+D) Transferencia de crédito · Clasificación orgánica
+Clave para después del intento · C · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente · Clasificación orgánica → identifica qué centro gestiona el gasto
+
+C1-T33-064 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• traslado excepcional de remanentes al ejercicio siguiente
+• traspaso de dotaciones entre créditos presupuestarios
+A) Sección · Transferencia de crédito
+B) Incorporación de crédito · Transferencia de crédito
+C) Incorporación de crédito · Clasificación orgánica
+D) Clasificación orgánica · Sección
+Clave para después del intento · B · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+
+C1-T33-065 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clasificación orgánica · Incorporación de crédito · Sección · Transferencia de crédito
+A) Sección → primer gran nivel orgánico del presupuesto del Estado
+B) Incorporación de crédito → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+C) Clasificación orgánica → identifica qué centro gestiona el gasto
+D) Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+Clave para después del intento · B · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+
+C1-T33-066 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Clasificación orgánica · Crédito extraordinario · Incorporación de crédito · Transferencia de crédito
+A) Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+B) Clasificación orgánica → traspaso de dotaciones entre créditos presupuestarios
+C) Transferencia de crédito → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+D) Crédito extraordinario → identifica qué centro gestiona el gasto
+Clave para después del intento · A · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente · Clasificación orgánica → identifica qué centro gestiona el gasto · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+
+C1-T33-067 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+A) Capítulo
+B) Clasificación económica
+C) Generación de crédito
+D) Anticipo de tesorería
+Clave para después del intento · D · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+
+C1-T33-068 · Créditos presupuestarios · ¿Qué corresponde a «Anticipo de tesorería»?
+A) identifica la naturaleza de los gastos
+B) incremento por determinados ingresos no previstos o superiores a la previsión
+C) atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+D) modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+Clave para después del intento · C · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+
+C1-T33-069 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+2. identifica la naturaleza de los gastos
+A) Clasificación económica · Anticipo de tesorería
+B) Anticipo de tesorería · Suplemento de crédito
+C) Anticipo de tesorería · Clasificación económica
+D) Generación de crédito · Clasificación económica
+Clave para después del intento · C · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60 · Clasificación económica → identifica la naturaleza de los gastos
+
+C1-T33-070 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+• incremento por determinados ingresos no previstos o superiores a la previsión
+A) Capítulo · Generación de crédito
+B) Anticipo de tesorería · Generación de crédito
+C) Anticipo de tesorería · Clasificación económica
+D) Clasificación económica · Capítulo
+Clave para después del intento · B · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60 · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+
+C1-T33-071 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Anticipo de tesorería · Capítulo · Clasificación económica · Generación de crédito
+A) Anticipo de tesorería → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+B) Capítulo → primer nivel de la clasificación económica
+C) Clasificación económica → identifica la naturaleza de los gastos
+D) Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión
+Clave para después del intento · A · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60 · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+
+C1-T33-072 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Anticipo de tesorería · Clasificación económica · Generación de crédito · Suplemento de crédito
+A) Clasificación económica → incremento por determinados ingresos no previstos o superiores a la previsión
+B) Generación de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+C) Suplemento de crédito → identifica la naturaleza de los gastos
+D) Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+Clave para después del intento · D · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60 · Clasificación económica → identifica la naturaleza de los gastos · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+
+C1-T33-073 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+dotación para necesidades inaplazables no discrecionales no previstas
+A) Subconcepto
+B) Clasificación por programas
+C) Ampliación de crédito
+D) Fondo de contingencia
+Clave para después del intento · D · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+
+C1-T33-074 · Créditos presupuestarios · ¿Qué corresponde a «Fondo de contingencia»?
+A) identifica la finalidad u objetivo del gasto
+B) incremento de un crédito declarado ampliable para atender obligaciones previstas
+C) dotación para necesidades inaplazables no discrecionales no previstas
+D) traslado excepcional de remanentes al ejercicio siguiente
+Clave para después del intento · C · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+
+C1-T33-075 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. dotación para necesidades inaplazables no discrecionales no previstas
+2. identifica la finalidad u objetivo del gasto
+A) Clasificación por programas · Fondo de contingencia
+B) Fondo de contingencia · Clasificación por programas
+C) Fondo de contingencia · Incorporación de crédito
+D) Ampliación de crédito · Clasificación por programas
+Clave para después del intento · B · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas · Clasificación por programas → identifica la finalidad u objetivo del gasto
+
+C1-T33-076 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• dotación para necesidades inaplazables no discrecionales no previstas
+• incremento de un crédito declarado ampliable para atender obligaciones previstas
+A) Fondo de contingencia · Ampliación de crédito
+B) Subconcepto · Ampliación de crédito
+C) Fondo de contingencia · Clasificación por programas
+D) Clasificación por programas · Subconcepto
+Clave para después del intento · A · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+
+C1-T33-077 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Ampliación de crédito · Clasificación por programas · Fondo de contingencia · Subconcepto
+A) Fondo de contingencia → traslado excepcional de remanentes al ejercicio siguiente
+B) Subconcepto → desglose económico de un concepto presupuestario
+C) Clasificación por programas → identifica la finalidad u objetivo del gasto
+D) Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas
+Clave para después del intento · A · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+
+C1-T33-078 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Ampliación de crédito · Clasificación por programas · Fondo de contingencia · Incorporación de crédito
+A) Clasificación por programas → incremento de un crédito declarado ampliable para atender obligaciones previstas
+B) Ampliación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+C) Incorporación de crédito → identifica la finalidad u objetivo del gasto
+D) Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+Clave para después del intento · D · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas · Clasificación por programas → identifica la finalidad u objetivo del gasto · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+
+C1-T33-079 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+primer gran nivel orgánico del presupuesto del Estado
+A) Clasificación orgánica
+B) Crédito presupuestario
+C) Sección
+D) Crédito extraordinario
+Clave para después del intento · C · Sección → primer gran nivel orgánico del presupuesto del Estado
+
+C1-T33-080 · Créditos presupuestarios · ¿Qué corresponde a «Sección»?
+A) asignación individualizada de gasto autorizada
+B) primer gran nivel orgánico del presupuesto del Estado
+C) modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+D) atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+Clave para después del intento · B · Sección → primer gran nivel orgánico del presupuesto del Estado
+
+C1-T33-081 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. primer gran nivel orgánico del presupuesto del Estado
+2. asignación individualizada de gasto autorizada
+A) Crédito presupuestario · Sección
+B) Sección · Crédito presupuestario
+C) Sección · Anticipo de tesorería
+D) Crédito extraordinario · Crédito presupuestario
+Clave para después del intento · B · Sección → primer gran nivel orgánico del presupuesto del Estado · Crédito presupuestario → asignación individualizada de gasto autorizada
+
+C1-T33-082 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• primer gran nivel orgánico del presupuesto del Estado
+• modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+A) Sección · Crédito extraordinario
+B) Clasificación orgánica · Crédito extraordinario
+C) Sección · Crédito presupuestario
+D) Crédito presupuestario · Clasificación orgánica
+Clave para después del intento · A · Sección → primer gran nivel orgánico del presupuesto del Estado · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+
+C1-T33-083 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clasificación orgánica · Crédito extraordinario · Crédito presupuestario · Sección
+A) Clasificación orgánica → identifica qué centro gestiona el gasto
+B) Crédito presupuestario → asignación individualizada de gasto autorizada
+C) Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+D) Sección → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+Clave para después del intento · D · Sección → primer gran nivel orgánico del presupuesto del Estado · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+
+C1-T33-084 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Anticipo de tesorería · Crédito extraordinario · Crédito presupuestario · Sección
+A) Crédito presupuestario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente
+B) Crédito extraordinario → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+C) Sección → primer gran nivel orgánico del presupuesto del Estado
+D) Anticipo de tesorería → asignación individualizada de gasto autorizada
+Clave para después del intento · C · Sección → primer gran nivel orgánico del presupuesto del Estado · Crédito presupuestario → asignación individualizada de gasto autorizada · Crédito extraordinario → modificación ante gasto inaplazable sin crédito adecuado ni otra vía procedente · Anticipo de tesorería → atención provisional de gastos inaplazables en supuestos tasados del artículo 60
+
+C1-T33-085 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+primer nivel de la clasificación económica
+A) Clasificación económica
+B) Compromiso plurianual
+C) Capítulo
+D) Suplemento de crédito
+Clave para después del intento · C · Capítulo → primer nivel de la clasificación económica
+
+C1-T33-086 · Créditos presupuestarios · ¿Qué corresponde a «Capítulo»?
+A) extiende efectos del gasto a ejercicios posteriores
+B) primer nivel de la clasificación económica
+C) modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+D) dotación para necesidades inaplazables no discrecionales no previstas
+Clave para después del intento · B · Capítulo → primer nivel de la clasificación económica
+
+C1-T33-087 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. primer nivel de la clasificación económica
+2. extiende efectos del gasto a ejercicios posteriores
+A) Capítulo · Compromiso plurianual
+B) Compromiso plurianual · Capítulo
+C) Capítulo · Fondo de contingencia
+D) Suplemento de crédito · Compromiso plurianual
+Clave para después del intento · A · Capítulo → primer nivel de la clasificación económica · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+
+C1-T33-088 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• primer nivel de la clasificación económica
+• modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+A) Clasificación económica · Suplemento de crédito
+B) Capítulo · Compromiso plurianual
+C) Compromiso plurianual · Clasificación económica
+D) Capítulo · Suplemento de crédito
+Clave para después del intento · D · Capítulo → primer nivel de la clasificación económica · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+
+C1-T33-089 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Capítulo · Clasificación económica · Compromiso plurianual · Suplemento de crédito
+A) Clasificación económica → identifica la naturaleza de los gastos
+B) Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores
+C) Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+D) Capítulo → dotación para necesidades inaplazables no discrecionales no previstas
+Clave para después del intento · D · Capítulo → primer nivel de la clasificación económica · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+
+C1-T33-090 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Capítulo · Compromiso plurianual · Fondo de contingencia · Suplemento de crédito
+A) Compromiso plurianual → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente
+B) Suplemento de crédito → dotación para necesidades inaplazables no discrecionales no previstas
+C) Capítulo → primer nivel de la clasificación económica
+D) Fondo de contingencia → extiende efectos del gasto a ejercicios posteriores
+Clave para después del intento · C · Capítulo → primer nivel de la clasificación económica · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores · Suplemento de crédito → modificación ante crédito existente insuficiente y no ampliable sin otra vía procedente · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas
+
+C1-T33-091 · Créditos presupuestarios · ¿Qué opción corresponde a esta descripción?
+desglose económico de un concepto presupuestario
+A) Clasificación por programas
+B) Subconcepto
+C) Transferencia de crédito
+D) Incorporación de crédito
+Clave para después del intento · B · Subconcepto → desglose económico de un concepto presupuestario
+
+C1-T33-092 · Créditos presupuestarios · ¿Qué corresponde a «Subconcepto»?
+A) desglose económico de un concepto presupuestario
+B) traspaso de dotaciones entre créditos presupuestarios
+C) traslado excepcional de remanentes al ejercicio siguiente
+D) primer gran nivel orgánico del presupuesto del Estado
+Clave para después del intento · A · Subconcepto → desglose económico de un concepto presupuestario
+
+C1-T33-093 · Créditos presupuestarios · Identifica en este orden los dos elementos.
+1. desglose económico de un concepto presupuestario
+2. traspaso de dotaciones entre créditos presupuestarios
+A) Subconcepto · Transferencia de crédito
+B) Transferencia de crédito · Subconcepto
+C) Subconcepto · Sección
+D) Incorporación de crédito · Transferencia de crédito
+Clave para después del intento · A · Subconcepto → desglose económico de un concepto presupuestario · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+
+C1-T33-094 · Créditos presupuestarios · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• desglose económico de un concepto presupuestario
+• traslado excepcional de remanentes al ejercicio siguiente
+A) Clasificación por programas · Incorporación de crédito
+B) Subconcepto · Transferencia de crédito
+C) Transferencia de crédito · Clasificación por programas
+D) Subconcepto · Incorporación de crédito
+Clave para después del intento · D · Subconcepto → desglose económico de un concepto presupuestario · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+
+C1-T33-095 · Créditos presupuestarios · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Clasificación por programas · Incorporación de crédito · Subconcepto · Transferencia de crédito
+A) Clasificación por programas → identifica la finalidad u objetivo del gasto
+B) Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios
+C) Subconcepto → primer gran nivel orgánico del presupuesto del Estado
+D) Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente
+Clave para después del intento · C · Subconcepto → desglose económico de un concepto presupuestario · Sección → primer gran nivel orgánico del presupuesto del Estado
+
+C1-T33-096 · Créditos presupuestarios · Selecciona la única correspondencia correcta.
+Incorporación de crédito · Sección · Subconcepto · Transferencia de crédito
+A) Transferencia de crédito → traslado excepcional de remanentes al ejercicio siguiente
+B) Subconcepto → desglose económico de un concepto presupuestario
+C) Incorporación de crédito → primer gran nivel orgánico del presupuesto del Estado
+D) Sección → traspaso de dotaciones entre créditos presupuestarios
+Clave para después del intento · B · Subconcepto → desglose económico de un concepto presupuestario · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios · Incorporación de crédito → traslado excepcional de remanentes al ejercicio siguiente · Sección → primer gran nivel orgánico del presupuesto del Estado
+
+C1-T33-097 · Créditos presupuestarios · Ordena los conceptos según estas tres pistas.
+1. extiende efectos del gasto a ejercicios posteriores
+2. dotación para necesidades inaplazables no discrecionales no previstas
+3. identifica qué centro gestiona el gasto
+A) Clasificación orgánica · Fondo de contingencia · Compromiso plurianual
+B) Compromiso plurianual · Fondo de contingencia · Clasificación orgánica
+C) Compromiso plurianual · Clasificación orgánica · Fondo de contingencia
+D) Compromiso plurianual · Crédito extraordinario · Clasificación orgánica
+Clave para después del intento · B · Compromiso plurianual → extiende efectos del gasto a ejercicios posteriores · Fondo de contingencia → dotación para necesidades inaplazables no discrecionales no previstas · Clasificación orgánica → identifica qué centro gestiona el gasto
+
+C1-T33-098 · Créditos presupuestarios · Ordena los conceptos según estas tres pistas.
+1. traspaso de dotaciones entre créditos presupuestarios
+2. primer gran nivel orgánico del presupuesto del Estado
+3. identifica la naturaleza de los gastos
+A) Transferencia de crédito · Sección · Clasificación económica
+B) Clasificación económica · Sección · Transferencia de crédito
+C) Transferencia de crédito · Clasificación económica · Sección
+D) Transferencia de crédito · Suplemento de crédito · Clasificación económica
+Clave para después del intento · A · Transferencia de crédito → traspaso de dotaciones entre créditos presupuestarios · Sección → primer gran nivel orgánico del presupuesto del Estado · Clasificación económica → identifica la naturaleza de los gastos
+
+C1-T33-099 · Créditos presupuestarios · Ordena los conceptos según estas tres pistas.
+1. incremento por determinados ingresos no previstos o superiores a la previsión
+2. primer nivel de la clasificación económica
+3. identifica la finalidad u objetivo del gasto
+A) Clasificación por programas · Capítulo · Generación de crédito
+B) Generación de crédito · Clasificación por programas · Capítulo
+C) Generación de crédito · Incorporación de crédito · Clasificación por programas
+D) Generación de crédito · Capítulo · Clasificación por programas
+Clave para después del intento · D · Generación de crédito → incremento por determinados ingresos no previstos o superiores a la previsión · Capítulo → primer nivel de la clasificación económica · Clasificación por programas → identifica la finalidad u objetivo del gasto
+
+C1-T33-100 · Créditos presupuestarios · Ordena los conceptos según estas tres pistas.
+1. incremento de un crédito declarado ampliable para atender obligaciones previstas
+2. desglose económico de un concepto presupuestario
+3. asignación individualizada de gasto autorizada
+A) Crédito presupuestario · Subconcepto · Ampliación de crédito
+B) Ampliación de crédito · Crédito presupuestario · Subconcepto
+C) Ampliación de crédito · Subconcepto · Crédito presupuestario
+D) Ampliación de crédito · Anticipo de tesorería · Crédito presupuestario
+Clave para después del intento · C · Ampliación de crédito → incremento de un crédito declarado ampliable para atender obligaciones previstas · Subconcepto → desglose económico de un concepto presupuestario · Crédito presupuestario → asignación individualizada de gasto autorizada
+
+Fuentes del tema
+
+Ley 47/2003 · art. 39 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a39
+
+Ley 47/2003 · art. 40 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40
+
+Ley 47/2003 · art. 41 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41
+
+Ley 47/2003 · art. 42 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a42
+
+Ley 47/2003 · art. 43 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43
+
+Ley 47/2003 · art. 44 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a44
+
+Ley 47/2003 · art. 45 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a45
+
+Ley 47/2003 · art. 46 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a46
+
+Ley 47/2003 · art. 47 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47
+
+Ley 47/2003 · art. 48 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a48
+
+Ley 47/2003 · art. 49 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a49
+
+Ley 47/2003 · art. 50 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50
+
+Ley 47/2003 · art. 51 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a51
+
+Ley 47/2003 · art. 52 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a52
+
+Ley 47/2003 · art. 53 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a53
+
+Ley 47/2003 · art. 54 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a54
+
+Ley 47/2003 · art. 55 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a55
+
+Ley 47/2003 · art. 56 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a56
+
+Ley 47/2003 · art. 57 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a57
+
+Ley 47/2003 · art. 58 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a58
+
+Ley 47/2003 · art. 59 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a59
+
+Ley 47/2003 · art. 60 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a60

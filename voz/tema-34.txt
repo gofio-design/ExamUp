@@ -1,0 +1,950 @@
+Tema 34 · Ejecución del gasto
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Ley 47/2003 · arts. 73 a 75 y título VI. Operatoria contable estatal
+
+A:documento simple de autorización del gasto
+
+D:documento simple de compromiso de gasto
+
+OK:reconocimiento de obligación y propuesta de pago
+
+AD:acumulación de autorización y compromiso
+
+ADOK:acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+
+RC:documento de retención de crédito
+
+Aprobación:fase inicial que autoriza el gasto reservando crédito
+
+Compromiso:acto de ejecución que vincula frente a terceros
+
+Reconocimiento de la obligación:declaración de un crédito exigible contra la Hacienda
+
+Ordenación del pago:emisión de orden contra el Tesoro para atender obligación reconocida
+
+Pago material:salida efectiva de fondos para extinguir la deuda
+
+Función interventora:control de legalidad sobre actos antes de su aprobación cuando procede
+
+Control financiero permanente:comprobación continuada de funcionamiento económico financiero
+
+Auditoría pública:verificación posterior y sistemática mediante procedimientos selectivos de revisión
+
+IGAE:órgano encargado del control interno estatal
+
+Tribunal de Cuentas:órgano supremo del control externo
+
+Práctica oral
+
+C1-T34-001 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+documento simple de autorización del gasto
+A) D
+B) Compromiso
+C) A
+D) Función interventora
+Clave para después del intento · C · A → documento simple de autorización del gasto
+
+C1-T34-002 · Ejecución del gasto · ¿Qué corresponde a «A»?
+A) acto de ejecución que vincula frente a terceros
+B) documento simple de autorización del gasto
+C) control de legalidad sobre actos antes de su aprobación cuando procede
+D) órgano encargado del control interno estatal
+Clave para después del intento · B · A → documento simple de autorización del gasto
+
+C1-T34-003 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. documento simple de autorización del gasto
+2. acto de ejecución que vincula frente a terceros
+A) A · Compromiso
+B) Compromiso · A
+C) A · IGAE
+D) Función interventora · Compromiso
+Clave para después del intento · A · A → documento simple de autorización del gasto · Compromiso → acto de ejecución que vincula frente a terceros
+
+C1-T34-004 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• documento simple de autorización del gasto
+• control de legalidad sobre actos antes de su aprobación cuando procede
+A) D · Función interventora
+B) A · Compromiso
+C) Compromiso · D
+D) A · Función interventora
+Clave para después del intento · D · A → documento simple de autorización del gasto · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+
+C1-T34-005 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A · Compromiso · D · Función interventora
+A) D → documento simple de compromiso de gasto
+B) Compromiso → acto de ejecución que vincula frente a terceros
+C) Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+D) A → órgano encargado del control interno estatal
+Clave para después del intento · D · A → documento simple de autorización del gasto · IGAE → órgano encargado del control interno estatal
+
+C1-T34-006 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+A · Compromiso · Función interventora · IGAE
+A) Compromiso → control de legalidad sobre actos antes de su aprobación cuando procede
+B) Función interventora → órgano encargado del control interno estatal
+C) A → documento simple de autorización del gasto
+D) IGAE → acto de ejecución que vincula frente a terceros
+Clave para después del intento · C · A → documento simple de autorización del gasto · Compromiso → acto de ejecución que vincula frente a terceros · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede · IGAE → órgano encargado del control interno estatal
+
+C1-T34-007 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+documento simple de compromiso de gasto
+A) OK
+B) D
+C) Reconocimiento de la obligación
+D) Control financiero permanente
+Clave para después del intento · B · D → documento simple de compromiso de gasto
+
+C1-T34-008 · Ejecución del gasto · ¿Qué corresponde a «D»?
+A) documento simple de compromiso de gasto
+B) declaración de un crédito exigible contra la Hacienda
+C) comprobación continuada de funcionamiento económico financiero
+D) órgano supremo del control externo
+Clave para después del intento · A · D → documento simple de compromiso de gasto
+
+C1-T34-009 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. documento simple de compromiso de gasto
+2. declaración de un crédito exigible contra la Hacienda
+A) D · Reconocimiento de la obligación
+B) Reconocimiento de la obligación · D
+C) D · Tribunal de Cuentas
+D) Control financiero permanente · Reconocimiento de la obligación
+Clave para después del intento · A · D → documento simple de compromiso de gasto · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+
+C1-T34-010 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• documento simple de compromiso de gasto
+• comprobación continuada de funcionamiento económico financiero
+A) OK · Control financiero permanente
+B) D · Reconocimiento de la obligación
+C) Reconocimiento de la obligación · OK
+D) D · Control financiero permanente
+Clave para después del intento · D · D → documento simple de compromiso de gasto · Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+
+C1-T34-011 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Control financiero permanente · D · OK · Reconocimiento de la obligación
+A) OK → reconocimiento de obligación y propuesta de pago
+B) Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+C) D → órgano supremo del control externo
+D) Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+Clave para después del intento · C · D → documento simple de compromiso de gasto · Tribunal de Cuentas → órgano supremo del control externo
+
+C1-T34-012 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+Control financiero permanente · D · Reconocimiento de la obligación · Tribunal de Cuentas
+A) Reconocimiento de la obligación → comprobación continuada de funcionamiento económico financiero
+B) D → documento simple de compromiso de gasto
+C) Control financiero permanente → órgano supremo del control externo
+D) Tribunal de Cuentas → declaración de un crédito exigible contra la Hacienda
+Clave para después del intento · B · D → documento simple de compromiso de gasto · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda · Control financiero permanente → comprobación continuada de funcionamiento económico financiero · Tribunal de Cuentas → órgano supremo del control externo
+
+C1-T34-013 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+reconocimiento de obligación y propuesta de pago
+A) AD
+B) OK
+C) Ordenación del pago
+D) Auditoría pública
+Clave para después del intento · B · OK → reconocimiento de obligación y propuesta de pago
+
+C1-T34-014 · Ejecución del gasto · ¿Qué corresponde a «OK»?
+A) reconocimiento de obligación y propuesta de pago
+B) emisión de orden contra el Tesoro para atender obligación reconocida
+C) verificación posterior y sistemática mediante procedimientos selectivos de revisión
+D) documento simple de autorización del gasto
+Clave para después del intento · A · OK → reconocimiento de obligación y propuesta de pago
+
+C1-T34-015 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. reconocimiento de obligación y propuesta de pago
+2. emisión de orden contra el Tesoro para atender obligación reconocida
+A) Ordenación del pago · OK
+B) OK · A
+C) Auditoría pública · Ordenación del pago
+D) OK · Ordenación del pago
+Clave para después del intento · D · OK → reconocimiento de obligación y propuesta de pago · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+
+C1-T34-016 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• reconocimiento de obligación y propuesta de pago
+• verificación posterior y sistemática mediante procedimientos selectivos de revisión
+A) AD · Auditoría pública
+B) OK · Ordenación del pago
+C) OK · Auditoría pública
+D) Ordenación del pago · AD
+Clave para después del intento · C · OK → reconocimiento de obligación y propuesta de pago · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+
+C1-T34-017 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AD · Auditoría pública · OK · Ordenación del pago
+A) AD → acumulación de autorización y compromiso
+B) Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+C) OK → documento simple de autorización del gasto
+D) Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+Clave para después del intento · C · OK → reconocimiento de obligación y propuesta de pago · A → documento simple de autorización del gasto
+
+C1-T34-018 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+A · Auditoría pública · OK · Ordenación del pago
+A) Ordenación del pago → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+B) OK → reconocimiento de obligación y propuesta de pago
+C) Auditoría pública → documento simple de autorización del gasto
+D) A → emisión de orden contra el Tesoro para atender obligación reconocida
+Clave para después del intento · B · OK → reconocimiento de obligación y propuesta de pago · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión · A → documento simple de autorización del gasto
+
+C1-T34-019 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+acumulación de autorización y compromiso
+A) AD
+B) ADOK
+C) Pago material
+D) IGAE
+Clave para después del intento · A · AD → acumulación de autorización y compromiso
+
+C1-T34-020 · Ejecución del gasto · ¿Qué corresponde a «AD»?
+A) salida efectiva de fondos para extinguir la deuda
+B) órgano encargado del control interno estatal
+C) documento simple de compromiso de gasto
+D) acumulación de autorización y compromiso
+Clave para después del intento · D · AD → acumulación de autorización y compromiso
+
+C1-T34-021 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. acumulación de autorización y compromiso
+2. salida efectiva de fondos para extinguir la deuda
+A) Pago material · AD
+B) AD · D
+C) IGAE · Pago material
+D) AD · Pago material
+Clave para después del intento · D · AD → acumulación de autorización y compromiso · Pago material → salida efectiva de fondos para extinguir la deuda
+
+C1-T34-022 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• acumulación de autorización y compromiso
+• órgano encargado del control interno estatal
+A) ADOK · IGAE
+B) AD · Pago material
+C) AD · IGAE
+D) Pago material · ADOK
+Clave para después del intento · C · AD → acumulación de autorización y compromiso · IGAE → órgano encargado del control interno estatal
+
+C1-T34-023 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AD · ADOK · IGAE · Pago material
+A) ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+B) AD → documento simple de compromiso de gasto
+C) Pago material → salida efectiva de fondos para extinguir la deuda
+D) IGAE → órgano encargado del control interno estatal
+Clave para después del intento · B · AD → acumulación de autorización y compromiso · D → documento simple de compromiso de gasto
+
+C1-T34-024 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+AD · D · IGAE · Pago material
+A) AD → acumulación de autorización y compromiso
+B) Pago material → órgano encargado del control interno estatal
+C) IGAE → documento simple de compromiso de gasto
+D) D → salida efectiva de fondos para extinguir la deuda
+Clave para después del intento · A · AD → acumulación de autorización y compromiso · Pago material → salida efectiva de fondos para extinguir la deuda · IGAE → órgano encargado del control interno estatal · D → documento simple de compromiso de gasto
+
+C1-T34-025 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+A) ADOK
+B) RC
+C) Función interventora
+D) Tribunal de Cuentas
+Clave para después del intento · A · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+
+C1-T34-026 · Ejecución del gasto · ¿Qué corresponde a «ADOK»?
+A) control de legalidad sobre actos antes de su aprobación cuando procede
+B) órgano supremo del control externo
+C) reconocimiento de obligación y propuesta de pago
+D) acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+Clave para después del intento · D · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+
+C1-T34-027 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+2. control de legalidad sobre actos antes de su aprobación cuando procede
+A) Función interventora · ADOK
+B) ADOK · OK
+C) ADOK · Función interventora
+D) Tribunal de Cuentas · Función interventora
+Clave para después del intento · C · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+
+C1-T34-028 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+• órgano supremo del control externo
+A) RC · Tribunal de Cuentas
+B) ADOK · Tribunal de Cuentas
+C) ADOK · Función interventora
+D) Función interventora · RC
+Clave para después del intento · B · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago · Tribunal de Cuentas → órgano supremo del control externo
+
+C1-T34-029 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+ADOK · Función interventora · RC · Tribunal de Cuentas
+A) RC → documento de retención de crédito
+B) ADOK → reconocimiento de obligación y propuesta de pago
+C) Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+D) Tribunal de Cuentas → órgano supremo del control externo
+Clave para después del intento · B · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago · OK → reconocimiento de obligación y propuesta de pago
+
+C1-T34-030 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+ADOK · Función interventora · OK · Tribunal de Cuentas
+A) ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+B) Función interventora → órgano supremo del control externo
+C) Tribunal de Cuentas → reconocimiento de obligación y propuesta de pago
+D) OK → control de legalidad sobre actos antes de su aprobación cuando procede
+Clave para después del intento · A · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede · Tribunal de Cuentas → órgano supremo del control externo · OK → reconocimiento de obligación y propuesta de pago
+
+C1-T34-031 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+documento de retención de crédito
+A) Aprobación
+B) Control financiero permanente
+C) A
+D) RC
+Clave para después del intento · D · RC → documento de retención de crédito
+
+C1-T34-032 · Ejecución del gasto · ¿Qué corresponde a «RC»?
+A) comprobación continuada de funcionamiento económico financiero
+B) documento simple de autorización del gasto
+C) documento de retención de crédito
+D) acumulación de autorización y compromiso
+Clave para después del intento · C · RC → documento de retención de crédito
+
+C1-T34-033 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. documento de retención de crédito
+2. comprobación continuada de funcionamiento económico financiero
+A) Control financiero permanente · RC
+B) RC · AD
+C) RC · Control financiero permanente
+D) A · Control financiero permanente
+Clave para después del intento · C · RC → documento de retención de crédito · Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+
+C1-T34-034 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• documento de retención de crédito
+• documento simple de autorización del gasto
+A) Aprobación · A
+B) RC · A
+C) RC · Control financiero permanente
+D) Control financiero permanente · Aprobación
+Clave para después del intento · B · RC → documento de retención de crédito · A → documento simple de autorización del gasto
+
+C1-T34-035 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A · Aprobación · Control financiero permanente · RC
+A) RC → acumulación de autorización y compromiso
+B) Aprobación → fase inicial que autoriza el gasto reservando crédito
+C) Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+D) A → documento simple de autorización del gasto
+Clave para después del intento · A · RC → documento de retención de crédito · AD → acumulación de autorización y compromiso
+
+C1-T34-036 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+A · AD · Control financiero permanente · RC
+A) Control financiero permanente → documento simple de autorización del gasto
+B) A → acumulación de autorización y compromiso
+C) AD → comprobación continuada de funcionamiento económico financiero
+D) RC → documento de retención de crédito
+Clave para después del intento · D · RC → documento de retención de crédito · Control financiero permanente → comprobación continuada de funcionamiento económico financiero · A → documento simple de autorización del gasto · AD → acumulación de autorización y compromiso
+
+C1-T34-037 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+fase inicial que autoriza el gasto reservando crédito
+A) Compromiso
+B) Auditoría pública
+C) D
+D) Aprobación
+Clave para después del intento · D · Aprobación → fase inicial que autoriza el gasto reservando crédito
+
+C1-T34-038 · Ejecución del gasto · ¿Qué corresponde a «Aprobación»?
+A) verificación posterior y sistemática mediante procedimientos selectivos de revisión
+B) documento simple de compromiso de gasto
+C) fase inicial que autoriza el gasto reservando crédito
+D) acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+Clave para después del intento · C · Aprobación → fase inicial que autoriza el gasto reservando crédito
+
+C1-T34-039 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. fase inicial que autoriza el gasto reservando crédito
+2. verificación posterior y sistemática mediante procedimientos selectivos de revisión
+A) Auditoría pública · Aprobación
+B) Aprobación · Auditoría pública
+C) Aprobación · ADOK
+D) D · Auditoría pública
+Clave para después del intento · B · Aprobación → fase inicial que autoriza el gasto reservando crédito · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+
+C1-T34-040 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• fase inicial que autoriza el gasto reservando crédito
+• documento simple de compromiso de gasto
+A) Aprobación · D
+B) Compromiso · D
+C) Aprobación · Auditoría pública
+D) Auditoría pública · Compromiso
+Clave para después del intento · A · Aprobación → fase inicial que autoriza el gasto reservando crédito · D → documento simple de compromiso de gasto
+
+C1-T34-041 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Aprobación · Auditoría pública · Compromiso · D
+A) Aprobación → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+B) Compromiso → acto de ejecución que vincula frente a terceros
+C) Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+D) D → documento simple de compromiso de gasto
+Clave para después del intento · A · Aprobación → fase inicial que autoriza el gasto reservando crédito · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+
+C1-T34-042 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+ADOK · Aprobación · Auditoría pública · D
+A) Auditoría pública → documento simple de compromiso de gasto
+B) D → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+C) ADOK → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+D) Aprobación → fase inicial que autoriza el gasto reservando crédito
+Clave para después del intento · D · Aprobación → fase inicial que autoriza el gasto reservando crédito · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión · D → documento simple de compromiso de gasto · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+
+C1-T34-043 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+acto de ejecución que vincula frente a terceros
+A) Reconocimiento de la obligación
+B) IGAE
+C) Compromiso
+D) OK
+Clave para después del intento · C · Compromiso → acto de ejecución que vincula frente a terceros
+
+C1-T34-044 · Ejecución del gasto · ¿Qué corresponde a «Compromiso»?
+A) órgano encargado del control interno estatal
+B) acto de ejecución que vincula frente a terceros
+C) reconocimiento de obligación y propuesta de pago
+D) documento de retención de crédito
+Clave para después del intento · B · Compromiso → acto de ejecución que vincula frente a terceros
+
+C1-T34-045 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. acto de ejecución que vincula frente a terceros
+2. órgano encargado del control interno estatal
+A) IGAE · Compromiso
+B) Compromiso · IGAE
+C) Compromiso · RC
+D) OK · IGAE
+Clave para después del intento · B · Compromiso → acto de ejecución que vincula frente a terceros · IGAE → órgano encargado del control interno estatal
+
+C1-T34-046 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• acto de ejecución que vincula frente a terceros
+• reconocimiento de obligación y propuesta de pago
+A) Compromiso · OK
+B) Reconocimiento de la obligación · OK
+C) Compromiso · IGAE
+D) IGAE · Reconocimiento de la obligación
+Clave para después del intento · A · Compromiso → acto de ejecución que vincula frente a terceros · OK → reconocimiento de obligación y propuesta de pago
+
+C1-T34-047 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Compromiso · IGAE · OK · Reconocimiento de la obligación
+A) Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+B) IGAE → órgano encargado del control interno estatal
+C) OK → reconocimiento de obligación y propuesta de pago
+D) Compromiso → documento de retención de crédito
+Clave para después del intento · D · Compromiso → acto de ejecución que vincula frente a terceros · RC → documento de retención de crédito
+
+C1-T34-048 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+Compromiso · IGAE · OK · RC
+A) IGAE → reconocimiento de obligación y propuesta de pago
+B) OK → documento de retención de crédito
+C) Compromiso → acto de ejecución que vincula frente a terceros
+D) RC → órgano encargado del control interno estatal
+Clave para después del intento · C · Compromiso → acto de ejecución que vincula frente a terceros · IGAE → órgano encargado del control interno estatal · OK → reconocimiento de obligación y propuesta de pago · RC → documento de retención de crédito
+
+C1-T34-049 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+declaración de un crédito exigible contra la Hacienda
+A) Ordenación del pago
+B) Tribunal de Cuentas
+C) Reconocimiento de la obligación
+D) AD
+Clave para después del intento · C · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+
+C1-T34-050 · Ejecución del gasto · ¿Qué corresponde a «Reconocimiento de la obligación»?
+A) órgano supremo del control externo
+B) declaración de un crédito exigible contra la Hacienda
+C) acumulación de autorización y compromiso
+D) fase inicial que autoriza el gasto reservando crédito
+Clave para después del intento · B · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+
+C1-T34-051 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. declaración de un crédito exigible contra la Hacienda
+2. órgano supremo del control externo
+A) Reconocimiento de la obligación · Tribunal de Cuentas
+B) Tribunal de Cuentas · Reconocimiento de la obligación
+C) Reconocimiento de la obligación · Aprobación
+D) AD · Tribunal de Cuentas
+Clave para después del intento · A · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda · Tribunal de Cuentas → órgano supremo del control externo
+
+C1-T34-052 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• declaración de un crédito exigible contra la Hacienda
+• acumulación de autorización y compromiso
+A) Ordenación del pago · AD
+B) Reconocimiento de la obligación · Tribunal de Cuentas
+C) Tribunal de Cuentas · Ordenación del pago
+D) Reconocimiento de la obligación · AD
+Clave para después del intento · D · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda · AD → acumulación de autorización y compromiso
+
+C1-T34-053 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AD · Ordenación del pago · Reconocimiento de la obligación · Tribunal de Cuentas
+A) Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+B) Tribunal de Cuentas → órgano supremo del control externo
+C) AD → acumulación de autorización y compromiso
+D) Reconocimiento de la obligación → fase inicial que autoriza el gasto reservando crédito
+Clave para después del intento · D · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda · Aprobación → fase inicial que autoriza el gasto reservando crédito
+
+C1-T34-054 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+AD · Aprobación · Reconocimiento de la obligación · Tribunal de Cuentas
+A) Tribunal de Cuentas → acumulación de autorización y compromiso
+B) AD → fase inicial que autoriza el gasto reservando crédito
+C) Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+D) Aprobación → órgano supremo del control externo
+Clave para después del intento · C · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda · Tribunal de Cuentas → órgano supremo del control externo · AD → acumulación de autorización y compromiso · Aprobación → fase inicial que autoriza el gasto reservando crédito
+
+C1-T34-055 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+emisión de orden contra el Tesoro para atender obligación reconocida
+A) Pago material
+B) Ordenación del pago
+C) A
+D) ADOK
+Clave para después del intento · B · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+
+C1-T34-056 · Ejecución del gasto · ¿Qué corresponde a «Ordenación del pago»?
+A) emisión de orden contra el Tesoro para atender obligación reconocida
+B) documento simple de autorización del gasto
+C) acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+D) acto de ejecución que vincula frente a terceros
+Clave para después del intento · A · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+
+C1-T34-057 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. emisión de orden contra el Tesoro para atender obligación reconocida
+2. documento simple de autorización del gasto
+A) Ordenación del pago · A
+B) A · Ordenación del pago
+C) Ordenación del pago · Compromiso
+D) ADOK · A
+Clave para después del intento · A · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida · A → documento simple de autorización del gasto
+
+C1-T34-058 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• emisión de orden contra el Tesoro para atender obligación reconocida
+• acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+A) Pago material · ADOK
+B) Ordenación del pago · A
+C) A · Pago material
+D) Ordenación del pago · ADOK
+Clave para después del intento · D · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+
+C1-T34-059 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A · ADOK · Ordenación del pago · Pago material
+A) Pago material → salida efectiva de fondos para extinguir la deuda
+B) A → documento simple de autorización del gasto
+C) Ordenación del pago → acto de ejecución que vincula frente a terceros
+D) ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+Clave para después del intento · C · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida · Compromiso → acto de ejecución que vincula frente a terceros
+
+C1-T34-060 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+A · ADOK · Compromiso · Ordenación del pago
+A) A → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+B) Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+C) ADOK → acto de ejecución que vincula frente a terceros
+D) Compromiso → documento simple de autorización del gasto
+Clave para después del intento · B · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida · A → documento simple de autorización del gasto · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago · Compromiso → acto de ejecución que vincula frente a terceros
+
+C1-T34-061 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+salida efectiva de fondos para extinguir la deuda
+A) Función interventora
+B) Pago material
+C) D
+D) RC
+Clave para después del intento · B · Pago material → salida efectiva de fondos para extinguir la deuda
+
+C1-T34-062 · Ejecución del gasto · ¿Qué corresponde a «Pago material»?
+A) salida efectiva de fondos para extinguir la deuda
+B) documento simple de compromiso de gasto
+C) documento de retención de crédito
+D) declaración de un crédito exigible contra la Hacienda
+Clave para después del intento · A · Pago material → salida efectiva de fondos para extinguir la deuda
+
+C1-T34-063 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. salida efectiva de fondos para extinguir la deuda
+2. documento simple de compromiso de gasto
+A) D · Pago material
+B) Pago material · Reconocimiento de la obligación
+C) RC · D
+D) Pago material · D
+Clave para después del intento · D · Pago material → salida efectiva de fondos para extinguir la deuda · D → documento simple de compromiso de gasto
+
+C1-T34-064 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• salida efectiva de fondos para extinguir la deuda
+• documento de retención de crédito
+A) Función interventora · RC
+B) Pago material · D
+C) Pago material · RC
+D) D · Función interventora
+Clave para después del intento · C · Pago material → salida efectiva de fondos para extinguir la deuda · RC → documento de retención de crédito
+
+C1-T34-065 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+D · Función interventora · Pago material · RC
+A) Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+B) D → documento simple de compromiso de gasto
+C) Pago material → declaración de un crédito exigible contra la Hacienda
+D) RC → documento de retención de crédito
+Clave para después del intento · C · Pago material → salida efectiva de fondos para extinguir la deuda · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+
+C1-T34-066 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+D · Pago material · RC · Reconocimiento de la obligación
+A) D → documento de retención de crédito
+B) Pago material → salida efectiva de fondos para extinguir la deuda
+C) RC → declaración de un crédito exigible contra la Hacienda
+D) Reconocimiento de la obligación → documento simple de compromiso de gasto
+Clave para después del intento · B · Pago material → salida efectiva de fondos para extinguir la deuda · D → documento simple de compromiso de gasto · RC → documento de retención de crédito · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+
+C1-T34-067 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+control de legalidad sobre actos antes de su aprobación cuando procede
+A) Función interventora
+B) Control financiero permanente
+C) OK
+D) Aprobación
+Clave para después del intento · A · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+
+C1-T34-068 · Ejecución del gasto · ¿Qué corresponde a «Función interventora»?
+A) reconocimiento de obligación y propuesta de pago
+B) fase inicial que autoriza el gasto reservando crédito
+C) emisión de orden contra el Tesoro para atender obligación reconocida
+D) control de legalidad sobre actos antes de su aprobación cuando procede
+Clave para después del intento · D · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+
+C1-T34-069 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. control de legalidad sobre actos antes de su aprobación cuando procede
+2. reconocimiento de obligación y propuesta de pago
+A) OK · Función interventora
+B) Función interventora · Ordenación del pago
+C) Aprobación · OK
+D) Función interventora · OK
+Clave para después del intento · D · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede · OK → reconocimiento de obligación y propuesta de pago
+
+C1-T34-070 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• control de legalidad sobre actos antes de su aprobación cuando procede
+• fase inicial que autoriza el gasto reservando crédito
+A) Control financiero permanente · Aprobación
+B) Función interventora · OK
+C) Función interventora · Aprobación
+D) OK · Control financiero permanente
+Clave para después del intento · C · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede · Aprobación → fase inicial que autoriza el gasto reservando crédito
+
+C1-T34-071 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+Aprobación · Control financiero permanente · Función interventora · OK
+A) Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+B) Función interventora → emisión de orden contra el Tesoro para atender obligación reconocida
+C) OK → reconocimiento de obligación y propuesta de pago
+D) Aprobación → fase inicial que autoriza el gasto reservando crédito
+Clave para después del intento · B · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+
+C1-T34-072 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+Aprobación · Función interventora · OK · Ordenación del pago
+A) Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+B) OK → fase inicial que autoriza el gasto reservando crédito
+C) Aprobación → emisión de orden contra el Tesoro para atender obligación reconocida
+D) Ordenación del pago → reconocimiento de obligación y propuesta de pago
+Clave para después del intento · A · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede · OK → reconocimiento de obligación y propuesta de pago · Aprobación → fase inicial que autoriza el gasto reservando crédito · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+
+C1-T34-073 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+comprobación continuada de funcionamiento económico financiero
+A) Control financiero permanente
+B) Auditoría pública
+C) AD
+D) Compromiso
+Clave para después del intento · A · Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+
+C1-T34-074 · Ejecución del gasto · ¿Qué corresponde a «Control financiero permanente»?
+A) acumulación de autorización y compromiso
+B) acto de ejecución que vincula frente a terceros
+C) salida efectiva de fondos para extinguir la deuda
+D) comprobación continuada de funcionamiento económico financiero
+Clave para después del intento · D · Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+
+C1-T34-075 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. comprobación continuada de funcionamiento económico financiero
+2. acumulación de autorización y compromiso
+A) AD · Control financiero permanente
+B) Control financiero permanente · Pago material
+C) Control financiero permanente · AD
+D) Compromiso · AD
+Clave para después del intento · C · Control financiero permanente → comprobación continuada de funcionamiento económico financiero · AD → acumulación de autorización y compromiso
+
+C1-T34-076 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• comprobación continuada de funcionamiento económico financiero
+• acto de ejecución que vincula frente a terceros
+A) Auditoría pública · Compromiso
+B) Control financiero permanente · Compromiso
+C) Control financiero permanente · AD
+D) AD · Auditoría pública
+Clave para después del intento · B · Control financiero permanente → comprobación continuada de funcionamiento económico financiero · Compromiso → acto de ejecución que vincula frente a terceros
+
+C1-T34-077 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+AD · Auditoría pública · Compromiso · Control financiero permanente
+A) Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+B) Control financiero permanente → salida efectiva de fondos para extinguir la deuda
+C) AD → acumulación de autorización y compromiso
+D) Compromiso → acto de ejecución que vincula frente a terceros
+Clave para después del intento · B · Control financiero permanente → comprobación continuada de funcionamiento económico financiero · Pago material → salida efectiva de fondos para extinguir la deuda
+
+C1-T34-078 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+AD · Compromiso · Control financiero permanente · Pago material
+A) Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+B) AD → acto de ejecución que vincula frente a terceros
+C) Compromiso → salida efectiva de fondos para extinguir la deuda
+D) Pago material → acumulación de autorización y compromiso
+Clave para después del intento · A · Control financiero permanente → comprobación continuada de funcionamiento económico financiero · AD → acumulación de autorización y compromiso · Compromiso → acto de ejecución que vincula frente a terceros · Pago material → salida efectiva de fondos para extinguir la deuda
+
+C1-T34-079 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+verificación posterior y sistemática mediante procedimientos selectivos de revisión
+A) IGAE
+B) ADOK
+C) Reconocimiento de la obligación
+D) Auditoría pública
+Clave para después del intento · D · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+
+C1-T34-080 · Ejecución del gasto · ¿Qué corresponde a «Auditoría pública»?
+A) acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+B) declaración de un crédito exigible contra la Hacienda
+C) verificación posterior y sistemática mediante procedimientos selectivos de revisión
+D) control de legalidad sobre actos antes de su aprobación cuando procede
+Clave para después del intento · C · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+
+C1-T34-081 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. verificación posterior y sistemática mediante procedimientos selectivos de revisión
+2. acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+A) ADOK · Auditoría pública
+B) Auditoría pública · Función interventora
+C) Auditoría pública · ADOK
+D) Reconocimiento de la obligación · ADOK
+Clave para después del intento · C · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+
+C1-T34-082 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• verificación posterior y sistemática mediante procedimientos selectivos de revisión
+• declaración de un crédito exigible contra la Hacienda
+A) IGAE · Reconocimiento de la obligación
+B) Auditoría pública · Reconocimiento de la obligación
+C) Auditoría pública · ADOK
+D) ADOK · IGAE
+Clave para después del intento · B · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+
+C1-T34-083 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+ADOK · Auditoría pública · IGAE · Reconocimiento de la obligación
+A) Auditoría pública → control de legalidad sobre actos antes de su aprobación cuando procede
+B) IGAE → órgano encargado del control interno estatal
+C) ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+D) Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda
+Clave para después del intento · A · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+
+C1-T34-084 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+ADOK · Auditoría pública · Función interventora · Reconocimiento de la obligación
+A) ADOK → declaración de un crédito exigible contra la Hacienda
+B) Reconocimiento de la obligación → control de legalidad sobre actos antes de su aprobación cuando procede
+C) Función interventora → acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+D) Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+Clave para después del intento · D · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago · Reconocimiento de la obligación → declaración de un crédito exigible contra la Hacienda · Función interventora → control de legalidad sobre actos antes de su aprobación cuando procede
+
+C1-T34-085 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+órgano encargado del control interno estatal
+A) Tribunal de Cuentas
+B) RC
+C) Ordenación del pago
+D) IGAE
+Clave para después del intento · D · IGAE → órgano encargado del control interno estatal
+
+C1-T34-086 · Ejecución del gasto · ¿Qué corresponde a «IGAE»?
+A) documento de retención de crédito
+B) emisión de orden contra el Tesoro para atender obligación reconocida
+C) órgano encargado del control interno estatal
+D) comprobación continuada de funcionamiento económico financiero
+Clave para después del intento · C · IGAE → órgano encargado del control interno estatal
+
+C1-T34-087 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. órgano encargado del control interno estatal
+2. documento de retención de crédito
+A) RC · IGAE
+B) IGAE · RC
+C) IGAE · Control financiero permanente
+D) Ordenación del pago · RC
+Clave para después del intento · B · IGAE → órgano encargado del control interno estatal · RC → documento de retención de crédito
+
+C1-T34-088 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• órgano encargado del control interno estatal
+• emisión de orden contra el Tesoro para atender obligación reconocida
+A) IGAE · Ordenación del pago
+B) Tribunal de Cuentas · Ordenación del pago
+C) IGAE · RC
+D) RC · Tribunal de Cuentas
+Clave para después del intento · A · IGAE → órgano encargado del control interno estatal · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+
+C1-T34-089 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+IGAE · Ordenación del pago · RC · Tribunal de Cuentas
+A) IGAE → comprobación continuada de funcionamiento económico financiero
+B) Tribunal de Cuentas → órgano supremo del control externo
+C) RC → documento de retención de crédito
+D) Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida
+Clave para después del intento · A · IGAE → órgano encargado del control interno estatal · Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+
+C1-T34-090 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+Control financiero permanente · IGAE · Ordenación del pago · RC
+A) RC → emisión de orden contra el Tesoro para atender obligación reconocida
+B) Ordenación del pago → comprobación continuada de funcionamiento económico financiero
+C) Control financiero permanente → documento de retención de crédito
+D) IGAE → órgano encargado del control interno estatal
+Clave para después del intento · D · IGAE → órgano encargado del control interno estatal · RC → documento de retención de crédito · Ordenación del pago → emisión de orden contra el Tesoro para atender obligación reconocida · Control financiero permanente → comprobación continuada de funcionamiento económico financiero
+
+C1-T34-091 · Ejecución del gasto · ¿Qué opción corresponde a esta descripción?
+órgano supremo del control externo
+A) A
+B) Aprobación
+C) Tribunal de Cuentas
+D) Pago material
+Clave para después del intento · C · Tribunal de Cuentas → órgano supremo del control externo
+
+C1-T34-092 · Ejecución del gasto · ¿Qué corresponde a «Tribunal de Cuentas»?
+A) fase inicial que autoriza el gasto reservando crédito
+B) órgano supremo del control externo
+C) salida efectiva de fondos para extinguir la deuda
+D) verificación posterior y sistemática mediante procedimientos selectivos de revisión
+Clave para después del intento · B · Tribunal de Cuentas → órgano supremo del control externo
+
+C1-T34-093 · Ejecución del gasto · Identifica en este orden los dos elementos.
+1. órgano supremo del control externo
+2. fase inicial que autoriza el gasto reservando crédito
+A) Aprobación · Tribunal de Cuentas
+B) Tribunal de Cuentas · Aprobación
+C) Tribunal de Cuentas · Auditoría pública
+D) Pago material · Aprobación
+Clave para después del intento · B · Tribunal de Cuentas → órgano supremo del control externo · Aprobación → fase inicial que autoriza el gasto reservando crédito
+
+C1-T34-094 · Ejecución del gasto · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• órgano supremo del control externo
+• salida efectiva de fondos para extinguir la deuda
+A) Tribunal de Cuentas · Pago material
+B) A · Pago material
+C) Tribunal de Cuentas · Aprobación
+D) Aprobación · A
+Clave para después del intento · A · Tribunal de Cuentas → órgano supremo del control externo · Pago material → salida efectiva de fondos para extinguir la deuda
+
+C1-T34-095 · Ejecución del gasto · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A · Aprobación · Pago material · Tribunal de Cuentas
+A) A → documento simple de autorización del gasto
+B) Aprobación → fase inicial que autoriza el gasto reservando crédito
+C) Pago material → salida efectiva de fondos para extinguir la deuda
+D) Tribunal de Cuentas → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+Clave para después del intento · D · Tribunal de Cuentas → órgano supremo del control externo · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+
+C1-T34-096 · Ejecución del gasto · Selecciona la única correspondencia correcta.
+Aprobación · Auditoría pública · Pago material · Tribunal de Cuentas
+A) Aprobación → salida efectiva de fondos para extinguir la deuda
+B) Pago material → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+C) Tribunal de Cuentas → órgano supremo del control externo
+D) Auditoría pública → fase inicial que autoriza el gasto reservando crédito
+Clave para después del intento · C · Tribunal de Cuentas → órgano supremo del control externo · Aprobación → fase inicial que autoriza el gasto reservando crédito · Pago material → salida efectiva de fondos para extinguir la deuda · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión
+
+C1-T34-097 · Ejecución del gasto · Ordena los conceptos según estas tres pistas.
+1. acumulación de autorización, compromiso, reconocimiento y propuesta de pago
+2. comprobación continuada de funcionamiento económico financiero
+3. documento simple de autorización del gasto
+A) A · Control financiero permanente · ADOK
+B) ADOK · A · Control financiero permanente
+C) ADOK · Control financiero permanente · A
+D) ADOK · Reconocimiento de la obligación · A
+Clave para después del intento · C · ADOK → acumulación de autorización, compromiso, reconocimiento y propuesta de pago · Control financiero permanente → comprobación continuada de funcionamiento económico financiero · A → documento simple de autorización del gasto
+
+C1-T34-098 · Ejecución del gasto · Ordena los conceptos según estas tres pistas.
+1. documento de retención de crédito
+2. verificación posterior y sistemática mediante procedimientos selectivos de revisión
+3. documento simple de compromiso de gasto
+A) D · Auditoría pública · RC
+B) RC · Auditoría pública · D
+C) RC · D · Auditoría pública
+D) RC · Ordenación del pago · D
+Clave para después del intento · B · RC → documento de retención de crédito · Auditoría pública → verificación posterior y sistemática mediante procedimientos selectivos de revisión · D → documento simple de compromiso de gasto
+
+C1-T34-099 · Ejecución del gasto · Ordena los conceptos según estas tres pistas.
+1. fase inicial que autoriza el gasto reservando crédito
+2. órgano encargado del control interno estatal
+3. reconocimiento de obligación y propuesta de pago
+A) Aprobación · IGAE · OK
+B) OK · IGAE · Aprobación
+C) Aprobación · OK · IGAE
+D) Aprobación · Pago material · OK
+Clave para después del intento · A · Aprobación → fase inicial que autoriza el gasto reservando crédito · IGAE → órgano encargado del control interno estatal · OK → reconocimiento de obligación y propuesta de pago
+
+C1-T34-100 · Ejecución del gasto · Ordena los conceptos según estas tres pistas.
+1. acto de ejecución que vincula frente a terceros
+2. órgano supremo del control externo
+3. acumulación de autorización y compromiso
+A) AD · Tribunal de Cuentas · Compromiso
+B) Compromiso · AD · Tribunal de Cuentas
+C) Compromiso · Función interventora · AD
+D) Compromiso · Tribunal de Cuentas · AD
+Clave para después del intento · D · Compromiso → acto de ejecución que vincula frente a terceros · Tribunal de Cuentas → órgano supremo del control externo · AD → acumulación de autorización y compromiso
+
+Fuentes del tema
+
+Ley 47/2003 · art. 73 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73
+
+Ley 47/2003 · art. 74 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a74
+
+Ley 47/2003 · art. 75 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a75
+
+Ley 47/2003 · art. 140 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140
+
+Ley 47/2003 · art. 141 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a141
+
+Ley 47/2003 · art. 142 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a142
+
+Ley 47/2003 · art. 143 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a143
+
+Ley 47/2003 · art. 144 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a144
+
+Ley 47/2003 · art. 145 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a145
+
+Ley 47/2003 · art. 146 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a146
+
+Ley 47/2003 · art. 147 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a147
+
+Ley 47/2003 · art. 148 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a148
+
+Ley 47/2003 · art. 149 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a149
+
+Ley 47/2003 · art. 150 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a150
+
+Ley 47/2003 · art. 151 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a151
+
+Ley 47/2003 · art. 152 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a152
+
+Ley 47/2003 · art. 153 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a153
+
+Ley 47/2003 · art. 154 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a154
+
+Ley 47/2003 · art. 155 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a155
+
+Ley 47/2003 · art. 156 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a156
+
+Ley 47/2003 · art. 157 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a157
+
+Ley 47/2003 · art. 158 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a158
+
+Ley 47/2003 · art. 159 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a159
+
+Ley 47/2003 · art. 160 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a160
+
+Ley 47/2003 · art. 161 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a161
+
+Ley 47/2003 · art. 162 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a162
+
+Ley 47/2003 · art. 163 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a163
+
+Ley 47/2003 · art. 164 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a164
+
+Ley 47/2003 · art. 165 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a165
+
+Ley 47/2003 · art. 166 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a166
+
+Ley 47/2003 · art. 167 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a167
+
+Ley 47/2003 · art. 168 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a168
+
+Ley 47/2003 · art. 169 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a169
+
+Ley 47/2003 · art. 170 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a170
+
+Ley 47/2003 · art. 171 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a171
+
+Ley 47/2003 · art. 172 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a172
+
+Ley 47/2003 · art. 173 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a173
+
+Ley 47/2003 · art. 174 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a174
+
+Ley 47/2003 · art. 175 https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a175
+
+Constitución · art. 136 https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136
+
+Orden de 1 de febrero de 1996 · Operatoria contable https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla1

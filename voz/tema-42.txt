@@ -1,0 +1,870 @@
+Tema 42 · Excel 365
+
+ExamUp · Administrativo del Estado C1 · Tutoría oral en español
+Material de estudio generado. No es un examen oficial. Los enlaces de referencia corresponden al tema. Verifica la legislación vigente en el BOE antes de afirmar plazos, excepciones o cambios. Si falta acceso, indica la limitación.
+Para una sesión oral, pregunta qué tema y cuánto tiempo tiene la persona si todavía no lo ha indicado. Explica una idea con un ejemplo breve. Haz una sola pregunta y espera la respuesta. Empieza sin opciones y ofrece las cuatro si te las piden. Acepta respuestas expresadas con otras palabras. No reveles la clave antes del intento. Si la transcripción es ambigua, pide confirmación. Explica el acierto o el error en lenguaje sencillo. Alterna conceptos y vuelve a preguntar los fallos después de dos preguntas. Termina con los ID practicados, aciertos, errores y próximo punto de repaso. No afirmes que has guardado el progreso en ExamUp. Los ID permiten abrir https://examup.eu/#q=ID.
+
+
+Excel 365 · funciones y referencias
+
+SUMA:agrega valores numéricos de los argumentos
+
+PROMEDIO:calcula la media aritmética
+
+MEDIANA:devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+MAX:obtiene el mayor valor numérico
+
+MIN:obtiene el menor valor numérico
+
+CONTAR:cuenta las celdas que contienen números en un rango
+
+CONTARA:cuenta las celdas no vacías incluso con texto
+
+CONTAR.SI:cuenta celdas que cumplen un criterio indicado
+
+SUMAR.SI:suma valores según un criterio
+
+SI:devuelve uno de dos resultados según una condición
+
+Y:devuelve verdadero solo si todas las condiciones son verdaderas
+
+O:devuelve verdadero si al menos una condición es verdadera
+
+$A$1:columna A y fila 1 fijas al copiar
+
+A$1:fila 1 fija y columna relativa
+
+$A1:columna A fija y fila relativa
+
+A1:columna y fila relativas en la referencia simple indicada
+
+Práctica oral
+
+C1-T42-001 · ¿Qué opción corresponde a esta descripción?
+agrega valores numéricos de los argumentos
+A) MAX
+B) CONTAR.SI
+C) SUMA
+D) O
+Clave para después del intento · C · SUMA → agrega valores numéricos de los argumentos
+
+C1-T42-002 · Excel 365 · ¿Qué corresponde a «SUMA»?
+A) cuenta celdas que cumplen un criterio indicado
+B) agrega valores numéricos de los argumentos
+C) devuelve verdadero si al menos una condición es verdadera
+D) columna A fija y fila relativa
+Clave para después del intento · B · SUMA → agrega valores numéricos de los argumentos
+
+C1-T42-003 · Identifica en este orden los dos elementos.
+1. agrega valores numéricos de los argumentos
+2. cuenta celdas que cumplen un criterio indicado
+A) SUMA · CONTAR.SI
+B) CONTAR.SI · SUMA
+C) SUMA · $A1
+D) O · CONTAR.SI
+Clave para después del intento · A · SUMA → agrega valores numéricos de los argumentos · CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+
+C1-T42-004 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• agrega valores numéricos de los argumentos
+• devuelve verdadero si al menos una condición es verdadera
+A) MAX · O
+B) SUMA · CONTAR.SI
+C) CONTAR.SI · MAX
+D) SUMA · O
+Clave para después del intento · D · SUMA → agrega valores numéricos de los argumentos · O → devuelve verdadero si al menos una condición es verdadera
+
+C1-T42-005 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+CONTAR.SI · MAX · O · SUMA
+A) MAX → obtiene el mayor valor numérico
+B) CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+C) O → devuelve verdadero si al menos una condición es verdadera
+D) SUMA → columna A fija y fila relativa
+Clave para después del intento · D · SUMA → agrega valores numéricos de los argumentos · $A1 → columna A fija y fila relativa
+
+C1-T42-006 · Selecciona la única correspondencia correcta.
+$A1 · CONTAR.SI · O · SUMA
+A) CONTAR.SI → devuelve verdadero si al menos una condición es verdadera
+B) O → columna A fija y fila relativa
+C) SUMA → agrega valores numéricos de los argumentos
+D) $A1 → cuenta celdas que cumplen un criterio indicado
+Clave para después del intento · C · SUMA → agrega valores numéricos de los argumentos · CONTAR.SI → cuenta celdas que cumplen un criterio indicado · O → devuelve verdadero si al menos una condición es verdadera · $A1 → columna A fija y fila relativa
+
+C1-T42-007 · ¿Qué opción corresponde a esta descripción?
+calcula la media aritmética
+A) MIN
+B) PROMEDIO
+C) SUMAR.SI
+D) $A$1
+Clave para después del intento · B · PROMEDIO → calcula la media aritmética
+
+C1-T42-008 · Excel 365 · ¿Qué corresponde a «PROMEDIO»?
+A) calcula la media aritmética
+B) suma valores según un criterio
+C) columna A y fila 1 fijas al copiar
+D) columna y fila relativas en la referencia simple indicada
+Clave para después del intento · A · PROMEDIO → calcula la media aritmética
+
+C1-T42-009 · Identifica en este orden los dos elementos.
+1. calcula la media aritmética
+2. suma valores según un criterio
+A) PROMEDIO · SUMAR.SI
+B) SUMAR.SI · PROMEDIO
+C) PROMEDIO · A1
+D) $A$1 · SUMAR.SI
+Clave para después del intento · A · PROMEDIO → calcula la media aritmética · SUMAR.SI → suma valores según un criterio
+
+C1-T42-010 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• calcula la media aritmética
+• columna A y fila 1 fijas al copiar
+A) MIN · $A$1
+B) PROMEDIO · SUMAR.SI
+C) SUMAR.SI · MIN
+D) PROMEDIO · $A$1
+Clave para después del intento · D · PROMEDIO → calcula la media aritmética · $A$1 → columna A y fila 1 fijas al copiar
+
+C1-T42-011 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A$1 · MIN · PROMEDIO · SUMAR.SI
+A) MIN → obtiene el menor valor numérico
+B) SUMAR.SI → suma valores según un criterio
+C) PROMEDIO → columna y fila relativas en la referencia simple indicada
+D) $A$1 → columna A y fila 1 fijas al copiar
+Clave para después del intento · C · PROMEDIO → calcula la media aritmética · A1 → columna y fila relativas en la referencia simple indicada
+
+C1-T42-012 · Selecciona la única correspondencia correcta.
+$A$1 · A1 · PROMEDIO · SUMAR.SI
+A) SUMAR.SI → columna A y fila 1 fijas al copiar
+B) PROMEDIO → calcula la media aritmética
+C) $A$1 → columna y fila relativas en la referencia simple indicada
+D) A1 → suma valores según un criterio
+Clave para después del intento · B · PROMEDIO → calcula la media aritmética · SUMAR.SI → suma valores según un criterio · $A$1 → columna A y fila 1 fijas al copiar · A1 → columna y fila relativas en la referencia simple indicada
+
+C1-T42-013 · ¿Qué opción corresponde a esta descripción?
+devuelve el valor central de los datos ordenados o la media de los dos centrales
+A) CONTAR
+B) MEDIANA
+C) SI
+D) A$1
+Clave para después del intento · B · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+C1-T42-014 · Excel 365 · ¿Qué corresponde a «MEDIANA»?
+A) devuelve el valor central de los datos ordenados o la media de los dos centrales
+B) devuelve uno de dos resultados según una condición
+C) fila 1 fija y columna relativa
+D) agrega valores numéricos de los argumentos
+Clave para después del intento · A · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+C1-T42-015 · Identifica en este orden los dos elementos.
+1. devuelve el valor central de los datos ordenados o la media de los dos centrales
+2. devuelve uno de dos resultados según una condición
+A) SI · MEDIANA
+B) MEDIANA · SUMA
+C) A$1 · SI
+D) MEDIANA · SI
+Clave para después del intento · D · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales · SI → devuelve uno de dos resultados según una condición
+
+C1-T42-016 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• devuelve el valor central de los datos ordenados o la media de los dos centrales
+• fila 1 fija y columna relativa
+A) CONTAR · A$1
+B) MEDIANA · SI
+C) MEDIANA · A$1
+D) SI · CONTAR
+Clave para después del intento · C · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales · A$1 → fila 1 fija y columna relativa
+
+C1-T42-017 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A$1 · CONTAR · MEDIANA · SI
+A) CONTAR → cuenta las celdas que contienen números en un rango
+B) SI → devuelve uno de dos resultados según una condición
+C) MEDIANA → agrega valores numéricos de los argumentos
+D) A$1 → fila 1 fija y columna relativa
+Clave para después del intento · C · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales · SUMA → agrega valores numéricos de los argumentos
+
+C1-T42-018 · Selecciona la única correspondencia correcta.
+A$1 · MEDIANA · SI · SUMA
+A) SI → fila 1 fija y columna relativa
+B) MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+C) A$1 → agrega valores numéricos de los argumentos
+D) SUMA → devuelve uno de dos resultados según una condición
+Clave para después del intento · B · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales · SI → devuelve uno de dos resultados según una condición · A$1 → fila 1 fija y columna relativa · SUMA → agrega valores numéricos de los argumentos
+
+C1-T42-019 · ¿Qué opción corresponde a esta descripción?
+obtiene el mayor valor numérico
+A) MAX
+B) CONTARA
+C) Y
+D) $A1
+Clave para después del intento · A · MAX → obtiene el mayor valor numérico
+
+C1-T42-020 · Excel 365 · ¿Qué corresponde a «MAX»?
+A) devuelve verdadero solo si todas las condiciones son verdaderas
+B) columna A fija y fila relativa
+C) calcula la media aritmética
+D) obtiene el mayor valor numérico
+Clave para después del intento · D · MAX → obtiene el mayor valor numérico
+
+C1-T42-021 · Identifica en este orden los dos elementos.
+1. obtiene el mayor valor numérico
+2. devuelve verdadero solo si todas las condiciones son verdaderas
+A) Y · MAX
+B) MAX · PROMEDIO
+C) $A1 · Y
+D) MAX · Y
+Clave para después del intento · D · MAX → obtiene el mayor valor numérico · Y → devuelve verdadero solo si todas las condiciones son verdaderas
+
+C1-T42-022 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• obtiene el mayor valor numérico
+• columna A fija y fila relativa
+A) CONTARA · $A1
+B) MAX · Y
+C) MAX · $A1
+D) Y · CONTARA
+Clave para después del intento · C · MAX → obtiene el mayor valor numérico · $A1 → columna A fija y fila relativa
+
+C1-T42-023 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A1 · CONTARA · MAX · Y
+A) CONTARA → cuenta las celdas no vacías incluso con texto
+B) MAX → calcula la media aritmética
+C) Y → devuelve verdadero solo si todas las condiciones son verdaderas
+D) $A1 → columna A fija y fila relativa
+Clave para después del intento · B · MAX → obtiene el mayor valor numérico · PROMEDIO → calcula la media aritmética
+
+C1-T42-024 · Selecciona la única correspondencia correcta.
+$A1 · MAX · PROMEDIO · Y
+A) MAX → obtiene el mayor valor numérico
+B) Y → columna A fija y fila relativa
+C) $A1 → calcula la media aritmética
+D) PROMEDIO → devuelve verdadero solo si todas las condiciones son verdaderas
+Clave para después del intento · A · MAX → obtiene el mayor valor numérico · Y → devuelve verdadero solo si todas las condiciones son verdaderas · $A1 → columna A fija y fila relativa · PROMEDIO → calcula la media aritmética
+
+C1-T42-025 · ¿Qué opción corresponde a esta descripción?
+obtiene el menor valor numérico
+A) MIN
+B) CONTAR.SI
+C) O
+D) A1
+Clave para después del intento · A · MIN → obtiene el menor valor numérico
+
+C1-T42-026 · Excel 365 · ¿Qué corresponde a «MIN»?
+A) devuelve verdadero si al menos una condición es verdadera
+B) columna y fila relativas en la referencia simple indicada
+C) devuelve el valor central de los datos ordenados o la media de los dos centrales
+D) obtiene el menor valor numérico
+Clave para después del intento · D · MIN → obtiene el menor valor numérico
+
+C1-T42-027 · Identifica en este orden los dos elementos.
+1. obtiene el menor valor numérico
+2. devuelve verdadero si al menos una condición es verdadera
+A) O · MIN
+B) MIN · MEDIANA
+C) MIN · O
+D) A1 · O
+Clave para después del intento · C · MIN → obtiene el menor valor numérico · O → devuelve verdadero si al menos una condición es verdadera
+
+C1-T42-028 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• obtiene el menor valor numérico
+• columna y fila relativas en la referencia simple indicada
+A) CONTAR.SI · A1
+B) MIN · A1
+C) MIN · O
+D) O · CONTAR.SI
+Clave para después del intento · B · MIN → obtiene el menor valor numérico · A1 → columna y fila relativas en la referencia simple indicada
+
+C1-T42-029 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A1 · CONTAR.SI · MIN · O
+A) CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+B) MIN → devuelve el valor central de los datos ordenados o la media de los dos centrales
+C) O → devuelve verdadero si al menos una condición es verdadera
+D) A1 → columna y fila relativas en la referencia simple indicada
+Clave para después del intento · B · MIN → obtiene el menor valor numérico · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+C1-T42-030 · Selecciona la única correspondencia correcta.
+A1 · MEDIANA · MIN · O
+A) MIN → obtiene el menor valor numérico
+B) O → columna y fila relativas en la referencia simple indicada
+C) A1 → devuelve el valor central de los datos ordenados o la media de los dos centrales
+D) MEDIANA → devuelve verdadero si al menos una condición es verdadera
+Clave para después del intento · A · MIN → obtiene el menor valor numérico · O → devuelve verdadero si al menos una condición es verdadera · A1 → columna y fila relativas en la referencia simple indicada · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+C1-T42-031 · ¿Qué opción corresponde a esta descripción?
+cuenta las celdas que contienen números en un rango
+A) SUMAR.SI
+B) $A$1
+C) SUMA
+D) CONTAR
+Clave para después del intento · D · CONTAR → cuenta las celdas que contienen números en un rango
+
+C1-T42-032 · Excel 365 · ¿Qué corresponde a «CONTAR»?
+A) columna A y fila 1 fijas al copiar
+B) agrega valores numéricos de los argumentos
+C) cuenta las celdas que contienen números en un rango
+D) obtiene el mayor valor numérico
+Clave para después del intento · C · CONTAR → cuenta las celdas que contienen números en un rango
+
+C1-T42-033 · Identifica en este orden los dos elementos.
+1. cuenta las celdas que contienen números en un rango
+2. columna A y fila 1 fijas al copiar
+A) $A$1 · CONTAR
+B) CONTAR · MAX
+C) CONTAR · $A$1
+D) SUMA · $A$1
+Clave para después del intento · C · CONTAR → cuenta las celdas que contienen números en un rango · $A$1 → columna A y fila 1 fijas al copiar
+
+C1-T42-034 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cuenta las celdas que contienen números en un rango
+• agrega valores numéricos de los argumentos
+A) SUMAR.SI · SUMA
+B) CONTAR · SUMA
+C) CONTAR · $A$1
+D) $A$1 · SUMAR.SI
+Clave para después del intento · B · CONTAR → cuenta las celdas que contienen números en un rango · SUMA → agrega valores numéricos de los argumentos
+
+C1-T42-035 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A$1 · CONTAR · SUMA · SUMAR.SI
+A) CONTAR → obtiene el mayor valor numérico
+B) SUMAR.SI → suma valores según un criterio
+C) $A$1 → columna A y fila 1 fijas al copiar
+D) SUMA → agrega valores numéricos de los argumentos
+Clave para después del intento · A · CONTAR → cuenta las celdas que contienen números en un rango · MAX → obtiene el mayor valor numérico
+
+C1-T42-036 · Selecciona la única correspondencia correcta.
+$A$1 · CONTAR · MAX · SUMA
+A) $A$1 → agrega valores numéricos de los argumentos
+B) SUMA → obtiene el mayor valor numérico
+C) MAX → columna A y fila 1 fijas al copiar
+D) CONTAR → cuenta las celdas que contienen números en un rango
+Clave para después del intento · D · CONTAR → cuenta las celdas que contienen números en un rango · $A$1 → columna A y fila 1 fijas al copiar · SUMA → agrega valores numéricos de los argumentos · MAX → obtiene el mayor valor numérico
+
+C1-T42-037 · ¿Qué opción corresponde a esta descripción?
+cuenta las celdas no vacías incluso con texto
+A) SI
+B) A$1
+C) PROMEDIO
+D) CONTARA
+Clave para después del intento · D · CONTARA → cuenta las celdas no vacías incluso con texto
+
+C1-T42-038 · Excel 365 · ¿Qué corresponde a «CONTARA»?
+A) fila 1 fija y columna relativa
+B) calcula la media aritmética
+C) cuenta las celdas no vacías incluso con texto
+D) obtiene el menor valor numérico
+Clave para después del intento · C · CONTARA → cuenta las celdas no vacías incluso con texto
+
+C1-T42-039 · Identifica en este orden los dos elementos.
+1. cuenta las celdas no vacías incluso con texto
+2. fila 1 fija y columna relativa
+A) A$1 · CONTARA
+B) CONTARA · A$1
+C) CONTARA · MIN
+D) PROMEDIO · A$1
+Clave para después del intento · B · CONTARA → cuenta las celdas no vacías incluso con texto · A$1 → fila 1 fija y columna relativa
+
+C1-T42-040 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cuenta las celdas no vacías incluso con texto
+• calcula la media aritmética
+A) CONTARA · PROMEDIO
+B) SI · PROMEDIO
+C) CONTARA · A$1
+D) A$1 · SI
+Clave para después del intento · A · CONTARA → cuenta las celdas no vacías incluso con texto · PROMEDIO → calcula la media aritmética
+
+C1-T42-041 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A$1 · CONTARA · PROMEDIO · SI
+A) CONTARA → obtiene el menor valor numérico
+B) SI → devuelve uno de dos resultados según una condición
+C) A$1 → fila 1 fija y columna relativa
+D) PROMEDIO → calcula la media aritmética
+Clave para después del intento · A · CONTARA → cuenta las celdas no vacías incluso con texto · MIN → obtiene el menor valor numérico
+
+C1-T42-042 · Selecciona la única correspondencia correcta.
+A$1 · CONTARA · MIN · PROMEDIO
+A) A$1 → calcula la media aritmética
+B) PROMEDIO → obtiene el menor valor numérico
+C) MIN → fila 1 fija y columna relativa
+D) CONTARA → cuenta las celdas no vacías incluso con texto
+Clave para después del intento · D · CONTARA → cuenta las celdas no vacías incluso con texto · A$1 → fila 1 fija y columna relativa · PROMEDIO → calcula la media aritmética · MIN → obtiene el menor valor numérico
+
+C1-T42-043 · ¿Qué opción corresponde a esta descripción?
+cuenta celdas que cumplen un criterio indicado
+A) Y
+B) $A1
+C) CONTAR.SI
+D) MEDIANA
+Clave para después del intento · C · CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+
+C1-T42-044 · Excel 365 · ¿Qué corresponde a «CONTAR.SI»?
+A) columna A fija y fila relativa
+B) cuenta celdas que cumplen un criterio indicado
+C) devuelve el valor central de los datos ordenados o la media de los dos centrales
+D) cuenta las celdas que contienen números en un rango
+Clave para después del intento · B · CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+
+C1-T42-045 · Identifica en este orden los dos elementos.
+1. cuenta celdas que cumplen un criterio indicado
+2. columna A fija y fila relativa
+A) $A1 · CONTAR.SI
+B) CONTAR.SI · $A1
+C) CONTAR.SI · CONTAR
+D) MEDIANA · $A1
+Clave para después del intento · B · CONTAR.SI → cuenta celdas que cumplen un criterio indicado · $A1 → columna A fija y fila relativa
+
+C1-T42-046 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• cuenta celdas que cumplen un criterio indicado
+• devuelve el valor central de los datos ordenados o la media de los dos centrales
+A) CONTAR.SI · MEDIANA
+B) Y · MEDIANA
+C) CONTAR.SI · $A1
+D) $A1 · Y
+Clave para después del intento · A · CONTAR.SI → cuenta celdas que cumplen un criterio indicado · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+C1-T42-047 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A1 · CONTAR.SI · MEDIANA · Y
+A) Y → devuelve verdadero solo si todas las condiciones son verdaderas
+B) $A1 → columna A fija y fila relativa
+C) MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+D) CONTAR.SI → cuenta las celdas que contienen números en un rango
+Clave para después del intento · D · CONTAR.SI → cuenta celdas que cumplen un criterio indicado · CONTAR → cuenta las celdas que contienen números en un rango
+
+C1-T42-048 · Selecciona la única correspondencia correcta.
+$A1 · CONTAR · CONTAR.SI · MEDIANA
+A) $A1 → devuelve el valor central de los datos ordenados o la media de los dos centrales
+B) MEDIANA → cuenta las celdas que contienen números en un rango
+C) CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+D) CONTAR → columna A fija y fila relativa
+Clave para después del intento · C · CONTAR.SI → cuenta celdas que cumplen un criterio indicado · $A1 → columna A fija y fila relativa · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales · CONTAR → cuenta las celdas que contienen números en un rango
+
+C1-T42-049 · ¿Qué opción corresponde a esta descripción?
+suma valores según un criterio
+A) O
+B) A1
+C) SUMAR.SI
+D) MAX
+Clave para después del intento · C · SUMAR.SI → suma valores según un criterio
+
+C1-T42-050 · Excel 365 · ¿Qué corresponde a «SUMAR.SI»?
+A) columna y fila relativas en la referencia simple indicada
+B) suma valores según un criterio
+C) obtiene el mayor valor numérico
+D) cuenta las celdas no vacías incluso con texto
+Clave para después del intento · B · SUMAR.SI → suma valores según un criterio
+
+C1-T42-051 · Identifica en este orden los dos elementos.
+1. suma valores según un criterio
+2. columna y fila relativas en la referencia simple indicada
+A) SUMAR.SI · A1
+B) A1 · SUMAR.SI
+C) SUMAR.SI · CONTARA
+D) MAX · A1
+Clave para después del intento · A · SUMAR.SI → suma valores según un criterio · A1 → columna y fila relativas en la referencia simple indicada
+
+C1-T42-052 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• suma valores según un criterio
+• obtiene el mayor valor numérico
+A) O · MAX
+B) SUMAR.SI · A1
+C) A1 · O
+D) SUMAR.SI · MAX
+Clave para después del intento · D · SUMAR.SI → suma valores según un criterio · MAX → obtiene el mayor valor numérico
+
+C1-T42-053 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A1 · MAX · O · SUMAR.SI
+A) O → devuelve verdadero si al menos una condición es verdadera
+B) A1 → columna y fila relativas en la referencia simple indicada
+C) MAX → obtiene el mayor valor numérico
+D) SUMAR.SI → cuenta las celdas no vacías incluso con texto
+Clave para después del intento · D · SUMAR.SI → suma valores según un criterio · CONTARA → cuenta las celdas no vacías incluso con texto
+
+C1-T42-054 · Selecciona la única correspondencia correcta.
+A1 · CONTARA · MAX · SUMAR.SI
+A) A1 → obtiene el mayor valor numérico
+B) MAX → cuenta las celdas no vacías incluso con texto
+C) SUMAR.SI → suma valores según un criterio
+D) CONTARA → columna y fila relativas en la referencia simple indicada
+Clave para después del intento · C · SUMAR.SI → suma valores según un criterio · A1 → columna y fila relativas en la referencia simple indicada · MAX → obtiene el mayor valor numérico · CONTARA → cuenta las celdas no vacías incluso con texto
+
+C1-T42-055 · ¿Qué opción corresponde a esta descripción?
+devuelve uno de dos resultados según una condición
+A) $A$1
+B) SI
+C) SUMA
+D) MIN
+Clave para después del intento · B · SI → devuelve uno de dos resultados según una condición
+
+C1-T42-056 · Excel 365 · ¿Qué corresponde a «SI»?
+A) devuelve uno de dos resultados según una condición
+B) agrega valores numéricos de los argumentos
+C) obtiene el menor valor numérico
+D) cuenta celdas que cumplen un criterio indicado
+Clave para después del intento · A · SI → devuelve uno de dos resultados según una condición
+
+C1-T42-057 · Identifica en este orden los dos elementos.
+1. devuelve uno de dos resultados según una condición
+2. agrega valores numéricos de los argumentos
+A) SI · SUMA
+B) SUMA · SI
+C) SI · CONTAR.SI
+D) MIN · SUMA
+Clave para después del intento · A · SI → devuelve uno de dos resultados según una condición · SUMA → agrega valores numéricos de los argumentos
+
+C1-T42-058 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• devuelve uno de dos resultados según una condición
+• obtiene el menor valor numérico
+A) $A$1 · MIN
+B) SI · SUMA
+C) SUMA · $A$1
+D) SI · MIN
+Clave para después del intento · D · SI → devuelve uno de dos resultados según una condición · MIN → obtiene el menor valor numérico
+
+C1-T42-059 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A$1 · MIN · SI · SUMA
+A) $A$1 → columna A y fila 1 fijas al copiar
+B) SUMA → agrega valores numéricos de los argumentos
+C) SI → cuenta celdas que cumplen un criterio indicado
+D) MIN → obtiene el menor valor numérico
+Clave para después del intento · C · SI → devuelve uno de dos resultados según una condición · CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+
+C1-T42-060 · Selecciona la única correspondencia correcta.
+CONTAR.SI · MIN · SI · SUMA
+A) SUMA → obtiene el menor valor numérico
+B) SI → devuelve uno de dos resultados según una condición
+C) MIN → cuenta celdas que cumplen un criterio indicado
+D) CONTAR.SI → agrega valores numéricos de los argumentos
+Clave para después del intento · B · SI → devuelve uno de dos resultados según una condición · SUMA → agrega valores numéricos de los argumentos · MIN → obtiene el menor valor numérico · CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+
+C1-T42-061 · ¿Qué opción corresponde a esta descripción?
+devuelve verdadero solo si todas las condiciones son verdaderas
+A) A$1
+B) Y
+C) PROMEDIO
+D) CONTAR
+Clave para después del intento · B · Y → devuelve verdadero solo si todas las condiciones son verdaderas
+
+C1-T42-062 · Excel 365 · ¿Qué corresponde a «Y»?
+A) devuelve verdadero solo si todas las condiciones son verdaderas
+B) calcula la media aritmética
+C) cuenta las celdas que contienen números en un rango
+D) suma valores según un criterio
+Clave para después del intento · A · Y → devuelve verdadero solo si todas las condiciones son verdaderas
+
+C1-T42-063 · Identifica en este orden los dos elementos.
+1. devuelve verdadero solo si todas las condiciones son verdaderas
+2. calcula la media aritmética
+A) PROMEDIO · Y
+B) Y · SUMAR.SI
+C) CONTAR · PROMEDIO
+D) Y · PROMEDIO
+Clave para después del intento · D · Y → devuelve verdadero solo si todas las condiciones son verdaderas · PROMEDIO → calcula la media aritmética
+
+C1-T42-064 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• devuelve verdadero solo si todas las condiciones son verdaderas
+• cuenta las celdas que contienen números en un rango
+A) A$1 · CONTAR
+B) Y · PROMEDIO
+C) Y · CONTAR
+D) PROMEDIO · A$1
+Clave para después del intento · C · Y → devuelve verdadero solo si todas las condiciones son verdaderas · CONTAR → cuenta las celdas que contienen números en un rango
+
+C1-T42-065 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A$1 · CONTAR · PROMEDIO · Y
+A) A$1 → fila 1 fija y columna relativa
+B) PROMEDIO → calcula la media aritmética
+C) Y → suma valores según un criterio
+D) CONTAR → cuenta las celdas que contienen números en un rango
+Clave para después del intento · C · Y → devuelve verdadero solo si todas las condiciones son verdaderas · SUMAR.SI → suma valores según un criterio
+
+C1-T42-066 · Selecciona la única correspondencia correcta.
+CONTAR · PROMEDIO · SUMAR.SI · Y
+A) PROMEDIO → cuenta las celdas que contienen números en un rango
+B) Y → devuelve verdadero solo si todas las condiciones son verdaderas
+C) CONTAR → suma valores según un criterio
+D) SUMAR.SI → calcula la media aritmética
+Clave para después del intento · B · Y → devuelve verdadero solo si todas las condiciones son verdaderas · PROMEDIO → calcula la media aritmética · CONTAR → cuenta las celdas que contienen números en un rango · SUMAR.SI → suma valores según un criterio
+
+C1-T42-067 · ¿Qué opción corresponde a esta descripción?
+devuelve verdadero si al menos una condición es verdadera
+A) O
+B) $A1
+C) MEDIANA
+D) CONTARA
+Clave para después del intento · A · O → devuelve verdadero si al menos una condición es verdadera
+
+C1-T42-068 · Excel 365 · ¿Qué corresponde a «O»?
+A) devuelve el valor central de los datos ordenados o la media de los dos centrales
+B) cuenta las celdas no vacías incluso con texto
+C) devuelve uno de dos resultados según una condición
+D) devuelve verdadero si al menos una condición es verdadera
+Clave para después del intento · D · O → devuelve verdadero si al menos una condición es verdadera
+
+C1-T42-069 · Identifica en este orden los dos elementos.
+1. devuelve verdadero si al menos una condición es verdadera
+2. devuelve el valor central de los datos ordenados o la media de los dos centrales
+A) MEDIANA · O
+B) O · SI
+C) CONTARA · MEDIANA
+D) O · MEDIANA
+Clave para después del intento · D · O → devuelve verdadero si al menos una condición es verdadera · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+C1-T42-070 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• devuelve verdadero si al menos una condición es verdadera
+• cuenta las celdas no vacías incluso con texto
+A) $A1 · CONTARA
+B) O · MEDIANA
+C) O · CONTARA
+D) MEDIANA · $A1
+Clave para después del intento · C · O → devuelve verdadero si al menos una condición es verdadera · CONTARA → cuenta las celdas no vacías incluso con texto
+
+C1-T42-071 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A1 · CONTARA · MEDIANA · O
+A) $A1 → columna A fija y fila relativa
+B) O → devuelve uno de dos resultados según una condición
+C) MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+D) CONTARA → cuenta las celdas no vacías incluso con texto
+Clave para después del intento · B · O → devuelve verdadero si al menos una condición es verdadera · SI → devuelve uno de dos resultados según una condición
+
+C1-T42-072 · Selecciona la única correspondencia correcta.
+CONTARA · MEDIANA · O · SI
+A) O → devuelve verdadero si al menos una condición es verdadera
+B) MEDIANA → cuenta las celdas no vacías incluso con texto
+C) CONTARA → devuelve uno de dos resultados según una condición
+D) SI → devuelve el valor central de los datos ordenados o la media de los dos centrales
+Clave para después del intento · A · O → devuelve verdadero si al menos una condición es verdadera · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales · CONTARA → cuenta las celdas no vacías incluso con texto · SI → devuelve uno de dos resultados según una condición
+
+C1-T42-073 · ¿Qué opción corresponde a esta descripción?
+columna A y fila 1 fijas al copiar
+A) $A$1
+B) A1
+C) MAX
+D) CONTAR.SI
+Clave para después del intento · A · $A$1 → columna A y fila 1 fijas al copiar
+
+C1-T42-074 · Excel 365 · ¿Qué corresponde a «$A$1»?
+A) obtiene el mayor valor numérico
+B) cuenta celdas que cumplen un criterio indicado
+C) devuelve verdadero solo si todas las condiciones son verdaderas
+D) columna A y fila 1 fijas al copiar
+Clave para después del intento · D · $A$1 → columna A y fila 1 fijas al copiar
+
+C1-T42-075 · Identifica en este orden los dos elementos.
+1. columna A y fila 1 fijas al copiar
+2. obtiene el mayor valor numérico
+A) MAX · $A$1
+B) $A$1 · Y
+C) $A$1 · MAX
+D) CONTAR.SI · MAX
+Clave para después del intento · C · $A$1 → columna A y fila 1 fijas al copiar · MAX → obtiene el mayor valor numérico
+
+C1-T42-076 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• columna A y fila 1 fijas al copiar
+• cuenta celdas que cumplen un criterio indicado
+A) A1 · CONTAR.SI
+B) $A$1 · CONTAR.SI
+C) $A$1 · MAX
+D) MAX · A1
+Clave para después del intento · B · $A$1 → columna A y fila 1 fijas al copiar · CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+
+C1-T42-077 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A$1 · A1 · CONTAR.SI · MAX
+A) A1 → columna y fila relativas en la referencia simple indicada
+B) $A$1 → devuelve verdadero solo si todas las condiciones son verdaderas
+C) MAX → obtiene el mayor valor numérico
+D) CONTAR.SI → cuenta celdas que cumplen un criterio indicado
+Clave para después del intento · B · $A$1 → columna A y fila 1 fijas al copiar · Y → devuelve verdadero solo si todas las condiciones son verdaderas
+
+C1-T42-078 · Selecciona la única correspondencia correcta.
+$A$1 · CONTAR.SI · MAX · Y
+A) $A$1 → columna A y fila 1 fijas al copiar
+B) MAX → cuenta celdas que cumplen un criterio indicado
+C) CONTAR.SI → devuelve verdadero solo si todas las condiciones son verdaderas
+D) Y → obtiene el mayor valor numérico
+Clave para después del intento · A · $A$1 → columna A y fila 1 fijas al copiar · MAX → obtiene el mayor valor numérico · CONTAR.SI → cuenta celdas que cumplen un criterio indicado · Y → devuelve verdadero solo si todas las condiciones son verdaderas
+
+C1-T42-079 · ¿Qué opción corresponde a esta descripción?
+fila 1 fija y columna relativa
+A) SUMA
+B) MIN
+C) SUMAR.SI
+D) A$1
+Clave para después del intento · D · A$1 → fila 1 fija y columna relativa
+
+C1-T42-080 · Excel 365 · ¿Qué corresponde a «A$1»?
+A) obtiene el menor valor numérico
+B) suma valores según un criterio
+C) fila 1 fija y columna relativa
+D) devuelve verdadero si al menos una condición es verdadera
+Clave para después del intento · C · A$1 → fila 1 fija y columna relativa
+
+C1-T42-081 · Identifica en este orden los dos elementos.
+1. fila 1 fija y columna relativa
+2. obtiene el menor valor numérico
+A) MIN · A$1
+B) A$1 · O
+C) A$1 · MIN
+D) SUMAR.SI · MIN
+Clave para después del intento · C · A$1 → fila 1 fija y columna relativa · MIN → obtiene el menor valor numérico
+
+C1-T42-082 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• fila 1 fija y columna relativa
+• suma valores según un criterio
+A) SUMA · SUMAR.SI
+B) A$1 · SUMAR.SI
+C) A$1 · MIN
+D) MIN · SUMA
+Clave para después del intento · B · A$1 → fila 1 fija y columna relativa · SUMAR.SI → suma valores según un criterio
+
+C1-T42-083 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A$1 · MIN · SUMA · SUMAR.SI
+A) A$1 → devuelve verdadero si al menos una condición es verdadera
+B) SUMA → agrega valores numéricos de los argumentos
+C) MIN → obtiene el menor valor numérico
+D) SUMAR.SI → suma valores según un criterio
+Clave para después del intento · A · A$1 → fila 1 fija y columna relativa · O → devuelve verdadero si al menos una condición es verdadera
+
+C1-T42-084 · Selecciona la única correspondencia correcta.
+A$1 · MIN · O · SUMAR.SI
+A) MIN → suma valores según un criterio
+B) SUMAR.SI → devuelve verdadero si al menos una condición es verdadera
+C) O → obtiene el menor valor numérico
+D) A$1 → fila 1 fija y columna relativa
+Clave para después del intento · D · A$1 → fila 1 fija y columna relativa · MIN → obtiene el menor valor numérico · SUMAR.SI → suma valores según un criterio · O → devuelve verdadero si al menos una condición es verdadera
+
+C1-T42-085 · ¿Qué opción corresponde a esta descripción?
+columna A fija y fila relativa
+A) PROMEDIO
+B) CONTAR
+C) SI
+D) $A1
+Clave para después del intento · D · $A1 → columna A fija y fila relativa
+
+C1-T42-086 · Excel 365 · ¿Qué corresponde a «$A1»?
+A) cuenta las celdas que contienen números en un rango
+B) devuelve uno de dos resultados según una condición
+C) columna A fija y fila relativa
+D) columna A y fila 1 fijas al copiar
+Clave para después del intento · C · $A1 → columna A fija y fila relativa
+
+C1-T42-087 · Identifica en este orden los dos elementos.
+1. columna A fija y fila relativa
+2. cuenta las celdas que contienen números en un rango
+A) CONTAR · $A1
+B) $A1 · CONTAR
+C) $A1 · $A$1
+D) SI · CONTAR
+Clave para después del intento · B · $A1 → columna A fija y fila relativa · CONTAR → cuenta las celdas que contienen números en un rango
+
+C1-T42-088 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• columna A fija y fila relativa
+• devuelve uno de dos resultados según una condición
+A) $A1 · SI
+B) PROMEDIO · SI
+C) $A1 · CONTAR
+D) CONTAR · PROMEDIO
+Clave para después del intento · A · $A1 → columna A fija y fila relativa · SI → devuelve uno de dos resultados según una condición
+
+C1-T42-089 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+$A1 · CONTAR · PROMEDIO · SI
+A) $A1 → columna A y fila 1 fijas al copiar
+B) PROMEDIO → calcula la media aritmética
+C) CONTAR → cuenta las celdas que contienen números en un rango
+D) SI → devuelve uno de dos resultados según una condición
+Clave para después del intento · A · $A1 → columna A fija y fila relativa · $A$1 → columna A y fila 1 fijas al copiar
+
+C1-T42-090 · Selecciona la única correspondencia correcta.
+$A$1 · $A1 · CONTAR · SI
+A) CONTAR → devuelve uno de dos resultados según una condición
+B) SI → columna A y fila 1 fijas al copiar
+C) $A$1 → cuenta las celdas que contienen números en un rango
+D) $A1 → columna A fija y fila relativa
+Clave para después del intento · D · $A1 → columna A fija y fila relativa · CONTAR → cuenta las celdas que contienen números en un rango · SI → devuelve uno de dos resultados según una condición · $A$1 → columna A y fila 1 fijas al copiar
+
+C1-T42-091 · ¿Qué opción corresponde a esta descripción?
+columna y fila relativas en la referencia simple indicada
+A) MEDIANA
+B) CONTARA
+C) A1
+D) Y
+Clave para después del intento · C · A1 → columna y fila relativas en la referencia simple indicada
+
+C1-T42-092 · Excel 365 · ¿Qué corresponde a «A1»?
+A) cuenta las celdas no vacías incluso con texto
+B) columna y fila relativas en la referencia simple indicada
+C) devuelve verdadero solo si todas las condiciones son verdaderas
+D) fila 1 fija y columna relativa
+Clave para después del intento · B · A1 → columna y fila relativas en la referencia simple indicada
+
+C1-T42-093 · Identifica en este orden los dos elementos.
+1. columna y fila relativas en la referencia simple indicada
+2. cuenta las celdas no vacías incluso con texto
+A) CONTARA · A1
+B) A1 · CONTARA
+C) A1 · A$1
+D) Y · CONTARA
+Clave para después del intento · B · A1 → columna y fila relativas en la referencia simple indicada · CONTARA → cuenta las celdas no vacías incluso con texto
+
+C1-T42-094 · ¿Qué pareja reúne las dos características indicadas, sin importar el orden?
+• columna y fila relativas en la referencia simple indicada
+• devuelve verdadero solo si todas las condiciones son verdaderas
+A) A1 · Y
+B) MEDIANA · Y
+C) A1 · CONTARA
+D) CONTARA · MEDIANA
+Clave para después del intento · A · A1 → columna y fila relativas en la referencia simple indicada · Y → devuelve verdadero solo si todas las condiciones son verdaderas
+
+C1-T42-095 · ¿Qué relación es INCORRECTA entre estas cuatro opciones?
+A1 · CONTARA · MEDIANA · Y
+A) MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+B) CONTARA → cuenta las celdas no vacías incluso con texto
+C) Y → devuelve verdadero solo si todas las condiciones son verdaderas
+D) A1 → fila 1 fija y columna relativa
+Clave para después del intento · D · A1 → columna y fila relativas en la referencia simple indicada · A$1 → fila 1 fija y columna relativa
+
+C1-T42-096 · Selecciona la única correspondencia correcta.
+A$1 · A1 · CONTARA · Y
+A) CONTARA → devuelve verdadero solo si todas las condiciones son verdaderas
+B) Y → fila 1 fija y columna relativa
+C) A1 → columna y fila relativas en la referencia simple indicada
+D) A$1 → cuenta las celdas no vacías incluso con texto
+Clave para después del intento · C · A1 → columna y fila relativas en la referencia simple indicada · CONTARA → cuenta las celdas no vacías incluso con texto · Y → devuelve verdadero solo si todas las condiciones son verdaderas · A$1 → fila 1 fija y columna relativa
+
+C1-T42-097 · Ordena los conceptos según estas tres pistas.
+1. obtiene el menor valor numérico
+2. columna A y fila 1 fijas al copiar
+3. agrega valores numéricos de los argumentos
+A) SUMA · $A$1 · MIN
+B) MIN · SUMA · $A$1
+C) MIN · $A$1 · SUMA
+D) MIN · SUMAR.SI · SUMA
+Clave para después del intento · C · MIN → obtiene el menor valor numérico · $A$1 → columna A y fila 1 fijas al copiar · SUMA → agrega valores numéricos de los argumentos
+
+C1-T42-098 · Ordena los conceptos según estas tres pistas.
+1. cuenta las celdas que contienen números en un rango
+2. fila 1 fija y columna relativa
+3. calcula la media aritmética
+A) PROMEDIO · A$1 · CONTAR
+B) CONTAR · A$1 · PROMEDIO
+C) CONTAR · PROMEDIO · A$1
+D) CONTAR · SI · PROMEDIO
+Clave para después del intento · B · CONTAR → cuenta las celdas que contienen números en un rango · A$1 → fila 1 fija y columna relativa · PROMEDIO → calcula la media aritmética
+
+C1-T42-099 · Ordena los conceptos según estas tres pistas.
+1. cuenta las celdas no vacías incluso con texto
+2. columna A fija y fila relativa
+3. devuelve el valor central de los datos ordenados o la media de los dos centrales
+A) CONTARA · $A1 · MEDIANA
+B) MEDIANA · $A1 · CONTARA
+C) CONTARA · MEDIANA · $A1
+D) CONTARA · Y · MEDIANA
+Clave para después del intento · A · CONTARA → cuenta las celdas no vacías incluso con texto · $A1 → columna A fija y fila relativa · MEDIANA → devuelve el valor central de los datos ordenados o la media de los dos centrales
+
+C1-T42-100 · Ordena los conceptos según estas tres pistas.
+1. cuenta celdas que cumplen un criterio indicado
+2. columna y fila relativas en la referencia simple indicada
+3. obtiene el mayor valor numérico
+A) MAX · A1 · CONTAR.SI
+B) CONTAR.SI · MAX · A1
+C) CONTAR.SI · O · MAX
+D) CONTAR.SI · A1 · MAX
+Clave para después del intento · D · CONTAR.SI → cuenta celdas que cumplen un criterio indicado · A1 → columna y fila relativas en la referencia simple indicada · MAX → obtiene el mayor valor numérico
+
+Fuentes del tema
+
+Microsoft · excel https://support.microsoft.com/es-es/excel
